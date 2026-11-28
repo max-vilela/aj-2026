@@ -3115,6 +3115,40 @@ body {
   color: var(--purpura);
 }
 
+.redes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1rem;
+  margin-top: 0.7rem;
+}
+
+.redes a {
+  display: inline-flex;
+  opacity: 0.7;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+.redes a:hover,
+.redes a:focus-visible {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+.redes svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: var(--tinta-suave);
+}
+.redes a:hover svg {
+  fill: #5865f2;
+}
+.redes img {
+  width: auto;
+  height: 1rem;
+  display: block;
+}
+
 .em-breve {
   position: fixed;
   inset: 0;
