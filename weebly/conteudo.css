@@ -374,3 +374,16 @@
 }
 
 #wsite-content .ano__subtitulo { font-family: var(--fonte-titulo) !important; font-size: 0.95rem !important; font-weight: 600 !important; }
+
+/* Perguntas em texto corrido (Início) e assinatura (Agradecimentos) */
+.ano__texto .ano__subtitulo--pergunta {
+  margin: 1.8rem 0 0.7rem;
+  text-align: left;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.ano__texto .assinatura { margin-top: 1.6rem; text-align: right; font-style: italic; }
+.ano__texto .assinatura strong { font-style: normal; font-family: var(--fonte-titulo); letter-spacing: 0.12em; text-transform: uppercase; font-size: 0.85rem; color: var(--purpura); }
+#wsite-content .ano__subtitulo--pergunta { font-size: 1rem !important; }
