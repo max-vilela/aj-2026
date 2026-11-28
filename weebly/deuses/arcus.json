@@ -2,12 +2,12 @@
   "id": "arcus",
   "nome": "Arcus",
   "estandarte": "https://i.imgur.com/mHAWlb4.png",
-  "titulo": "",
-  "introducao": [],
-  "destaque": {
-    "titulo": "Arcus",
-    "texto": "Deusa do Arco-Íris, das Mensagens e da Luz\n\nNos registros antigos do panteão romano, Arcus surge como a manifestação celeste da luz refratada, a ponte que costura o firmamento aos domínios mortais sempre que as tempestades recuam. Como mensageira pessoal de Juno, ela detém a velocidade absoluta da luz e a clareza de visão necessária para cruzar territórios hostis sem jamais ser interceptada. Para o espírito prático de Roma, sua divindade vai muito além da beleza efêmera das cores no céu; ela representa o fluxo vital de informações que mantém um império unido, a precisão dos sinais que guiam as tropas na névoa e o aviso solene antes do juízo divino.\n\nA herança dessa divindade molda semideuses marcados por uma energia inquieta, reflexos apurados e uma presença que parece capturar e devolver a claridade do ambiente. Seus filhos costumam apresentar traços expressivos, cabelos que ganham reflexos vibrantes sob o sol e íris de tonalidades raras que acompanham o movimento da luz ao redor. Nas fileiras da legião, destacam-se pela rapidez com que atravessam o perímetro, atuando como os olhos e a voz das coortes em missões de reconhecimento, quebra de emboscadas e transmissão de ordens críticas. Embora apreciem a estética e o brilho impecável de seus equipamentos, demonstram uma disciplina feroz quando o combate exige velocidade, usando o domínio óptico para cegar adversários, ocultar manobras táticas e garantir que nenhuma linha de comunicação da legião seja rompida."
-  },
+  "titulo": "Deusa do Arco-Íris, das Mensagens e da Luz",
+  "introducao": [
+    "Nos registros antigos do panteão romano, Arcus surge como a manifestação celeste da luz refratada, a ponte que costura o firmamento aos domínios mortais sempre que as tempestades recuam. Como mensageira pessoal de Juno, ela detém a velocidade absoluta da luz e a clareza de visão necessária para cruzar territórios hostis sem jamais ser interceptada. Para o espírito prático de Roma, sua divindade vai muito além da beleza efêmera das cores no céu; ela representa o fluxo vital de informações que mantém um império unido, a precisão dos sinais que guiam as tropas na névoa e o aviso solene antes do juízo divino.",
+    "A herança dessa divindade molda semideuses marcados por uma energia inquieta, reflexos apurados e uma presença que parece capturar e devolver a claridade do ambiente. Seus filhos costumam apresentar traços expressivos, cabelos que ganham reflexos vibrantes sob o sol e íris de tonalidades raras que acompanham o movimento da luz ao redor. Nas fileiras da legião, destacam-se pela rapidez com que atravessam o perímetro, atuando como os olhos e a voz das coortes em missões de reconhecimento, quebra de emboscadas e transmissão de ordens críticas. Embora apreciem a estética e o brilho impecável de seus equipamentos, demonstram uma disciplina feroz quando o combate exige velocidade, usando o domínio óptico para cegar adversários, ocultar manobras táticas e garantir que nenhuma linha de comunicação da legião seja rompida."
+  ],
+  "destaque": null,
   "servicos": [
     "Probatio",
     "Primeiro serviço",

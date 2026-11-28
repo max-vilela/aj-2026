@@ -40,6 +40,11 @@ function converter(nome, texto) {
   };
 
   let i = 0;
+  /* algumas abas abrem com o nome do deus em maiúsculas e uma linha de epíteto ("Deusa do ..."): não são título de caixa */
+  if (i < linhas.length && slug(linhas[i]) === d.id) {
+    i++;
+    if (i < linhas.length && /^Deus[a]? (d[oae]s?) /.test(linhas[i]) && linhas[i].length < 90) d.titulo = linhas[i++];
+  }
   while (i < linhas.length && !ehMaiuscula(linhas[i])) d.introducao.push(linhas[i++]);
   const abreArvore = (l) => /^HABILIDADES/.test(l) || (l.indexOf("★") >= 0 && indiceServico(l) >= 0);
   if (i < linhas.length && !abreArvore(linhas[i])) {
