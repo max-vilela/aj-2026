@@ -63,3 +63,14 @@ Tudo aqui é gerado por `node weebly/montar.js` a partir do material de `tumblr/
 ## Código limpo
 
 `node weebly/montar.js` entrega `style.css`, `site.js`, `carregamento.js`, o tema e as páginas **sem comentários** (no HTML do tema ficam só marcações curtas, como `<!-- menu -->`), usando `weebly/limpar.js`. Se o prettier estiver instalado (`npm i` em `weebly/publicar`), o código sai também alinhado. Os comentários explicativos continuam nos arquivos-fonte (`tumblr/style.css`, `weebly/deuses.css` etc.).
+
+## Hospedagem na Hostinger (acampamentojupiter.com.br)
+
+O site de verdade fica na Hostinger (plano Single, pasta `public_html`), como arquivos estáticos. O Weebly não é mais o destino.
+
+- `node weebly/montar.js && node weebly/hospedagem.js` gera `dist/` (páginas HTML, `assets/`, `.htaccess`, `robots.txt`). As imagens do imgur são baixadas
+  uma vez e viram WebP no próprio domínio (55 MB caem para cerca de 8 MB). Compacte com `tar -a -c -f dist.zip -C dist .` (o upload do painel aceita até 10 MB por vez).
+- **Enquanto não lançamos:** o `.htaccess` do servidor tem `Require all denied` na primeira linha, e o site responde 403 para todos. O `dist/` sai com `noindex`.
+- **Lançamento:** rode `ABERTO=1 node weebly/hospedagem.js`, suba o novo conteúdo (o `.htaccess` novo já vem sem o bloqueio e sem `noindex`) e confira `https://acampamentojupiter.com.br/`.
+- Para atualizar: suba o zip em Arquivos > Gerenciador de arquivos > `public_html`.
+- Quem quiser ver o site antes de abrir pode liberar só o próprio IP no `.htaccess`: `Require ip <seu IP>` no lugar de `Require all denied`.

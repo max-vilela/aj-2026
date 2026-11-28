@@ -11,7 +11,11 @@ const RAIZ = path.join(__dirname, "..");
 const W = (...p) => path.join(__dirname, ...p);
 const DIST = path.join(RAIZ, "dist");
 const CACHE = W("hospedagem-cache");
+const CACHE_WEBP = W("hospedagem-cache-webp");
+const QUALIDADE = process.env.QUALIDADE || "0.8";
 const DOMINIO = "https://acampamentojupiter.com.br";
+/* ABERTO=1 gera o site para o público (liberado para buscadores); sem isso, sai com noindex */
+const ABERTO = process.env.ABERTO === "1";
 
 const TITULOS = {
   inicio: "Início", trama: "Trama", ambientacao: "Ambientação", cronologia: "Cronologia", guias: "Guias",
@@ -62,11 +66,11 @@ async function main() {
   const varrer = (t) => { for (const m of t.matchAll(IMGUR)) usadas.set(m[1], m[2]); };
   Object.values(textos).forEach(varrer); varrer(css); Object.values(dados).forEach(varrer);
   console.log("imagens do imgur: " + usadas.size);
-  for (const [id, ext] of usadas) {
-    const arq = await baixar(id, ext);
-    copiar(arq, "assets/img/" + id + "." + ext);
-  }
-  const local = (t) => t.replace(IMGUR, (_, id, ext) => "/assets/img/" + id + "." + ext);
+  for (const [id, ext] of usadas) await baixar(id, ext);
+  /* tudo vira WebP (mantém a transparência): o site cai de 55 MB para menos de 10 MB */
+  execFileSync(process.execPath, [W("otimizar-imagens.js"), CACHE, CACHE_WEBP, QUALIDADE], { stdio: "inherit" });
+  for (const [id] of usadas) copiar(path.join(CACHE_WEBP, id + ".webp"), "assets/img/" + id + ".webp");
+  const local = (t) => t.replace(IMGUR, (_, id) => "/assets/img/" + id + ".webp");
 
   /* ---------- páginas ---------- */
   const rodape = "Acampamento Júpiter · A Renascença";
@@ -88,13 +92,13 @@ async function main() {
     const url = DOMINIO + (ehHome ? "/" : "/" + slug + ".html");
     const cabeca = [
       "  <title>" + titulo + "</title>",
-      '  <meta name="robots" content="noindex, nofollow">',
+      ABERTO ? "" : '  <meta name="robots" content="noindex, nofollow">',
       '  <link rel="canonical" href="' + url + '">',
       '  <meta property="og:title" content="' + titulo + '">',
       '  <meta property="og:type" content="website">',
       '  <meta property="og:url" content="' + url + '">',
       '  <meta property="og:image" content="' + DOMINIO + '/assets/imagens/aguia-512.png">',
-    ].join("\n");
+    ].filter(Boolean).join("\n");
     return t.replace("</head>", cabeca + "\n</head>");
   };
 
@@ -106,13 +110,16 @@ async function main() {
   gravar("assets/style.css", local(css).split('url("imagens/').join('url("/assets/imagens/'));
   for (const f of ["site.js", "carregamento.js", "deuses.js"]) copiar(W(f), "assets/" + f);
   for (const f of fs.readdirSync(W("imagens"))) copiar(W("imagens", f), "assets/imagens/" + f);
-  for (const j of jsons) gravar("assets/deuses/" + j, local(dados[j]));
+  const iconeWebp = (t) => t.replace(/("icone": ?"[^"]+)\.(?:png|jpe?g)"/g, '$1.webp"');
+  for (const j of jsons) gravar("assets/deuses/" + j, iconeWebp(local(dados[j])));
   const pastaIcones = W("deuses", "icones");
-  for (const f of fs.readdirSync(pastaIcones)) copiar(path.join(pastaIcones, f), "assets/deuses/icones/" + f);
+  const cacheIcones = W("hospedagem-cache-icones");
+  execFileSync(process.execPath, [W("otimizar-imagens.js"), pastaIcones, cacheIcones, QUALIDADE], { stdio: "inherit" });
+  for (const f of fs.readdirSync(cacheIcones)) copiar(path.join(cacheIcones, f), "assets/deuses/icones/" + f);
 
   gravar("404.html", paginar("404", textos.inicio, false)
     .replace(/<title>[\s\S]*?<\/title>/, "<title>Página não encontrada | Acampamento Júpiter</title>"));
-  gravar("robots.txt", "User-agent: *\nDisallow: /\n");
+  gravar("robots.txt", ABERTO ? "User-agent: *\nAllow: /\n" : "User-agent: *\nDisallow: /\n");
   gravar(".htaccess", [
     "# Cache longo para imagens, fontes, scripts e estilos; HTML sempre confere de novo",
     "<IfModule mod_expires.c>",
@@ -131,11 +138,7 @@ async function main() {
     "  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json",
     "</IfModule>",
     "",
-    "# Enquanto o site não abre: nada de buscadores",
-    '<IfModule mod_headers.c>',
-    '  Header set X-Robots-Tag "noindex, nofollow"',
-    "</IfModule>",
-    "",
+    ...(ABERTO ? [] : ["# Enquanto o site não abre: nada de buscadores", "<IfModule mod_headers.c>", '  Header set X-Robots-Tag "noindex, nofollow"', "</IfModule>", ""]),
     "ErrorDocument 404 /404.html",
     "DirectoryIndex index.html",
     "",
