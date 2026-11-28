@@ -1,0 +1,178 @@
+﻿REGRAS GERAIS
+
+
+Armas permitidas: só as listadas nesta página. Qualquer outra deve ser de armas especiais ou obtida por contrabando, caso contrário é ignorada.
+
+
+Arremesso: exige perícia com arremessos, ou perícia com a própria arma quando ela é feita para isso, como os dardos.
+
+
+Duas armas de uma mão: exige o poder passivo ambidestria, obtível por alguns parentes divinos ou na loja.
+
+
+Porte e estilo: usar armas inadequadas ao seu porte físico ou estilo pode gerar penalidades, como perda de perícia, lentidão ou guarda aberta. Nada impede que você utilize um armamento que não é do seu porte físico.
+
+
+Armaduras comuns: não são listadas. Os sobreviventes usam armaduras estofadas ou, por baixo da roupa, armaduras simples de camurça.
+
+
+ARMAS DE UMA MÃO
+
+
+Adaga: arma comum e ágil; todos podem ter uma além da principal.
+
+
+Besta de Mão: comum entre filhos de Mercúrio, favorece a furtividade. Recarga com a mão inábil, exige uma ação, e não pode disparar e recarregar na mesma ação. Alcance: 7 quadrados.
+
+
+Bumerangue: arremesso pequeno, em forma de banana ou com três extremidades; pode ser cortante se lançado com perfeição. Madeira ou metal. Alcance: 5 quadrados.
+
+
+Cetro: objeto mágico condutor de feitiços; além de canalizar encantamentos, serve para ser quebrado na cabeça de alguém.
+
+
+Cimitarra: espada levemente arredondada, com peso concentrado na frente, permitindo golpes com força de machado.
+
+
+Dardos: lança pequena e leve feita para arremesso; uma bolsa comporta até cinco. Alcance: 1 quadrado (corpo a corpo) ou 6 (arremesso).
+
+
+Espada Curta: usada mais para perfurar que cortar, com ponta muito afiada. Qualquer personagem pode usá-la.
+
+
+Espata: espada longa da infantaria romana, boa para perfurar e cortar, com versões de ponta arredondada para cavalaria. Usável com uma ou duas mãos. Alcance: 1 quadrado.
+
+
+Faca de Caça: lâmina arredondada no centro, com gume muito afiado; algumas são serrilhadas.
+
+
+Falcata: espada céltica curvada e mais larga na ponta, com golpes de força semelhante à de um machado.
+
+
+Foice Curta: lâmina curta e curva, apreciada por filhos de Ceres. Fácil de manusear. Alcance: 2 quadrados.
+
+
+Gládio: arma padrão das legiões romanas antes da espata; gume duplo, melhor para perfurar. Pode ser sacado e usado na mesma ação. Alcance: 1 quadrado.
+
+
+Khopesh: espada egípcia de lâmina curvada, como um gancho ou foice, com grande poder de corte sem ser excessivamente pesada.
+
+
+Lança Curta: empunhável com uma mão; o cabo metálico pode desviar golpes; pode ser arremessada. Alcance: 4 quadrados.
+
+
+Maça: toda metálica, incluindo o cabo; muito pesada, difícil de quebrar e poderosa. Comum entre semideuses muito fortes.
+
+
+Machadinha: machado pequeno para a mão inábil, fácil de arremessar. Alcance: 6 quadrados.
+
+
+Machado de Batalha: arma de duas lâminas, pesada, mas usável com uma mão. Exige grande preparo físico.
+
+
+Martelo Leve: pequeno, comum em forjas, com cabo de madeira e cabeça de ferro. Geralmente usado para arremesso.
+
+
+Martelo de Guerra: martelo grande, inteiro de ferro ou metal, muito resistente e pesado, com golpes devastadores.
+
+
+Semispata: espada curta romana de 40 a 50 cm, derivada da espata, usada em cerimônias e dada de presente a senadores e oficiais, simbolizando respeito, status e poder.
+
+
+Púgio: adaga triangular de gume duplo, arma reserva dos legionários. Pode ser sacada e usada na mesma ação, ainda mais rápida que o gládio.
+
+
+Sica: espada curta e curva de origem trácia, com poder de corte como a khopesh, focada em agilidade e ataques rápidos.
+
+
+ARMAS DE DUAS MÃOS
+
+
+Mais fortes que as de uma mão, mas impedem o uso de escudo ou broquel.
+
+
+Alabarda: lança-machado, boa para impactos e para parar investidas. Muito pesada e lenta, ruim contra ataques rápidos, cansa o usuário.
+
+
+Arco Curto: arco pequeno e prático, usável a cavalo, para caça e guerra. Alcance: 9 quadrados.
+
+
+Arco Longo: quase do tamanho do arqueiro; alcance maior, mas quem o porta perde 1 quadrado de movimento. Alcance: 12 quadrados.
+
+
+Besta de Pressão: mecanismo com gatilho que dispara virotes, com potência capaz de penetrar armaduras de ferro. A recarga leva dois turnos. Alcance: 10 quadrados.
+
+
+Besta de Repetição: comporta cinco setas. Pode ser recarregada na mesma ação do disparo, por alavanca, enquanto houver setas. Trocar a caixa de cinco setas exige uma ação à parte. Alcance: 8 quadrados.
+
+
+Chicote: raramente usado em guerra, mas surpreendente com maestria; pontas podem ter espinhos e lâminas. Alcance: 4 quadrados.
+
+
+Chicote de Armas: esfera metálica, muitas vezes espinhosa, presa a um bastão por corrente, usada por gladiadores e cavaleiros. Golpes mais poderosos que os de uma clava. Alcance: 2 quadrados.
+
+
+Chicote Laminado: corda ou couro com lâmina na ponta, usado para ataque e defesa. Usa uma mão, mas não permite carregar nada na mão inábil, por isso conta como arma de duas mãos. Alcance: 3 quadrados.
+
+
+Clava: bastão com cabeça maciça de ferro, usável com uma ou duas mãos; pode receber espinhos. Alcance: 1 quadrado.
+
+
+Escudo Longo (scutum): escudo de madeira retangular e côncavo dos legionários, que protege das canelas aos ombros e os flancos. Pesado e exige prática. Comum entre semideuses.
+
+
+Espada Longa: arma ofensiva de corte, afiada dos dois lados, com ponta capaz de grandes perfurações. Exige ambas as mãos.
+
+
+Foice Longa: foice balanceada e reforçada para combate, com cortes devastadores. Alcance: 3 quadrados.
+
+
+Hasta: lança mais comum, feita para combate corpo a corpo, mais longa e pesada que o pilo e o dardo, com lâmina larga e afiada nas laterais. Alcance: 2 quadrados (corpo a corpo) ou 4 (arremesso).
+
+
+Machado Grande: machado grande e pesado, favorito de pessoas de grande porte, com grande capacidade de dano.
+
+
+Rede: usada por gladiadores, com pequenas esferas metálicas nas pontas, para distrair ou capturar. Alcance: 5 quadrados.
+
+
+Fuscina: tridente do retiarius, o gladiador romano da rede. Três pontas perfurantes, arremessável como lança, mas com alcance menor por falta de aerodinâmica. Alcance: 6 quadrados.
+
+
+EQUIPAMENTOS E ARMADURAS
+
+
+Parma: escudo circular de madeira leve, do joelho ao ombro, usado por infantaria leve e cavalaria romanas.
+
+
+Pilo: lança de arremesso pesada, com design de arpão, quase impossível de arrancar. Se crava no escudo do adversário, que tende a largá-lo pelo peso. Alcance: 1 quadrado (corpo a corpo) ou 5 (arremesso).
+
+
+Projétil de Ponta Regular: pontas levemente afiadas, sem causar danos excessivos. Base de uma aljava comum: 8 de 15 projéteis.
+
+
+Projétil de Ponta de Campo: pontas mais afiadas, penetram mais e causam dano mais profundo. 3 de 15.
+
+
+Projétil de Ponta Judo: quatro pequenas garras cravam no alvo; costumam usar corda para puxar o objeto. 1 de 15.
+
+
+Projétil de Ponta Cega: sem ponta, com cilindros achatados de metal; usados em treinos ou para nocautear. 2 de 15.
+
+
+Projétil de Ponta de Pesca: pontas mais finas para velocidade e precisão; podem ter corda para escaladas ou para desarmar escudos fracos. 1 de 15.
+
+
+Broquel: escudo pequeno e arredondado, que pode ser arremessado como frisbee; não imobiliza o braço. Usado por qualquer semideus.
+
+
+Scutum: escudo romano do Acampamento Júpiter, feito de materiais resistentes como aço, muito pesado e que cobre boa parte do corpo.
+
+
+Armadura de Escamas: escamas metálicas interligadas, em formato de camisa; boa contra cortes, mas limita os braços.
+
+
+Armadura de Malha: anéis metálicos formando uma cota de malha; menos resistente que a de escamas, porém mais flexível e a única que pode ser escondida sob roupas.
+
+
+Armadura Segmentada: colete com ombreiras de tiras ou placas de ferro; a armadura romana mais famosa e resistente, mas a mais pesada.

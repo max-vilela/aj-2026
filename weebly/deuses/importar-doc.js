@@ -10,6 +10,7 @@ if (!entrada) { console.error("uso: node importar-doc.js <todos.txt>"); process.
 
 const ESTANDARTES = require("./estandartes.json");
 const AVISOS = require("./avisos.json");
+const AJUSTES = require("./ajustes.json");
 
 const ehMaiuscula = (l) => l === l.toUpperCase() && /[A-ZÀ-Ú]/.test(l);
 const MINUSCULAS = new Set(["do", "da", "de", "dos", "das", "e", "o", "a", "os", "as", "em", "no", "na"]);
@@ -98,6 +99,16 @@ for (const b of blocos) {
   const nome = b.slice(0, quebra).trim();
   const d = converter(nome, b.slice(quebra + 1));
   if (AVISOS[d.id]) d.aviso = AVISOS[d.id]; /* avisos.json: nota que fica acima da árvore */
+  if (AJUSTES[d.id]) {
+    /* ajustes.json: o que o documento não diz (serviços próprios, estandarte, trilhas alternativas) */
+    const { alternativas, estandarte, ...resto } = AJUSTES[d.id];
+    Object.assign(d, resto);
+    if (estandarte) d.estandarte = ESTANDARTES[estandarte] || d.estandarte;
+    const n = d.servicos.length;
+    d.passivas = d.passivas.slice(0, n);
+    d.ativas = d.ativas.slice(0, n);
+    for (const m of ["passivas", "ativas"]) d[m].forEach((t) => t.forEach((h) => { if ((alternativas || []).includes(h.id)) h.alternativa = true; }));
+  }
   const alvo = path.join(__dirname, d.id + ".json");
   /* mantém o que já foi revisado à mão (ícones, imagem) */
   if (fs.existsSync(alvo)) {
@@ -114,5 +125,9 @@ for (const b of blocos) {
   console.log(d.id.padEnd(12) + " passivas " + c("passivas").padEnd(14) + " ativas " + c("ativas") +
     (d.estandarte ? "" : "   SEM ESTANDARTE") + (d.destaque ? "" : "   sem destaque"));
 }
-fs.writeFileSync(path.join(__dirname, "lista.json"), JSON.stringify(ids, null, 2) + "\n", "utf8");
+/* importar só algumas abas não pode apagar a lista: ela acumula, na ordem em que cada deus entrou */
+const arquivoLista = path.join(__dirname, "lista.json");
+const jaExistentes = fs.existsSync(arquivoLista) ? JSON.parse(fs.readFileSync(arquivoLista, "utf8")) : [];
+const todosIds = jaExistentes.concat(ids.filter((x) => jaExistentes.indexOf(x) < 0));
+fs.writeFileSync(arquivoLista, JSON.stringify(todosIds, null, 2) + "\n", "utf8");
 console.log("\n" + ids.length + " deuses: " + ids.join(", "));

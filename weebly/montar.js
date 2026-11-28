@@ -108,7 +108,7 @@ body { font-size: 0.94rem; font-weight: 400; }
 .weebly-rodape { padding: 1rem 1rem 2rem; text-align: center; font-size: 0.8rem; color: var(--tinta-suave); }
 .weebly-rodape a { color: inherit; }
 `;
-gravar("weebly/style.css", cssTumblr.trimEnd() + "\n\n/* ---------- Ajustes das páginas (Panteão em imagem, gaveta do menu) ---------- */\n" + cssExtra.trim() + "\n" + cssWeebly + "\n" + ler("weebly/deuses.css"));
+gravar("weebly/style.css", cssTumblr.trimEnd() + "\n\n/* ---------- Ajustes das páginas (Panteão em imagem, gaveta do menu) ---------- */\n" + cssExtra.trim() + "\n" + cssWeebly + "\n" + ler("weebly/deuses.css") + "\n" + ler("weebly/conteudo.css"));
 
 /* ---------- scripts ---------- */
 const siteJs = `/* Scripts compartilhados do site: marca a página atual no menu, fecha janelas com Esc,
@@ -278,7 +278,10 @@ const listaCronologia = '<ol class="anais">' + olCronologia.miolo.split("\n").ma
 
 const conteudos = {};
 for (const [slug, titulo, descricao] of PAGINAS) {
-  conteudos[slug] = slug === "cronologia" ? listaCronologia : listaPlaceholder(titulo, descricao);
+  const pronto = path.join(RAIZ, "weebly/conteudo/" + slug + ".html");
+  conteudos[slug] = slug === "cronologia" ? listaCronologia
+    : fs.existsSync(pronto) ? `<div class="conteudo-texto">\n${ler("weebly/conteudo/" + slug + ".html")}</div>\n`
+    : listaPlaceholder(titulo, descricao);
   gravar("weebly/paginas/" + slug + ".html", conteudos[slug]);
 }
 const htmlHome = `${htmlCarregamento}

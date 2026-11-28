@@ -1,0 +1,16 @@
+{
+  "amazonas": {
+    "servicos": ["Amazona", "Rainha"],
+    "curtos": ["Amazona", "Rainha"],
+    "rotulo": "Posto",
+    "notaAtivas": ""
+  },
+  "campeoes-de-hercules": {
+    "estandarte": "Campeões de Hércules",
+    "alternativas": ["caminho-belico-p", "caminho-do-punho-p"],
+    "aviso": {
+      "titulo": "Dois caminhos no Primeiro Serviço",
+      "texto": "No Primeiro Serviço o Campeão escolhe um caminho: o Caminho Bélico, com um armamento à escolha, ou o Caminho do Punho, para quem abre mão das armas. Cada caminho define a habilidade ativa desse serviço: Lâmina do Herói para quem empunha uma arma, Onda Sísmica para quem luta com os punhos."
+    }
+  }
+}

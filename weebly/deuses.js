@@ -101,11 +101,11 @@
       arvore.appendChild(aviso);
     }
     var controle = criar("div", "arvore__controle");
-    controle.appendChild(criar("span", "arvore__rotulo", "Anos de serviço"));
+    controle.appendChild(criar("span", "arvore__rotulo", d.rotulo || "Anos de serviço"));
     var grupo = criar("div", "arvore__niveis");
     grupo.setAttribute("role", "radiogroup");
-    grupo.setAttribute("aria-label", "Anos de serviço");
-    var curtos = ["Probatio", "1º", "2º", "3º", "4º", "5º"];
+    grupo.setAttribute("aria-label", d.rotulo || "Anos de serviço");
+    var curtos = d.curtos || ["Probatio", "1º", "2º", "3º", "4º", "5º"];
     d.servicos.forEach(function (nome, i) {
       var b = criar("button", "arvore__nivel", curtos[i] || nome);
       b.type = "button";
@@ -142,7 +142,8 @@
       criar("span", "arvore__vazio"),
       criar("h4", "arvore__coluna arvore__coluna--ativas", "Habilidades ativas"),
     ];
-    topo[2].appendChild(criar("span", "arvore__nota", "1 por serviço, de qualquer trilha"));
+    if (d.notaAtivas !== "")
+      topo[2].appendChild(criar("span", "arvore__nota", d.notaAtivas || "1 por serviço, de qualquer trilha"));
     topo.forEach(function (e) {
       grade.appendChild(e);
     });
@@ -316,7 +317,7 @@
           var apagada = t > estado.nivel ? " arvore__linha--apagada" : "";
 
           var porAnimal = tier.some(function (h) {
-            return /\[.+\]/.test(h.nome);
+            return h.alternativa || /\[.+\]/.test(h.nome);
           });
           if (tipo === "passivas" && tier.length > 1 && !porAnimal) {
             for (var i = 0; i < tier.length - 1; i++) {

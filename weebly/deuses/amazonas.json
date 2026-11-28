@@ -1,0 +1,95 @@
+{
+  "id": "amazonas",
+  "nome": "Amazonas",
+  "estandarte": "https://i.imgur.com/ztYypx6.png",
+  "titulo": "",
+  "introducao": [
+    "As Amazonas existem há milhares de anos como uma sociedade matriarcal fundada por Otrera, companheira de Marte, o deus da guerra. Ao longo da história, travaram conflitos conhecidos como Amazonomaquia contra herois como Hércules, Teseu e Belerofonte. Na Guerra de Tróia, lutaram como aliadas do rei Príamo, e foi ali que Pentesileia, uma de suas rainhas, caiu diante de Aquiles. Em algum momento de sua história inicial, entraram em conflito com Baco e seus seguidores, e a disputa quase resultou na destruição do povo.",
+    "Milhares de anos depois, as Amazonas fundaram a Amazon.com, empresa que serve de fachada tanto para o mundo mortal quanto para o imortal. Para os mortais, ela é uma gigante do comércio, com armazéns, rotas de entrega e funcionárias em todos os continentes. Para os semideuses, é o disfarce de uma estrutura militar completa, com treinamento diário, caçadas a monstros e uma hierarquia rígida, sustentada pelo lucro de um negócio que o mundo inteiro conhece.",
+    "Para ser aceita entre elas, a candidata precisa provar sua coragem e jurar fidelidade à Rainha e ao grupo. Em troca, recebe um lar, uma família de combate e a proteção de uma das tropas mais temidas do mundo semideus. Quem rompe o juramento ou deserta enfrenta punições severas. As Amazonas não costumam firmar alianças gratuitas e tratam semideuses de fora com desconfiança, especialmente aqueles que chegam pedindo favores sem nada a oferecer.",
+    "Em relação à Legião, a postura delas é de neutralidade cautelosa. Compartilham com os romanos a devoção a Marte, o respeito pela disciplina e a vocação para a guerra, mas guardam sua independência e tratam cada acordo como uma negociação. Para o jogador, cruzar o caminho de uma amazona pode render uma aliada valiosa ou uma inimiga persistente, e a diferença quase sempre depende de como ele se comporta no primeiro encontro."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Amazona",
+    "Rainha"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Voz de Comando",
+        "texto": "Abençoada por Juno, a guerreira tem uma presença que chama a atenção por onde passa. Suas palavras sempre pesam, e até os filhos de Júpiter são obrigados a ouvi-la, o que faz dela uma candidata natural a posições de liderança.\n\nO efeito é mais forte sobre os homens, que a Amazona costuma menosprezar. Eles a enxergam como superior e se sentem inseguros e intimidados diante dela. Com as mulheres, a aura se inverte: aliadas veem nela um exemplo a seguir e ganham confiança e determinação.",
+        "grau": "",
+        "id": "voz-de-comando-p",
+        "servico": 0,
+        "icone": "amazonas-voz-de-comando-p.jpg"
+      },
+      {
+        "nome": "Ardor da Cavalaria",
+        "texto": "A Amazona recebe uma montaria, um cavalo comum, e luta com talento especial sobre ela. Cavalga sem segurar as rédeas, com um equilíbrio e uma sincronia raros com o animal. Por isso consegue empunhar arma e escudo, usar uma arma de duas mãos ou disparar flechas do dorso do cavalo, além de executar manobras difíceis e arriscadas sem cair. Uma vez por combate, o animal desvia de três ataques seguidos.",
+        "grau": "",
+        "id": "ardor-da-cavalaria-p",
+        "servico": 0,
+        "icone": "amazonas-ardor-da-cavalaria-p.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Cinta da Soberana",
+        "texto": "O cinturão mágico de Hipólita, a rainha amazona mais famosa, simboliza a superioridade feminina, o poder, a beleza e a força das guerreiras.\n\nA cinta aguça os sentidos da portadora, que passa a rastrear presas, enxergar no escuro e perceber a presença de outras pessoas em uma área de 5x5. Ela também nunca é pega de surpresa e nota ataques que vêm até pelas costas. Os reflexos ficam mais rápidos, e a força e a resistência se igualam às dos filhos de Belona ou de Marte, o que a transforma em uma verdadeira máquina de guerra.\n\nEnquanto usa o cinturão, a beleza e a imponência da rainha também crescem, e sua influência fica ainda maior sobre os homens, que a respeitam independentemente de posição ou poder.",
+        "grau": "",
+        "id": "cinta-da-soberana-p",
+        "servico": 1,
+        "icone": "amazonas-cinta-da-soberana-p.jpg"
+      }
+    ]
+  ],
+  "ativas": [
+    [
+      {
+        "nome": "Olhar de Caçadora",
+        "texto": "Nos tempos antigos, as Amazonas eram chamadas de androktones, \"matadoras de homens\", e cultivavam a ideia de que a mulher é superior ao sexo oposto. Em combate contra mulheres que não sejam Amazonas e, sobretudo, contra homens, a guerreira intimida o adversário com os olhos, que se tornam vermelhos e cintilantes. O alvo passa a temer que ela o mate ali mesmo e não ataca.\n\nEm mulheres, o efeito dura um turno. Contra homens, ou quando a Amazona foi desrespeitada, a duração é de três turnos. A habilidade funciona até contra filhos dos deuses maiores, divindades e monstros.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "olhar-de-cacadora-a",
+        "servico": 0,
+        "icone": "amazonas-olhar-de-cacadora-a.jpg"
+      },
+      {
+        "nome": "Roda de Fogo",
+        "texto": "Ao partir para a ofensiva com uma arma de curta distância, como uma espada, a Amazona gira a lâmina em seu próprio eixo vertical durante o primeiro turno, criando atrito no ar. Em seguida, chamas se espalham pela ponta da arma e ela lança um vórtice cortante em linha reta, com velocidade implacável, até 5 quadrados de distância.\n\nTodos os alvos alinhados sofrem queimaduras de até terceiro grau e cortes severos, conforme a proteção que usarem.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "roda-de-fogo-a",
+        "servico": 0,
+        "icone": "amazonas-roda-de-fogo-a.jpg"
+      },
+      {
+        "nome": "Sangue Fervente",
+        "texto": "Quando é desrespeitada em combate ou atacada de forma covarde, a Amazona deixa o orgulho tomar conta e entra em um estado de fúria que dura dois turnos. Nesse período, sua força e sua velocidade aumentam. Ela corre 4 quadrados por ação, dá saltos enormes, desvia duas vezes seguidas e pode atacar duas vezes no mesmo turno, o que dificulta a defesa ou a esquiva quando os dois golpes miram o mesmo alvo.\n\nO estado queima grande parte da adrenalina do corpo, e ao fim a guerreira fica muito cansada. Por isso, embora seja possível, não é indicado usá-lo mais de uma vez no mesmo combate: a falta de energia pode fazê-la desmaiar e entrar em uma espécie de coma.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "sangue-fervente-a",
+        "servico": 0,
+        "icone": "amazonas-sangue-fervente-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Vontade da Rainha",
+        "texto": "A superioridade da rainha das Amazonas é tamanha que ela consegue escravizar homens e fazê-los cumprir seus desejos. O poder age como uma espécie de hipnose: quando a rainha se concentra em um alvo e dá uma ordem, ele é obrigado a obedecer, desde que o comando não ponha a vida dele diretamente em risco, como ordenar que se mate.\n\nQuanto mais complexa a ordem, mais energia a rainha gasta e mais concentração precisa manter para que o alvo não se liberte. Ordens simples exigem pouca concentração, e a vítima só se livra da influência depois de cumprir o que lhe foi mandado. O poder funciona contra humanos, monstros e seres divinos.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "vontade-da-rainha-a",
+        "servico": 1,
+        "icone": "amazonas-vontade-da-rainha-a.jpg"
+      }
+    ]
+  ],
+  "curtos": [
+    "Amazona",
+    "Rainha"
+  ],
+  "rotulo": "Posto",
+  "notaAtivas": ""
+}
