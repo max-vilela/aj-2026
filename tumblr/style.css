@@ -755,8 +755,83 @@ html:has(.panteao__toggle:checked) {
     animation: aparecer 0.3s ease-out both;
   }
 
+  body:has(.panteao__toggle:checked) .panteao__fundo {
+    animation: panteao-fundo 0.5s ease-out both;
+  }
+
   body:has(.panteao__toggle:checked) .panteao__caixa {
-    animation: surgir 0.4s cubic-bezier(0.22, 0.8, 0.24, 1) both;
+    animation: panteao-abrir 0.65s cubic-bezier(0.2, 0.85, 0.25, 1) both;
+  }
+
+  /* o louro de cada grupo se desenha do meio para as pontas, e os estandartes sobem um a um */
+  body:has(.panteao__toggle:checked) .pt-titulo__louro {
+    animation: panteao-louro 0.7s cubic-bezier(0.3, 0.7, 0.2, 1) calc(0.3s + var(--g, 0) * 0.14s) both;
+  }
+
+  body:has(.panteao__toggle:checked) .pt-titulo h2 {
+    animation: panteao-subir 0.5s ease-out calc(0.4s + var(--g, 0) * 0.14s) both;
+  }
+
+  body:has(.panteao__toggle:checked) .pt-fileira li {
+    animation: panteao-estandarte 0.6s cubic-bezier(0.2, 0.85, 0.25, 1) calc(0.45s + var(--g, 0) * 0.14s + var(--i, 0) * 0.05s) both;
+  }
+
+  .pt-grupo:nth-of-type(1) { --g: 0; }
+  .pt-grupo:nth-of-type(2) { --g: 1; }
+  .pt-grupo:nth-of-type(3) { --g: 2; }
+  .pt-grupo:nth-of-type(4) { --g: 3; }
+  .pt-grupo:nth-of-type(5) { --g: 4; }
+  .pt-fileira li:nth-child(1) { --i: 0; }
+  .pt-fileira li:nth-child(2) { --i: 1; }
+  .pt-fileira li:nth-child(3) { --i: 2; }
+  .pt-fileira li:nth-child(4) { --i: 3; }
+  .pt-fileira li:nth-child(5) { --i: 4; }
+  .pt-fileira li:nth-child(6) { --i: 5; }
+  .pt-fileira li:nth-child(7) { --i: 6; }
+  .pt-fileira li:nth-child(8) { --i: 7; }
+  .pt-fileira li:nth-child(9) { --i: 8; }
+  .pt-fileira li:nth-child(10) { --i: 9; }
+  .pt-fileira li:nth-child(n + 11) { --i: 10; }
+}
+
+@keyframes panteao-fundo {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0);
+  }
+}
+
+@keyframes panteao-abrir {
+  from {
+    opacity: 0;
+    scale: 0.94;
+    translate: 0 1.5rem;
+    filter: brightness(1.25);
+  }
+  60% {
+    filter: brightness(1.05);
+  }
+}
+
+@keyframes panteao-louro {
+  from {
+    opacity: 0;
+    scale: 0 1;
+  }
+}
+
+@keyframes panteao-subir {
+  from {
+    opacity: 0;
+    translate: 0 0.5rem;
+  }
+}
+
+@keyframes panteao-estandarte {
+  from {
+    opacity: 0;
+    scale: 0.9;
+    translate: 0 1rem;
   }
 }
 
