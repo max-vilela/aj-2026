@@ -70,6 +70,15 @@ async function main() {
   /* tudo vira WebP (mantém a transparência): o site cai de 55 MB para menos de 10 MB */
   execFileSync(process.execPath, [W("otimizar-imagens.js"), CACHE, CACHE_WEBP, QUALIDADE], { stdio: "inherit" });
   for (const [id] of usadas) copiar(path.join(CACHE_WEBP, id + ".webp"), "assets/img/" + id + ".webp");
+  /* entidades e seres têm banner próprio (weebly/imagens/estandartes); o resto vem do imgur */
+  const PROVISORIO = "https://i\.imgur\.com/ztYypx6\.png";
+  const BANNERS = { "Amazonas": "entidade_amazonas", "Campeões de Hércules": "entidade_herois_de_hercules", "Faunos": "ser_faunos", "Lares": "ser_lares", "Ninfas": "ser_ninfas" };
+  const bannersProprios = (t) => {
+    for (const [nome, arq] of Object.entries(BANNERS)) {
+      t = t.replace(new RegExp("(<img[^>]*?src=\")" + PROVISORIO + "(\"[^>]*>\s*<span[^>]*>\s*" + nome + "\s*</span>)", "g"), "$1/assets/estandartes/" + arq + ".webp$2");
+    }
+    return t;
+  };
   const local = (t) => t.replace(IMGUR, (_, id) => "/assets/img/" + id + ".webp");
 
   /* ---------- páginas ---------- */
@@ -87,7 +96,7 @@ async function main() {
       .split('"../imagens/').join('"/assets/imagens/')
       .replace(/<script[^>]*\/files\/theme\/[^>]*><\/script>\s*/g, "")
       .replace("Rodapé do Weebly (exemplo)", rodape);
-    t = local(t);
+    t = local(bannersProprios(t));
     const titulo = ehHome ? "Acampamento Júpiter" : (TITULOS[slug] || slug) + " | Acampamento Júpiter";
     const url = DOMINIO + (ehHome ? "/" : "/" + slug + ".html");
     const cabeca = [
@@ -109,9 +118,17 @@ async function main() {
   copiar(W("style.css"), "assets/style.css");
   gravar("assets/style.css", local(css).split('url("imagens/').join('url("/assets/imagens/'));
   for (const f of ["site.js", "carregamento.js", "deuses.js"]) copiar(W(f), "assets/" + f);
-  for (const f of fs.readdirSync(W("imagens"))) copiar(W("imagens", f), "assets/imagens/" + f);
+  for (const f of fs.readdirSync(W("imagens"))) if (fs.statSync(W("imagens", f)).isFile()) copiar(W("imagens", f), "assets/imagens/" + f);
+  const cacheEstandartes = W("hospedagem-cache-estandartes");
+  execFileSync(process.execPath, [W("otimizar-imagens.js"), W("imagens", "estandartes"), cacheEstandartes, QUALIDADE], { stdio: "inherit" });
+  for (const f of fs.readdirSync(cacheEstandartes)) copiar(path.join(cacheEstandartes, f), "assets/estandartes/" + f);
   const iconeWebp = (t) => t.replace(/("icone": ?"[^"]+)\.(?:png|jpe?g)"/g, '$1.webp"');
-  for (const j of jsons) gravar("assets/deuses/" + j, iconeWebp(local(dados[j])));
+  const bannerJson = { "amazonas.json": "entidade_amazonas", "campeoes-de-hercules.json": "entidade_herois_de_hercules" };
+  for (const j of jsons) {
+    let t = dados[j];
+    if (bannerJson[j]) t = t.replace(new RegExp(PROVISORIO), "/assets/estandartes/" + bannerJson[j] + ".webp");
+    gravar("assets/deuses/" + j, iconeWebp(local(t)));
+  }
   const pastaIcones = W("deuses", "icones");
   const cacheIcones = W("hospedagem-cache-icones");
   execFileSync(process.execPath, [W("otimizar-imagens.js"), pastaIcones, cacheIcones, QUALIDADE], { stdio: "inherit" });
