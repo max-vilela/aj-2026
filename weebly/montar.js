@@ -228,6 +228,8 @@ const ol = entre(corpo, '<ol class="anais">', "</ol>");
 corpo = corpo.slice(0, ol.a) + '{{#sections}}\n        <div class="conteudo">{content}</div>\n      {{/sections}}' + corpo.slice(ol.fimTotal);
 const SLUGS = PAGINAS.map((p) => p[0]);
 for (const s of SLUGS) corpo = corpo.split('href="/' + s + '"').join('href="/' + s + '.html"');
+/* no menu, o Mercado ocupa o lugar de Conquistas (a página de Conquistas continua existindo, sem link) */
+corpo = corpo.split('<a href="/conquistas.html">Conquistas</a>').join('<a href="/mercado.html">Mercado</a>');
 corpo = corpo.split(' aria-current="page"').join("");
 /* Panteão: cada deus com habilidades prontas ganha link para a sua página */
 const NOME_DEUS = {};
