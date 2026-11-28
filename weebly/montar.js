@@ -279,7 +279,9 @@ const listaCronologia = '<ol class="anais">' + olCronologia.miolo.split("\n").ma
 const conteudos = {};
 for (const [slug, titulo, descricao] of PAGINAS) {
   const pronto = path.join(RAIZ, "weebly/conteudo/" + slug + ".html");
+  const emAnais = path.join(RAIZ, "weebly/conteudo/" + slug + ".anais.html");
   conteudos[slug] = slug === "cronologia" ? listaCronologia
+    : fs.existsSync(emAnais) ? ler("weebly/conteudo/" + slug + ".anais.html")
     : fs.existsSync(pronto) ? `<div class="conteudo-texto">\n${ler("weebly/conteudo/" + slug + ".html")}</div>\n`
     : listaPlaceholder(titulo, descricao);
   gravar("weebly/paginas/" + slug + ".html", conteudos[slug]);

@@ -94,6 +94,7 @@ async function main() {
       .split('src="../deuses.js"').join('src="/assets/deuses.js"')
       .split('data-base="../deuses/"').join('data-base="/assets/deuses/"')
       .split('"../imagens/').join('"/assets/imagens/')
+      .split("(../imagens/").join("(/assets/imagens/")
       .replace(/<script[^>]*\/files\/theme\/[^>]*><\/script>\s*/g, "")
       .replace("Rodapé do Weebly (exemplo)", rodape);
     t = local(bannersProprios(t));

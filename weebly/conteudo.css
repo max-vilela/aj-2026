@@ -202,3 +202,44 @@
 #wsite-content .conteudo-texto .arma__alcance { font-family: var(--fonte-texto) !important; font-size: 0.72rem !important; font-weight: 400 !important; }
 #wsite-content .conteudo-texto .gens__nome { font-family: var(--fonte-titulo) !important; font-size: 1.05rem !important; font-weight: 600 !important; }
 #wsite-content .conteudo-texto .gens__linha { font-family: var(--fonte-titulo) !important; font-size: 0.7rem !important; }
+
+/* Páginas em formato de anais (Trama, Conquistas, Coortes) */
+.ano__apelido {
+  margin: -0.4rem 0 1.1rem;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+
+.ano__texto .epigrafe {
+  margin: 0 0 1rem;
+  padding: 0 0 0 1.1rem;
+  border-left: 2px solid var(--ouro);
+  font-style: italic;
+  color: var(--tinta-suave);
+}
+
+.ano__texto .epigrafe cite {
+  display: block;
+  margin-top: 0.4rem;
+  text-align: right;
+  font-style: normal;
+  font-family: var(--fonte-titulo);
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.ano__texto .lema {
+  margin: 1.4rem auto 0;
+  text-align: center;
+}
+
+.ano__texto .lema p { margin: 0; text-align: center; }
+.ano__texto .lema p:first-child { font-family: var(--fonte-titulo); letter-spacing: 0.12em; color: var(--purpura); }
+.ano__texto .lema p:last-child { font-size: 0.92rem; color: var(--tinta-suave); }
+
+#wsite-content .ano__apelido { font-family: var(--fonte-titulo) !important; font-size: 0.8rem !important; }
