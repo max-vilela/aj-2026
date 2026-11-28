@@ -12,7 +12,7 @@ const fs = require("fs");
 const path = require("path");
 
 const RAIZ = path.resolve(__dirname, "..");
-const TAG = "63c45676e9971ca23a92f79e2435f7d2e1bd2791";  /* commit publicado; o jsDelivr serve por hash */
+const TAG = "fa24f79416058c293bd8cf58305a4e6ea90522ae";  /* commit publicado; o jsDelivr serve por hash */
 const CDN = "https://cdn.jsdelivr.net/gh/max-vilela/aj-2026@" + TAG + "/weebly";
 
 const ler = (p) => fs.readFileSync(path.join(RAIZ, p), "utf8").replace(/\r\n/g, "\n");
