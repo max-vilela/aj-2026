@@ -20,7 +20,7 @@
     [
       {
         "nome": "Arsenal Prático",
-        "texto": "O legionário tem no sangue o desejo pela guerra, possuindo uma afinidade assassina e instintiva com qualquer instrumento capaz de tirar uma vida. Mesmo que nunca tenha pisado nos campos de treino, suas mãos se moldam perfeitamente ao cabo de um gládio romano, à empunhadura de um arco longo ou até mesmo ao cabo de uma ferramenta improvisada. Ele consegue manejar qualquer arma com uma precisão intermediária imediata, o que garante que ele nunca aja de forma desajeitada.",
+        "texto": "Submetido desde cedo à rigorosa doutrina marcial das legiões romanas, o semideus desenvolve intimidade absoluta com o manuseio de armamentos bélicos. Ao ingressar na Legião, o jogador escolhe uma categoria específica de arma branca e de disparo — como gládios, lanças, arcos e escudos — para deter perícia avançada permanente em seu manejo. Sob essa especialização contínua, o legionário realiza trocas de guarda instantâneas, mantém o equilíbrio perfeito mesmo em terrenos irregulares e aproveita brechas mínimas na defesa adversária com precisão cirúrgica.",
         "grau": "",
         "id": "arsenal-pratico-p",
         "servico": 0,
@@ -28,75 +28,48 @@
       },
       {
         "nome": "Sentido de Trincheira",
-        "texto": "O corpo do legionário reage ao perigo iminente antes mesmo que sua mente consciente consiga processar a ameaça. Essa percepção aguçada funciona como um sexto sentido militar mecânico, permitindo que o recruta sinta o deslocamento do ar ou o brilho do metal hostil vindo em sua direção, sendo totalmente capaz de antecipar e bloquear golpes desferidos contra suas costas. Contudo, esse reflexo motor se baseia na leitura do espaço ao seu redor, o que significa que ele falha se o ataque físico a menos de dois quadrados de distância.",
+        "texto": "Forjado pelo instinto bélico que corre nas veias dos descendentes de Marte, o corpo do legionário reage ao perigo iminente antes mesmo que sua mente consciente processe a ameaça. Essa percepção funciona como um sexto sentido militar aguçado que lê o deslocamento brusco do ar e o som metálico de armas hostis fora do seu campo de visão, falhando apenas contra adversários que empreguem habilidades furtivas específicas para ocultar a própria presença e seus movimentos. Quando detecta emboscadas comuns vindas de seus pontos cegos, o recruta vira-se por reflexo puro para erguer o escudo e desviar de projéteis e lâminas direcionados contra suas costas.",
         "grau": "",
         "id": "sentido-de-trincheira-p",
         "servico": 0,
         "icone": "marte-sentido-de-trincheira-p.jpg"
       }
     ],
+    [],
     [
       {
-        "nome": "Resiliência Bélica",
-        "texto": "O sangue do deus da guerra altera a fiação do sistema nervoso do legionário, modificando permanentemente a forma como seu organismo processa o trauma físico. O semideus possui uma tolerância à dor extremamente elevada, o que impede que espasmos musculares, fraturas leves e choques mecânicos interrompam a fluidez de seus movimentos durante o combate. Seus músculos continuam a responder com força total mesmo sob o impacto de golpes pesados, anulando qualquer tipo de penalidade física por atordoamento.",
+        "nome": "Constituição de Ferro",
+        "texto": "O sangue do deus da guerra altera o sistema nervoso e a musculatura do legionário, removendo os freios naturais de autopreservação do corpo humano para transformar o semideus em uma máquina imparável de combate. Essa adaptação biológica suprime o processamento comum da dor e impede que espasmos musculares, fraturas leves e choques mecânicos interrompam a fluidez de seus movimentos, anulando penalidades físicas por atordoamento. Sem os limites da fadiga e da dor para conter sua explosão muscular, seus ataques corpo a corpo contra oponentes de porte humanoide carregam uma potência bruta esmagadora que rompe a estabilidade do defensor. Mesmo quando o adversário bloqueia o golpe com um escudo rígido, a força desmedida empurra o alvo obrigatoriamente um quadrado para trás, impedindo que ele sustente sua posição original.",
         "grau": "",
-        "id": "resiliencia-belica-p",
-        "servico": 1,
-        "icone": "marte-resiliencia-belica-p.jpg"
-      }
-    ],
-    [
-      {
-        "nome": "Fibra Muscular",
-        "texto": "O treinamento ostensivo do legionário aliado com sua genética divina garante uma hipertrofia pesada na musculatura dos braços, aumentando a força de explosão em qualquer golpe físico. Seus ataques corporais carregam uma potência bruta esmagadora. Sempre que o semideus ataca um adversário, a força concentrada é tão violenta que quebra a estabilidade do defensor. Mesmo que o oponente bloqueie o golpe usando um escudo rígido, a força empurra o alvo obrigatoriamente um quadrado para trás, impedindo que ele sustente a posição original.",
-        "grau": "",
-        "id": "fibra-muscular-p",
+        "id": "constituicao-de-ferro-p",
         "servico": 2,
-        "icone": "marte-fibra-muscular-p.jpg"
+        "icone": "marte-constituicao-de-ferro-p.png"
       }
     ],
+    [],
     [
       {
         "nome": "Presença de Comando",
-        "texto": "O porte físico do legionário e sua postura de combate exalam a autoridade pesada do deus da guerra, estabelecendo uma área de influência física imediata que se estende por um perímetro de até quatro quadrados ao redor do seu corpo. Sempre que um inimigo entra nessa área de influência, o peso opressor da presença do semideus sobrecarrega os reflexos do alvo de forma automática. Esse travamento impede que o oponente consiga realizar jogadas de investida correndo, limitando o deslocamento do adversário a apenas um quadrado por turno enquanto ele permanecer dentro dessa área de influência.",
+        "texto": "O porte imponente do legionário e sua postura marcial exalam a autoridade esmagadora de Marte, estabelecendo uma zona de pressão física imediata que se estende por um perímetro de até quatro quadrados ao redor de seu corpo. Sempre que um adversário de patente igual e inferior adentra esse espaço, deixando de fora apenas monstros colossais que ignoram a intimidação comum, o peso opressor da presença do semideus sobrecarrega os reflexos e o ritmo respiratório do alvo de forma automática. Esse travamento tático impede que o oponente execute investidas correndo e manobras acrobáticas bruscas, limitando o deslocamento do inimigo a apenas dois quadrados por turno enquanto permanecer sob o domínio dessa área de influência.\n\n________________",
         "grau": "",
         "id": "presenca-de-comando-p",
-        "servico": 3,
+        "servico": 4,
         "icone": "marte-presenca-de-comando-p.jpg"
       }
     ],
-    [
-      {
-        "nome": "Casca Grossa",
-        "texto": "O treinamento contínuo com armaduras pesadas expande a densidade óssea e a rigidez da caixa torácica do legionário. Essa alteração permanente blinda os órgãos internos contra traumas causados por impactos contundentes. Sempre que o filho de Marte é atingido por golpes de marretas, escudos, quedas e arremessos que normalmente esmagariam seus ossos, sua estrutura esquelética absorve a energia do choque de forma mecânica, reduzindo o impacto recebido pela metade e impedindo fraturas internas.",
-        "grau": "",
-        "id": "casca-grossa-p",
-        "servico": 4,
-        "icone": "marte-casca-grossa-p.jpg"
-      }
-    ],
-    [
-      {
-        "nome": "Corpo Renovado",
-        "texto": "O vigor físico do legionário atinge o ápice, permitindo que seu metabolismo neutralize o cansaço do combate de forma instantânea. No momento exato em que o filho de Marte finaliza um adversário através de um confronto corpo a corpo, a adrenalina da vitória gera uma descarga física que limpa todo o cansaço acumulado.\n\n________________",
-        "grau": "",
-        "id": "corpo-renovado-p",
-        "servico": 5,
-        "icone": "marte-corpo-renovado-p.jpg"
-      }
-    ]
+    []
   ],
   "ativas": [
     [],
     [
       {
-        "nome": "Gatilho Bélico",
-        "texto": "O legionário estende a mão e envolve sua arma com uma aura avermelhada que altera temporariamente a física do objeto. No momento em que desfere o próximo golpe físico, o armamento libera um estalo seco e uma onda de impacto invisível contra o alvo. Esse choque cinético joga o inimigo a dois quadrados de distância para trás, sem que o semideus precise sair do lugar para empurrá-lo.",
+        "nome": "Golpe de Aríete",
+        "texto": "O legionário concentra sua energia bélica nos músculos dos ombros e da empunhadura para desferir uma investida perfurante de altíssimo impacto contra um alvo adjacente. Ao atingir a guarda adversária, a força concentrada do golpe gera uma vibração brusca que atravessa o bloqueio físico e provoca dormência imediata no braço de apoio do oponente durante um turno.",
         "reposicao": "5 turnos",
         "grau": "",
-        "id": "gatilho-belico-a",
+        "id": "golpe-de-ariete-a",
         "servico": 1,
-        "icone": "marte-gatilho-belico-a.jpg"
+        "icone": "marte-golpe-de-ariete-a.jpg"
       },
       {
         "nome": "Corte da Falange",
@@ -130,13 +103,13 @@
         "icone": "marte-duelo-de-linha-a.jpg"
       },
       {
-        "nome": "Reivindicação da Arma",
-        "texto": "O semideus estende a mão aberta em direção a um adversário que esteja empunhando uma arma metálica dentro de sua área de influência de até três quadrados. Invocando o domínio de seu pai sobre o metal bélico, uma força de atração invisível arranca o armamento diretamente da palma do oponente, fazendo o objeto voar pelo ar até encaixar perfeitamente nos punhos do filho de Marte.",
+        "nome": "Telumcinese",
+        "texto": "Manifestando a autoridade primordial de Marte sobre toda a matéria forjada para a guerra, o legionário estabelece um elo telecinético direto com os armamentos ao seu redor durante quatro turnos. Esse domínio mental abrange a vasta diversidade do arsenal bélico — alcançando espadas, lanças, adagas, machados, flechas e escudos metálicos — e envolve cada peça escolhida com um brilho dourado olímpico que as ergue no ar sob o comando exclusivo da vontade do semideus. Para manter o controle preciso e seguro em combate, a mente do legionário sustenta até duas armas livres simultaneamente em um perímetro de seis quadrados, permanecendo incapaz de arrancar equipamentos firmemente empunhados por outros combatentes e sem afetar relíquias divinas vinculadas aos seus portadores. Ao fim dos quatro turnos, a aura dourada dissipa-se e as armas retornam ao solo intactas.",
         "reposicao": "2 vez por batalha",
         "grau": "",
-        "id": "reivindicacao-da-arma-a",
+        "id": "telumcinese-a",
         "servico": 3,
-        "icone": "marte-reivindicacao-da-arma-a.jpg"
+        "icone": "marte-telumcinese-a.png"
       }
     ],
     [
@@ -159,6 +132,15 @@
         "id": "legiao-ferrata-a",
         "servico": 5,
         "icone": "marte-legiao-ferrata-a.png"
+      },
+      {
+        "nome": "Marte Ultor",
+        "texto": "O semideus é temporariamente eleito por Marte como seu campeão, recebendo uma parcela extraordinária de sua autoridade divina sobre a guerra. Durante três rodadas, seus reflexos, instintos e perícias marciais atingem o pináculo, tornando-o praticamente invencível em combate. O legionário consegue defender ou esquivar de até três ataques de uma vez, bem como revidar cada um deles. Quando algo o atinge, sempre é convenientemente num escudo ou parte proeminente da armadura.",
+        "reposicao": "1 vez ao dia",
+        "grau": "",
+        "id": "marte-ultor-a",
+        "servico": 5,
+        "icone": "marte-marte-ultor-a.png"
       }
     ]
   ]

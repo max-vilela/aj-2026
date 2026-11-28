@@ -1,0 +1,138 @@
+{
+  "id": "arcus",
+  "nome": "Arcus",
+  "estandarte": "https://i.imgur.com/mHAWlb4.png",
+  "titulo": "",
+  "introducao": [],
+  "destaque": {
+    "titulo": "Arcus",
+    "texto": "Deusa do Arco-Íris, das Mensagens e da Luz\n\nNos registros antigos do panteão romano, Arcus surge como a manifestação celeste da luz refratada, a ponte que costura o firmamento aos domínios mortais sempre que as tempestades recuam. Como mensageira pessoal de Juno, ela detém a velocidade absoluta da luz e a clareza de visão necessária para cruzar territórios hostis sem jamais ser interceptada. Para o espírito prático de Roma, sua divindade vai muito além da beleza efêmera das cores no céu; ela representa o fluxo vital de informações que mantém um império unido, a precisão dos sinais que guiam as tropas na névoa e o aviso solene antes do juízo divino.\n\nA herança dessa divindade molda semideuses marcados por uma energia inquieta, reflexos apurados e uma presença que parece capturar e devolver a claridade do ambiente. Seus filhos costumam apresentar traços expressivos, cabelos que ganham reflexos vibrantes sob o sol e íris de tonalidades raras que acompanham o movimento da luz ao redor. Nas fileiras da legião, destacam-se pela rapidez com que atravessam o perímetro, atuando como os olhos e a voz das coortes em missões de reconhecimento, quebra de emboscadas e transmissão de ordens críticas. Embora apreciem a estética e o brilho impecável de seus equipamentos, demonstram uma disciplina feroz quando o combate exige velocidade, usando o domínio óptico para cegar adversários, ocultar manobras táticas e garantir que nenhuma linha de comunicação da legião seja rompida."
+  },
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Olhos da Mamãe",
+        "texto": "A herança luminosa da deusa do arco-íris blinda a visão do recruta contra clarões súbitos, reflexos de escudos polidos e flashes intensos, fazendo suas íris reluzirem brevemente nas sete cores do espectro enquanto ajustam-se a qualquer mudança brusca de iluminação sem que precise piscar. Essa mesma afinidade óptica reage com a umidade do suor e da chuva sobre sua pele sob a luz do dia, provocando uma refração sutil que distorce levemente os contornos de sua silhueta para observadores posicionados a longa distância.",
+        "grau": "",
+        "id": "olhos-da-mamae-p",
+        "servico": 0,
+        "icone": "arcus-olhos-da-mamae-p.jpg"
+      },
+      {
+        "nome": "Trajeto Prismático",
+        "texto": "Carregando a agilidade da mensageira celeste que cruza os céus sobre os ventos, o filho de Arcus desloca-se com leveza incomum pelo campo de batalha. Ao iniciar uma corrida, o recruta estende seu movimento em dois quadrados além do alcance padrão da Legião, deslizando com passos ágeis que deixam um rastro brilhante e fugaz com as sete cores do arco-íris pelo trajeto percorrido antes de se dissipar por completo.",
+        "grau": "",
+        "id": "trajeto-prismatico-p",
+        "servico": 0,
+        "icone": "arcus-trajeto-prismatico-p.png"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Sentinela Cromática",
+        "texto": "Atuando como mensageiro e batedor fiel da Legião, o semideus possui uma sensibilidade natural contra distorções na realidade e um domínio preciso sobre a projeção da própria voz. Sempre que adentra áreas alteradas pela magia da Névoa e disfarces ilusórios, as cores de seus cabelos e vestes desbotam temporariamente para tons acinzentados como um alerta silencioso de que há engodo nas redondezas. Em paralelo, suas cordas vocais modulam o som através das correntes de ar para enviar mensagens oficiais em linha reta até um aliado específico no seu campo de visão, soando apenas como um sussurro de vento para todos os demais ao redor.",
+        "grau": "",
+        "id": "sentinela-cromatica-p",
+        "servico": 2,
+        "icone": "arcus-sentinela-cromatica-p.jpg"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Asas de Luz",
+        "texto": "No auge de sua maturidade divina, o organismo do veterano absorve a claridade do ambiente ao longo do dia e a condensa nas costas sempre que desejar. A energia luminosa molda-se instantaneamente em um par majestoso de asas translúcidas que refletem as sete cores do arco-íris, dissipando as trevas imediatas ao redor de sua silhueta e permitindo que o filho de Arcus voe livremente pelos céus com a mesma graça da deusa alada em espaços abertos.\n\n________________",
+        "grau": "",
+        "id": "asas-de-luz-p",
+        "servico": 4,
+        "icone": "arcus-asas-de-luz-p.png"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Eclipse da Lâmina",
+        "texto": "Ao erguer seu gládio em guarda marcial, o semideus absorve toda a claridade imediata para dentro do metal e libera uma onda reversa de penumbra em todos os quadrados adjacentes ao seu redor. O pulso sombrio atinge diretamente os olhos dos adversários próximos durante dois turnos, roubando temporariamente a nitidez de seus sentidos e deixando suas vistas completamente turvas e desfocadas. Sem enxergar com clareza a postura e os movimentos do filho de Arcus, os oponentes afetados perdem a precisão de seus golpes e precisam recuar em defesa até que a visão se normalize.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "eclipse-da-lamina-a",
+        "servico": 1,
+        "icone": "arcus-eclipse-da-lamina-a.png"
+      },
+      {
+        "nome": "Arranque Cromático",
+        "texto": "O herdeiro de Arcus canaliza a velocidade de sua linhagem para executar uma investida retilínea de até quatro quadrados de distância pelo quarto. Conduzido pelo bico de seu gládio, o ente se desloca de forma tão rápida que projeta um rastro residual com as sete cores do arco-íris na linha percorrida. A força desse avanço luminoso empurra mecanicamente qualquer indivíduo presente na trajetória linear para os quadrados livres das laterais, abrindo caminho de forma obrigatória no quarto.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "arranque-cromatico-a",
+        "servico": 1,
+        "icone": "arcus-arranque-cromatico-a.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Você Não Me Acha",
+        "texto": "Ao tencionar os feixes luminosos incidentes em sua silhueta, o ente manifesta a propriedade mística do animal sagrado de sua mãe. O herdeiro de Arcus consegue desviar os raios de luz para sintonizar suas vestes com a cor exata de uma parede ou barreira do cenário, apagando o contraste de sua armadura pesada. Enquanto o legionário permanecer estático no quadrado ou se deslocar sem efetuar ações ofensivas, ele se torna totalmente indetectável para o olhar das vítimas durante três turnos.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "voce-nao-me-acha-a",
+        "servico": 2,
+        "icone": "arcus-voce-nao-me-acha-a.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Cerco Cubista",
+        "texto": "Ao estalar os dedos no ar, o legionário curva a refração da luz ao redor de um perímetro de 6x6 quadrados de distância, erguendo quatro paredes invisíveis e espelhadas ao redor da zona escolhida. Quem permanece dentro dessa área enxerga o cenário completamente deformado e cercado por dezenas de reflexos de si mesmo multiplicados pelas barreiras luminosas como em um caleidoscópio. Essa ilusão óptica provoca uma desorientação espacial profunda durante dois turnos, fazendo os adversários perderem a noção de direção e caminharem em círculos dentro do perímetro enquanto tentam distinguir a saída verdadeira das imagens espelhadas.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "cerco-cubista-a",
+        "servico": 3,
+        "icone": "arcus-cerco-cubista-a.png"
+      },
+      {
+        "nome": "Refração Ou Reflexão?",
+        "texto": "O veterano ergue o braço para condensar a claridade ambiental em uma lâmina fina de ar cintilante com as cores do arco-íris bem à sua frente. A barreira luminosa permanece ativa por dois turnos. Ao entrar em contato com um ataque à distância, essa superfície absorve o impacto e inverte o ângulo da luz. O disparo é devolvido em linha reta contra o atacante original na mesma velocidade, cobrindo o trajeto com um rastro brilhante antes que o efeito se dissipe.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "refracao-ou-reflexao-a",
+        "servico": 3,
+        "icone": "arcus-refracao-ou-reflexao-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Refração de Batalha",
+        "texto": "O veterano ergue as mãos e curva os raios solares em uma área de 4x4 quadrados, fazendo com que a luz forme uma cúpula cintilante e ondulada ao redor do grupo por três turnos. Para quem olha de fora, a imagem de todos ali dentro fica completamente distorcida e deslocada para os lados, criando um efeito semelhante ao reflexo trêmulo sobre o asfalto quente. Por causa dessa ilusão ótica qualquer disparo à distância lançado contra o grupo erra o alvo verdadeiro e atinge o chão vazio. Quem está dentro da área enxerga o exterior perfeitamente, mas qualquer inimigo que pisar nos quadrados afetados tem a visão embaralhada pelas cores refratadas, perdendo o senso de direção e errando o caminho de seus próprios passos por dois turnos.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "refracao-de-batalha-a",
+        "servico": 4,
+        "icone": "arcus-refracao-de-batalha-a.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Salto Fotônico",
+        "texto": "O veterano converte o próprio corpo em um feixe de luz concentrada, atingindo uma velocidade próxima à da própria claridade para cruzar o campo de batalha em uma fração de segundo. O semideus se projeta em linha reta por até oito quadrados, atravessando qualquer inimigo e obstáculo no caminho sem ser bloqueado, como um raio atravessando um vidro. No instante em que ele rematerializa sua forma física no quadrado de destino, o deslocamento brusco do ar gera um estrondo luminoso com as sete cores do arco-íris, deixando todos os adversários vizinhos ao ponto de chegada completamente cegos pela intensidade da luz durante um turno. Além disso, devido à velocidade extrema atingida, o semideus passa a enxergar todos os movimentos, flechas e golpes ao seu redor em câmera lenta durante três turnos, conseguindo desviar de ataques com naturalidade enquanto o efeito permanecer ativo.",
+        "reposicao": "2 vezes por dia",
+        "grau": "",
+        "id": "salto-fotonico-a",
+        "servico": 5,
+        "icone": "arcus-salto-fotonico-a.png"
+      }
+    ]
+  ]
+}

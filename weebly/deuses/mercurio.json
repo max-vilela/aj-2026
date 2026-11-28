@@ -4,8 +4,8 @@
   "estandarte": "https://i.imgur.com/tYUWKCk.png",
   "titulo": "",
   "introducao": [
-    "Mercúrio é o deus romano do comércio, das viagens, da eloquência e — não por coincidência — também dos ladrões e trapaceiros. Filho de Júpiter com a ninfa Maia, herdou do pai a autoridade e da mãe a discrição, combinação que o tornou o mais versátil dos deuses: mensageiro oficial do panteão, intermediário entre as esferas divina e mortal e o único capaz de transitar livremente entre o mundo dos vivos e o dos mortos, função que lhe rendeu o título de condutor das almas rumo ao submundo. Seu nome deriva da mesma raiz latina de mercari e merx, ligadas à mercadoria e à negociação, evidência de que sua vocação primordial em Roma sempre esteve atrelada ao lucro, à troca e ao fluxo constante de bens.",
-    "Poucos deuses ostentam insígnias tão reconhecíveis. Mercúrio é sempre representado com o pétaso, o chapéu alado de abas largas, e com as sandálias aladas que lhe garantem velocidade incomparável, além do caduceu — bastão entrelaçado por duas serpentes, símbolo de negociação, trégua e mediação. Diz a tradição que sua astúcia manifestou-se ainda na primeira infância: pouquíssimas horas após o nascimento, já havia inventado a lira e furtado o rebanho de Apolo, conseguindo escapar da punição não pela força, mas pela lábia — e, ao fim, trocando o instrumento recém-criado pela absolvição do irmão, num acordo que o consagrou como o negociador mais hábil do panteão."
+    "Para os romanos, Mercúrio, deus supremo do comércio, das viagens, da eloquência e, não por coincidência, também dos ladrões, batedores de carteira e trapaceiros. Filho de Júpiter com a ninfa Maia, herdou do pai a autoridade celeste e da mãe a discrição silenciosa, combinação que o consagrou como a divindade mais versátil e indispensável do panteão: mensageiro oficial dos deuses, intermediário entre as esferas divina e mortal e o único capaz de cruzar livremente a fronteira entre o mundo dos vivos e o reino de Plutão, função solene que lhe rendeu o título de condutor das almas rumo ao submundo. Seu próprio nome deriva da raiz latina de mercari e merx, palavras ligadas à mercadoria e ao lucro, deixando claro que sua vocação primordial em Roma sempre esteve atrelada à negociação, às estradas e ao fluxo incessante de riquezas.",
+    "Poucas divindades ostentam insígnias tão icônicas quanto o patrono dos viajantes. Mercúrio é sempre retratado portando o pétaso, o chapéu alado de abas largas, e as sandálias aladas que lhe garantem velocidade incomparável pelos céus e caminhos do Império, além do caduceu, o bastão entrelaçado por duas serpentes que simboliza a mediação, o comércio e as tréguas diplomáticas. Reza a tradição que sua astúcia genial manifestou-se ainda nas primeiras horas de vida: recém-saído do berço, inventou a lira a partir do casco de uma tartaruga e furtou o rebanho sagrado de Apolo, escapando da ira do irmão não pela força bruta, mas pela lábia afiada e pela troca do instrumento recém-criado por sua absolvição, num acordo que o eternizou como o negociador mais brilhante do Olimpo. Essa mesma agilidade mental e física pulsa nas veias de seus descendentes no Acampamento Júpiter, onde os legionários de Mercúrio destacam-se pela rapidez nos deslocamentos, destreza manual, facilidade para idiomas e um faro apurado para oportunidades, infiltração e manobras táticas que surpreendem os adversários antes mesmo que percebam o golpe."
   ],
   "destaque": null,
   "servicos": [
@@ -20,7 +20,7 @@
     [
       {
         "nome": "Passo Leve",
-        "texto": "Este talento divino faz com que o recruta nasça com uma leveza natural em seus movimentos, sendo um batedor de carteiras e infiltrador nato. Seus pés mal tocam o chão com força, permitindo que ele se aproxime de alvos ou passe por sentinelas sem chamar atenção — o que exige cautela e reduz sua velocidade de deslocamento pela metade enquanto estiver furtivo. Suas mãos são extremamente ágeis, permitindo afanar pequenos objetos (como denários, chaves ou adagas) que estejam presos ao corpo de alguém sem ser percebido.",
+        "texto": "Este talento divino garante que o recruta nasça com uma leveza natural nos movimentos e destreza manual aguçada, herdadas do patrono dos viajantes e ladrões. Seus pés tocam o solo sem produzir ruído, permitindo que ele se aproxime de alvos e passe por sentinelas sem chamar atenção enquanto avança com cautela passo a passo sem correr. Suas mãos ágeis conseguem afanar pequenos objetos comuns presos ao corpo de pessoas distraídas, como denários, chaves e pergaminhos, mantendo-se incapaz de subtrair armas empunhadas e relíquias divinas vinculadas aos seus portadores.",
         "grau": "",
         "id": "passo-leve-p",
         "servico": 0,
@@ -28,71 +28,44 @@
       },
       {
         "nome": "Passo Fluido",
-        "texto": "A conexão de Mercúrio com as correntes de ar confere ao probatio uma leveza aerodinâmica. O semideus ignora completamente qualquer penalidade de movimento ou lentidão causada por ventos fortes, tempestades ou terrenos escorregadios. Em termos mecânicos, ele nunca perde o equilíbrio, é imune a efeitos que tentem derrubá-lo no chão, mantendo-se sempre firme e pronto para agir.",
+        "texto": "A afinidade de Mercúrio com os ventos e as estradas confere ao semideus uma firmeza corporal impecável e uma aderência incomum nos pés durante qualquer deslocamento. Essa leveza natural mantém seus passos seguros sobre pisos escorregadios, lama, gelo e sob rajadas intensas de tempestade, permitindo inclusive correr verticalmente por paredes e colunas sólidas por alguns metros sem escorregar. Ao se mover em alta velocidade, o filho de Mercúrio realiza curvas fechadas, mudanças bruscas de direção e paradas instantâneas sem derrapar e sem perder o embalo da corrida, cedendo o equilíbrio apenas caso seja atingido por impactos físicos diretos de grande potência e ondas de choque mágicas.",
         "grau": "",
         "id": "passo-fluido-p",
         "servico": 0,
         "icone": "mercurio-passo-fluido-p.jpg"
       }
     ],
+    [],
     [
       {
         "nome": "Cinesia Célere",
-        "texto": "O legionário passa a operar em uma frequência de percepção física superior, respondendo a estímulos hostis com a mesma urgência marcial de um veterano de Marte. Esse estado constante de alerta garante que o semideus antecipe o perigo na ordem de iniciativas, capacitando-o a esquivar-se com perfeição de até dois projéteis direcionados a ele em uma mesma rodada de forma sequencial. Além disso, sua maleabilidade corporal permite anular totalmente o impacto de golpes de combate próximo executados na mesma zona (a zero quadrados), saindo ileso através de manobras de contorcionismo e evasão imediata.",
+        "texto": "A afinidade de Mercúrio com a velocidade atinge os reflexos nervosos do veterano, fazendo seu corpo reagir a estímulos hostis com uma prontidão instintiva e fluida. Sem depender de previsões mentais e exigindo espaço livre para se mover sem estar imobilizado, o semideus executa trocas de guarda, saques de armas e contragolpes em frações de segundo, tornando quase impossível surpreendê-lo em duelos diretos. Essa agilidade superior permite que o filho de Mercúrio redirecione lâminas próximas com um toque rápido na empunhadura.",
         "grau": "",
         "id": "cinesia-celere-p",
-        "servico": 1,
+        "servico": 2,
         "icone": "mercurio-cinesia-celere-p.jpg"
       }
     ],
-    [
-      {
-        "nome": "Astúcia do Trapaceiro",
-        "texto": "O veterano aprendeu a usar a própria malandragem para prever os movimentos escusos dos adversários. O semideus é completamente imune a ataques furtivos, golpes pelas costas ou emboscadas. Ele possui um \"sexto sentido\" que o avisa milissegundos antes de um ataque surpresa acontecer, impedindo que inimigos por estarem escondidos. Em combate, se um oponente tentar fingir uma fraqueza para contra-atacar, o filho de Mercúrio percebe a armadilha visual instantaneamente e ganha um ataque de oportunidade gratuito contra o alvo.",
-        "grau": "",
-        "id": "astucia-do-trapaceiro-p",
-        "servico": 2,
-        "icone": "mercurio-astucia-do-trapaceiro-p.jpg"
-      }
-    ],
-    [
-      {
-        "nome": "Tração Aerodinâmica",
-        "texto": "O corpo do semideus se adapta perfeitamente à alta velocidade, desenvolvendo uma aderência e tração física incomuns nos pés. Ele consegue correr verticalmente por paredes, colunas ou estruturas sólidas por alguns metros sem escorregar, além de fazer curvas fechadas e mudanças bruscas de direção em velocidade máxima sem derrapar ou perder o ímpeto. O atrito de seus calçados com o solo é otimizado divinamente, permitindo paradas instantâneas e arranques sem qualquer tempo de preparação.",
-        "grau": "",
-        "id": "tracao-aerodinamica-p",
-        "servico": 3,
-        "icone": "mercurio-tracao-aerodinamica-p.jpg"
-      }
-    ],
+    [],
     [
       {
         "nome": "Vigor do Mensageiro",
-        "texto": "A fisiologia do veterano se adapta ao papel mais crucial de Mercúrio na máquina de guerra romana: o transporte de ordens militares em longas distâncias. O corpo do semideus desenvolve uma eficiência cardiopulmonar inabalável, tornando-o completamente imune à fadiga, cãibras e exaustão física decorrentes de corridas prolongadas ou marchas forçadas. Mesmo utilizando armadura legionária completa, seus músculos não acumulam ácido lático, permitindo que ele corra em velocidade máxima por horas ininterruptas e chegue ao destino pronto para o combate.",
+        "texto": "Acostumado a dominar a arte do engodo e da malandragem ensinada por Mercúrio, o veterano desenvolve uma astúcia aguçada para farejar trapaças e movimentos escusos de seus adversários. Essa malícia instintiva permite que o semideus perceba os sinais sutis de emboscadas comuns, olhares furtivos e ataques desferidos contra suas costas antes do impacto, cedendo apenas diante de oponentes que empreguem habilidades divinas avançadas de ocultação para apagar completamente sua presença. Em meio à troca de golpes, caso um rival tente simular uma abertura falsa e executar uma finta para atraí-lo para uma armadilha, o filho de Mercúrio reconhece a encenação de imediato e reage com velocidade para desarmar o truque e contra-atacar a brecha real aberta pelo inimigo.\n\n________________",
         "grau": "",
         "id": "vigor-do-mensageiro-p",
         "servico": 4,
         "icone": "mercurio-vigor-do-mensageiro-p.jpg"
       }
     ],
-    [
-      {
-        "nome": "Anatomia Invisível",
-        "texto": "O semideus desenvolve um controle tão profundo de sua própria musculatura, circulação e calor corporal que consegue camuflar sua existência biológica no ambiente. Quando parado ou movendo-se com cautela, seus batimentos cardíacos, respiração e odor corporal são reduzidos a níveis quase nulos. Essa condição física faz com que ele se torne indetectável para sentidos aguçados: cães de guarda, monstros faro-sensíveis ou semideuses com percepção mística avançada são fisicamente incapazes de farejar ou ouvir a sua presença, transformando-o no infiltrador supremo da Legião.\n\n________________",
-        "grau": "",
-        "id": "anatomia-invisivel-p",
-        "servico": 5,
-        "icone": "mercurio-anatomia-invisivel-p.jpg"
-      }
-    ]
+    []
   ],
   "ativas": [
     [],
     [
       {
         "nome": "Comando de Centúria",
-        "texto": "O recruta utiliza a lábia diplomática de Mercúrio para ditar uma ordem direta de organização militar a um alvo propenso a ceder. Caso o alvo seja um filho de Marte e filho de Belona, ele não obedece à ordem. Quantos aos outros, a mente fica temporariamente confusa tentando processar a autoridade da fala, fazendo com que ele perca o tempo de sua próxima reação defensiva.",
-        "reposicao": "4 turnos",
+        "texto": "Carregando a agilidade maliciosa de Mercúrio, o recruta realiza um movimento ilusório com os braços e a postura para enganar a leitura visual de um adversário adjacente. O semideus simula uma investida evidente por um flanco enquanto desliza a arma real pelo ângulo cego da guarda inimiga em uma fração de segundo. Na prática, o filho de Mercúrio pode fingir um golpe alto com a espada para forçar o oponente a erguer o escudo sobre a cabeça e estocar rapidamente nas pernas desprotegidas, ou simular o arremesso de uma adaga com a mão direita enquanto avança com a lâmina escondida na esquerda. Enganado pela finta perfeita, o rival bloqueia o lado vazio e deixa o corpo exposto para o golpe verdadeiro acertar sem defesa.",
+        "reposicao": "6 turnos",
         "grau": "",
         "id": "comando-de-centuria-a",
         "servico": 1,
@@ -100,7 +73,7 @@
       },
       {
         "nome": "Voo de Pilo",
-        "texto": "O semideus arremessa a sua lança romana imbuindo nela uma corrente de ar rotativa. Se a lança atingir o escudo de um oponente, o vento espiral se ativa e arranca o escudo das mãos do inimigo, jogando o equipamento a dois quadrados de distância e deixando o alvo desprotegido. A lança perde o efeito e cai no solo logo após o impacto.",
+        "texto": "O semideus arremessa sua lança romana envolvendo a haste em uma corrente de ar espiralada que acelera o disparo pelos céus como o mensageiro alado dos deuses. Quando o pilo atinge o escudo de um adversário a até seis quadrados de distância, o redemoinho concentrado explode no ponto de contato e gira com violência sobre o braço defensor. O impacto arranca escudos diretamente da empunhadura inimiga e os arremessa dois quadrados para o lado, deixando o oponente com a guarda aberta para os aliados avançarem.",
         "reposicao": "4 turnos",
         "grau": "",
         "id": "voo-de-pilo-a",
@@ -110,13 +83,13 @@
     ],
     [
       {
-        "nome": "Foi Sem Querer!",
-        "texto": "Ao desferir um golpe rápido com o seu gládio, o legionário manipula o deslocamento do ar para estender o alcance do corte. A lâmina cria uma lufada invisível e afiada que viaja em linha reta por até dois quadrados. Inimigos atingidos por esse vácuo sofrem um corte superficial idêntico ao de uma lâmina física, permitindo golpear adversários que estão fora do alcance corpo a corpo padrão.",
-        "reposicao": "5 turnos",
+        "nome": "Herdeiro da Encruzilhada",
+        "texto": "Invocando o domínio de Mercúrio sobre os caminhos, os viajantes e as encruzilhadas de Roma, o legionário estala os dedos e envolve a si mesmo e a um aliado posicionado a até doze quadrados de distância em um rastro dourado fugaz para permutarem suas posições no campo de batalha em um piscar de olhos. Essa travessia instantânea ignora o espaço ocupado pelo terreno entre os dois, permitindo resgatar um companheiro cercado na linha de frente ou assumir rapidamente um ponto estratégico da arena sem precisar correr pelo trajeto.",
+        "reposicao": "10 turnos",
         "grau": "",
-        "id": "foi-sem-querer-a",
+        "id": "herdeiro-da-encruzilhada-a",
         "servico": 2,
-        "icone": "mercurio-foi-sem-querer-a.png"
+        "icone": "mercurio-herdeiro-da-encruzilhada-a.png"
       }
     ],
     [
@@ -153,12 +126,21 @@
     [
       {
         "nome": "Cãibra Divina",
-        "texto": "O legionário é temporariamente revestido pelo momentum absoluto de seu pai, fazendo com que pequenas marcas de asas etéreas se projetem nos calcanhares de suas botas. Durante dois turnos completos, o semideus opera em um plano de velocidade tão absurdo que ganha o direito de realizar três ações completas em cada um de seus turnos (permitindo atacar, recarregar ou interagir consecutivamente), enquanto os adversários observam apenas um feixe de poeira. No entanto, o custo biológico para manter o corpo nessa frequência é devastador: ao fim do segundo turno, os tendões do semideus travam por completo e impedindo-o de realizar qualquer ação na rodada seguinte.",
+        "texto": "O legionário é temporariamente revestido pelo momentum absoluto de seu pai, fazendo com que pequenas marcas de asas etéreas se projetem nos calcanhares de suas botas. Durante cinco turnos completos, o semideus opera em um plano de velocidade tão absurdo que ganha o direito de realizar três ações completas em cada um de seus turnos (permitindo atacar, recarregar ou interagir consecutivamente), enquanto os adversários observam apenas um feixe de poeira. No entanto, o custo biológico para manter o corpo nessa frequência é devastador: ao fim do segundo turno, os tendões do semideus travam por completo e impedindo-o de realizar qualquer ação na rodada seguinte.",
         "reposicao": "1 vez por dia",
         "grau": "",
         "id": "caibra-divina-a",
         "servico": 5,
         "icone": "mercurio-caibra-divina-a.jpg"
+      },
+      {
+        "nome": "Ímpeto Mercurial",
+        "texto": "Entra em postura de arrancada, concentrando o poder aeróbico máximo da musculatura semidivina. No turno seguinte, o semideus executa uma corrida imparável em linha reta, por cerca de quinze quadrados, atropelando qualquer um que permaneça em seu caminho. De tão rápido, terceiros o veem como um borrão relampejante. Monstros, meio-sangues e até deuses são arremessados para longe, enquanto obstáculos maciços são explodidos pelo impacto do corpo em aceleração. A técnica precisa ser usada com sabedoria, já que é impossível mudar de direção. Com o fim da corrida, os tendões do semideus travam e seu corpo fica impedido de realizar qualquer ação na rodada seguinte.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "impeto-mercurial-a",
+        "servico": 5,
+        "icone": "mercurio-impeto-mercurial-a.png"
       }
     ]
   ]

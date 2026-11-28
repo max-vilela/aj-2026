@@ -4,7 +4,8 @@
   "estandarte": "https://i.imgur.com/O6IoTAi.png",
   "titulo": "",
   "introducao": [
-    "Fortuna foi amplamente celebrada desde os tempos anteriores a Roma e teve como ápice da devoção dos mortais por ela a sua consagração como uma das matronas da Cidade de Roma durante o período da República. A perspectiva de uma melhora na vida vinda do além — a crença de que as mudanças inexplicáveis pela lógica são obra da divindade — tornou Fortuna uma deusa cultuada desde os escravos até os círculos dos homens mais poderosos. Sua presença sempre indica alterações, sejam elas para o melhor ou para o pior, não se limitando a questões materiais. Muitos poetas e sofredores românticos invocaram Fortuna no passado, assim como ainda o fazem, para pedir reconciliações e oportunidades de firmar um amor duradouro e enraizado, súplicas de uma realidade improvável. A Roda da Fortuna, insígnia do poder da deidade, assim como a cornucópia, representa suas esferas de influência. A representação de Fortuna vendada simboliza o acaso do destino, que não vê a quem beneficia ou prejudica."
+    "Poucas divindades moldaram tanto a alma cotidiana de Roma quanto Fortuna, a senhora soberana da sorte, do acaso e das reviravoltas inexplicáveis do destino. Celebrada muito antes da fundação da República, atingiu o ápice de sua devoção ao ser consagrada como uma das grandes protetoras da Cidade Eterna, recebendo preces tanto de escravos em busca de liberdade quanto de generais e senadores ávidos por glória. A crença de que toda mudança súbita além da lógica humana nasce de sua vontade tornou sua presença temida e desejada na mesma medida, pois seu toque transforma destinos para o auge e para a ruína sem restrições materiais, alcançando até os poetas e amantes desesperados que suplicam por milagres improváveis no coração.",
+    "Seus símbolos mais sagrados traduzem a natureza imprevisível de seu domínio: a cornucópia transbordante que derrama abundância inesperada, a Roda da Fortuna que gira incessantemente para erguer os humildes e derrubar os soberbos, e a venda sobre seus olhos, prova eterna de que a sorte distribui favores e infortúnios de maneira inteiramente cega. Essa mesma audácia diante do imprevisto define o espírito de sua prole no Acampamento Júpiter, onde os legionários de Fortuna destacam-se pela ousadia calculada, pela prosperidade natural e por uma intuição afiada para aproveitar brechas onde outros enxergam apenas derrota. Na linha de frente da Legião, seus descendentes lutam confiantes na máxima romana de que a sorte favorece os corajosos, inclinando as probabilidades do combate a seu favor enquanto semeiam contratempos inesperados nos passos de seus adversários."
   ],
   "destaque": null,
   "servicos": [
@@ -19,99 +20,72 @@
     [
       {
         "nome": "Sorte de Principiante",
-        "texto": "Existe um ditado popular de que iniciantes costumam ser abençoados por um golpe de sorte logo em suas primeiras tentativas. Nos filhos de Fortuna, esse fenômeno se manifesta de forma muito mais concreta: qualquer atividade nova que o semideus decida experimentar — seja um esporte, um estilo de combate ou qualquer outra habilidade — resulta em sucesso garantido na primeira tentativa.",
+        "texto": "Existe uma crença antiga de que iniciantes costumam ser abençoados por um golpe de sorte logo em suas primeiras tentativas. Nos filhos de Fortuna, esse fenômeno manifesta-se de forma muito mais concreta: qualquer atividade inédita que o recruta decida experimentar dentro e fora do campo de treinamento resulta em sucesso garantido na primeira execução, permitindo manusear armas desconhecidas, operar mecanismos simples e superar obstáculos iniciais sem cometer falhas básicas antes de depender apenas de seu próprio treino contínuo.",
         "grau": "",
         "id": "sorte-de-principiante-p",
         "servico": 0,
         "icone": "fortuna-sorte-de-principiante-p.png"
       },
       {
-        "nome": "Golpe da Sorte",
-        "texto": "Existe um ditado popular de que a sorte de alguns costuma se espalhar para quem está por perto — e, nos filhos de Fortuna, esse fenômeno se manifesta de forma constante e tangível. A simples presença do semideus parece atrair um favorecimento sutil sobre todos os aliados próximos, que passam a experimentar pequenos golpes de sorte ao longo de qualquer atividade: um passo em falso que não resulta em queda, um golpe que erra por pouco, um item essencial encontrado no momento certo. Nenhum desses acontecimentos é garantido ou controlável pelo próprio semideus, mas a mera proximidade com um filho de Fortuna parece, de alguma forma, inclinar a balança do acaso a favor de quem o acompanha.",
+        "nome": "Acaso Favorável",
+        "texto": "Como herdeiro da deusa que governa o acaso e a prosperidade, o recruta atrai pequenas coincidências benéficas estritamente para si mesmo ao longo de sua jornada. Na prática, pequenos imprevistos acabam pendendo discretamente a seu favor, fazendo um passo em falso recuperar o equilíbrio na última fração de segundo, uma flecha perdida raspar apenas em sua armadura e pequenas quantias de moedas surgirem em seu caminho sem explicação aparente, rendendo vinte denários extras ao final de cada dia como um favor silencioso de sua mãe divina.",
         "grau": "",
-        "id": "golpe-da-sorte-p",
+        "id": "acaso-favoravel-p",
         "servico": 0,
-        "icone": "fortuna-golpe-da-sorte-p.png"
+        "icone": "fortuna-acaso-favoravel-p.png"
       }
     ],
+    [],
     [
       {
-        "nome": "Dinheiro Infinito",
-        "texto": "Fortuna é a senhora de todas as fortunas e a deusa de toda sorte, e esse favorecimento constante se reflete diretamente na vida de seus herdeiros. Filhos de Fortuna costumam se deparar com pequenas quantias de dinheiro ao longo do dia, seja encontrando-as jogadas pelo chão, recebendo-as sem motivo aparente ou por meios pouco convencionais que ninguém sabe explicar direito. Ao final de cada dia, todo filho da deusa recebe vinte denários extras, como se a própria sorte insistisse em recompensá-lo — mesmo sem qualquer razão concreta.",
+        "nome": "Ostentação Dourada",
+        "texto": "Para um descendente de Fortuna, o ouro representa muito mais do que simples riqueza material, pois o acúmulo de prosperidade alimenta diretamente o favor divino sobre seu corpo. Sempre que o legionário portar uma quantia maior de denários do que seu adversário direto em duelo, a sorte inclina a balança a seu favor: venenos, maldições e efeitos debilitantes aplicados contra ele têm sua duração reduzida em um turno, enquanto bênçãos e estímulos recebidos de fontes aliadas prolongam-se por um turno adicional.",
         "grau": "",
-        "id": "dinheiro-infinito-p",
-        "servico": 1,
-        "icone": "fortuna-dinheiro-infinito-p.jpg"
-      }
-    ],
-    [
-      {
-        "nome": "Ostentação Fora do Normal",
-        "texto": "Para um filho de Fortuna, dinheiro é muito mais do que simples valor monetário — ouro representa poder, e poder abre portas para vantagens especiais. Sempre que o semideus estiver portando mais denários do que seu oponente direto, um benefício sutil passa a agir a seu favor: qualquer efeito prejudicial imposto sobre ele, como venenos ou feitiços, tem sua duração encurtada em um turno, enquanto benefícios recebidos de fontes externas se prolongam por um turno a mais do que o normal. Trata-se, porém, de uma vantagem estritamente entre semideuses — monstros e divindades não são influenciados por essa \"sorte comparativa\".",
-        "grau": "",
-        "id": "ostentacao-fora-do-normal-p",
+        "id": "ostentacao-dourada-p",
         "servico": 2,
-        "icone": "fortuna-ostentacao-fora-do-normal-p.jpg"
+        "icone": "fortuna-ostentacao-dourada-p.jpg"
       }
     ],
-    [
-      {
-        "nome": "Cashback",
-        "texto": "Ter muito dinheiro não impede um filho de Fortuna de apreciar um bom negócio — muito pelo contrário: descontos parecem se atrair naturalmente para os herdeiros da deusa da sorte, como se o próprio comércio conspirasse a favor deles. Em qualquer compra realizada com denários, o semideus recebe um cashback de 50%, cortesia de uma sorte que parece sempre pender a seu favor.",
-        "grau": "",
-        "id": "cashback-p",
-        "servico": 3,
-        "icone": "fortuna-cashback-p.jpg"
-      }
-    ],
-    [
-      {
-        "nome": "Balança da Fortuna",
-        "texto": "Movidos por um perfeccionismo quase instintivo, os filhos de Fortuna carregam consigo a tendência de que as coisas, mais cedo ou mais tarde, pendam a seu favor — e enfrentar um deles em um combate prolongado costuma ser um erro estratégico grave, já que o próprio tempo trabalha contra o adversário. Nos primeiros sete turnos de confronto contra um legionário de Fortuna, uma a cada sete rodadas favorece automaticamente o semideus, seja em um desvio, uma defesa ou um ataque bem-sucedido — desde que não fatal.",
-        "grau": "",
-        "id": "balanca-da-fortuna-p",
-        "servico": 4,
-        "icone": "fortuna-balanca-da-fortuna-p.jpg"
-      }
-    ],
+    [],
     [
       {
         "nome": "Fortis Fortuna Adiuvat",
-        "texto": "O espírito ousado e a confiança inabalável que caracterizam Fortuna se manifestam diretamente na força de seus filhos, concedendo-lhes maior vigor físico ao desferir golpes e maior domínio sobre armas já familiares em seu treinamento. Diz-se, ainda, que em momentos de extrema necessidade a própria deusa intervém discretamente a favor de seus descendentes, permitindo que realizem feitos que normalmente estariam fadados ao fracasso: um golpe capaz de romper a guarda do adversário e atingi-lo no mesmo instante, sem chance de defesa, ou até mesmo passar despercebido diante dos olhos atentos de uma divindade, valendo-se de um acaso ínfimo que só a sorte poderia explicar.\n\n________________",
+        "texto": "O espírito ousado e a audácia que consagraram o lema romano de que a sorte favorece os corajosos atingem o ápice nos veteranos de Fortuna. Sempre que o semideus assume uma postura ofensiva arriscada e encontra-se cercado em desvantagem numérica, a providência da deusa intervém discretamente nos detalhes do combate, desviando por milímetros golpes que atingiriam pontos vitais e revelando brechas repentinas na guarda inimiga para que suas investidas encontrem o alvo com firmeza, exigindo apenas que o legionário mantenha a iniciativa agressiva em vez de recuar defensivamente.\n\n________________",
         "grau": "",
         "id": "fortis-fortuna-adiuvat-p",
-        "servico": 5,
+        "servico": 4,
         "icone": "fortuna-fortis-fortuna-adiuvat-p.png"
       }
-    ]
+    ],
+    []
   ],
   "ativas": [
     [],
     [
       {
         "nome": "Passo em Falso",
-        "texto": "Com um gesto quase imperceptível, o filho de Fortuna concentra um resquício de má sorte e o direciona contra um único adversário próximo, a até três quadrados de distância. No turno seguinte, o alvo tem uma chance considerável de tropeçar, escorregar ou errar levemente sua próxima ação — não o suficiente para incapacitá-lo por completo, mas o bastante para abrir uma brecha momentânea em sua guarda ou pontaria.",
-        "reposicao": "7 turnos",
+        "texto": "Com um estalar discreto dos dedos, o recruta concentra um resquício de infortúnio e o projeta sob os pés de um adversário posicionado a até 3x3 quadrados de distância. No instante seguinte, o terreno parece conspirar contra o alvo, fazendo sua bota escorregar em uma pedra solta e provocar um desequilíbrio brusco na postura. O tropeço não derruba o inimigo por completo, mas força seus braços a abrirem a guarda por um segundo e desvia a trajetória do próximo golpe que ele tentar desferir.",
+        "reposicao": "6 turnos",
         "grau": "",
         "id": "passo-em-falso-a",
         "servico": 1,
         "icone": "fortuna-passo-em-falso-a.png"
       },
       {
-        "nome": "Moeda Ao Vento",
-        "texto": "Ao lançar uma simples moeda para o alto (:dado 2), o filho de Fortuna consulta brevemente o favor da própria deusa antes de agir. Dependendo do resultado da queda — cara ou coroa —, o semideus recebe um pequeno bônus temporário: uma leve vantagem em seu próximo ataque ou em sua próxima tentativa de esquiva, válida apenas até o fim do turno seguinte. É uma habilidade simples e de baixo custo, refletindo mais um empurrãozinho da sorte do que um verdadeiro milagre.",
-        "reposicao": "7 turnos",
+        "nome": "Dádiva da Cornucópia",
+        "texto": "Honrando a cornucópia sagrada carregada por Fortuna como símbolo de abundância e achados milagrosos, o recruta estende a mão aberta e invoca um objeto cotidiano inesperado que surge convenientemente ao seu alcance. A sorte providencia exatamente o que o momento exige para improviso tático, como uma corda resistente para escalar muros, um frasco de óleo escorregadio para derramar no chão, uma pedra afiada para cortar amarras e um escudo comum de madeira abandonado no cenário, desaparecendo após três turnos de uso.",
+        "reposicao": "4 turnos",
         "grau": "",
-        "id": "moeda-ao-vento-a",
+        "id": "dadiva-da-cornucopia-a",
         "servico": 1,
-        "icone": "fortuna-moeda-ao-vento-a.jpg"
+        "icone": "fortuna-dadiva-da-cornucopia-a.jpg"
       }
     ],
     [
       {
         "nome": "Roleta do Destino",
-        "texto": "O filho de Fortuna concentra sua energia em um único lance de dados invisíveis (:dado 2), entregando ao acaso o resultado de sua próxima ação em combate. Ao ativar a habilidade, escolhe um efeito entre duas possibilidades opostas — sucesso ampliado ou fracasso evitado — sem saber, no momento da escolha, qual delas de fato se manifestará: seu próximo ataque pode se tornar um golpe crítico, capaz de romper defesas convencionais, ou, caso o resultado seja desfavorável, transforma-se automaticamente em uma esquiva perfeita do próximo ataque recebido, como se o destino corrigisse o erro em seu favor. Por depender inteiramente do acaso, a Roleta do Destino é poderosa, mas imprevisível — mesmo para quem a invoca.",
-        "reposicao": "13 turnos",
+        "texto": "Entregando o rumo imediato da batalha aos caprichos imprevisíveis da deusa da sorte, o legionário gira uma roleta etérea sobre a palma da mão por meio do comando :dado 6 antes de executar sua ação. Caso o dado caia no primeiro número, a sorte guia sua arma com precisão cirúrgica para atingir uma brecha na guarda inimiga e quebrando escudos comuns. Se o resultado for o segundo número, um imprevisto providencial desloca seu corpo na última fração de segundo para garantir um desvio perfeito contra o próximo ataque dirigido a ele. No terceiro número, o infortúnio recai sobre o oponente mais próximo a até quatro quadrados, fazendo sua arma escorregar das mãos suadas. Caso o quarto número apareça, Fortuna vira o rosto por um instante e faz o próprio semideus tropeçar em uma pedra solta. Se o quinto número surgir, a má sorte volta-se contra a empunhadura do próprio conjurador, fazendo sua arma escapar dos dedos e cair no chão aos seus pés. Por fim, caso o dado revele o sexto número, a roda gira em silêncio e nenhum efeito se manifesta naquele turno.",
+        "reposicao": "8 turnos",
         "grau": "",
         "id": "roleta-do-destino-a",
         "servico": 2,
@@ -120,18 +94,18 @@
     ],
     [
       {
-        "nome": "Ás na Manga",
-        "texto": "A linha entre sorte e milagre costuma ser tênue demais para se explicar com lógica, e os filhos de Fortuna parecem viver exatamente nessa fronteira. De forma quase instintiva, o semideus consegue influenciar a probabilidade a seu favor, abrindo uma espécie de \"segunda chance\" para qualquer ação que esteja prestes a realizar. Sob esse efeito, torna-se capaz de executar desvios ou defesas que, para qualquer outro semideus, seriam simplesmente impossíveis dentro das regras convencionais de combate. Por depender inteiramente da vontade consciente do usuário para ser ativada, no entanto, a habilidade não pode ser empregada contra ataques surpresa, já que exige um mínimo de antecipação para funcionar.",
-        "reposicao": "2 vezes por combate",
+        "nome": "Tributo do Ouro",
+        "texto": "Canalizando o domínio de Fortuna sobre as riquezas materiais e o brilho cobiçado dos tesouros de Roma, o semideus transforma uma punhada de moedas comuns em projéteis dourados. Ao arremessá-las em um cone de até 3x3 quadrados à sua frente, as moedas giram com impacto cortante e luminoso que ofusca brevemente os olhos dos adversários atingidos, risca placas de armadura e obriga os oponentes a erguerem os braços para proteger o rosto, interrompendo investidas diretas naquele turno.",
+        "reposicao": "10 turnos",
         "grau": "",
-        "id": "as-na-manga-a",
+        "id": "tributo-do-ouro-a",
         "servico": 3,
-        "icone": "fortuna-as-na-manga-a.jpg"
+        "icone": "fortuna-tributo-do-ouro-a.jpg"
       },
       {
         "nome": "Dia de Sorte?",
-        "texto": "Com um gesto quase imperceptível, o filho de Fortuna concentra um fragmento de sua má sorte e o lança sobre um único objeto inanimado a até 4 quadrados de distância. A partir desse momento, o objeto é tomado por uma sequência improvável de falhas. No início do próximo turno, o objeto sofre um acidente coerente com sua natureza — pode se partir, desabar, romper, explodir ou apresentar qualquer outra falha que possa ser utilizada a favor do semideus. O efeito deve servir para criar uma oportunidade de fuga, defesa ou vantagem momentânea, desde que o objeto possa plausivelmente produzir esse resultado. Uma corrente pode se romper e derrubar algo, uma estrutura instável pode desabar, um mecanismo pode falhar no momento oportuno, etc.",
-        "reposicao": "10 turnos",
+        "texto": "Direcionando um fragmento concentrado de má sorte contra um único objeto inanimado a até 4x4 quadrados de distância, o veterano acelera todas as falhas estruturais daquele elemento. No início do turno seguinte, o alvo sofre um acidente físico imediato e coerente com sua natureza, como a corrente de um lustre que se rompe sobre um inimigo, a corda de um arco que arrebenta na hora do disparo, uma dobradiça enferrujada que trava uma porta e uma pilha de caixas que desaba para bloquear uma passagem.",
+        "reposicao": "1 vez por combate",
         "grau": "",
         "id": "dia-de-sorte-a",
         "servico": 3,
@@ -141,8 +115,8 @@
     [
       {
         "nome": "★ Maré de Azar",
-        "texto": "Assim como concede fortuna, Fortuna também rege o lado sombrio da moeda: o azar. Seus descendentes são capazes de canalizar essa face oculta da deusa através de uma maldição, drenando parte da sorte de um oponente e transformando-o, por um tempo, em um verdadeiro ímã de infortúnios. Sob esse efeito, o alvo se torna incapaz de acertar qualquer ataque e mal consegue avançar dois quadrados sem tropeçar e cair no chão. A maldição dura, a princípio, três turnos — mas caso o azarado se envolva em situações classicamente associadas à má sorte, como quebrar um espelho ou passar por baixo de uma escada, sua duração pode se estender em mais dois turnos por ocorrência, chegando a um limite máximo de sete turnos.",
-        "reposicao": "10 turnos",
+        "texto": "Revelando a face sombria da moeda governada por sua mãe, o veterano lança uma maldição de infortúnio sobre um único adversário a até 5x5 quadrados de distância durante dois turnos. Transformado em um ímã vivo de pequenos desastres, o oponente vê sua coordenação falhar nos momentos decisivos, errando a pontaria de seus golpes físicos e tropeçando nos próprios passos caso tente avançar mais de dois quadrados em corrida, o que o obriga a lutar em ritmo cauteloso até a maré negativa passar.",
+        "reposicao": "15 turnos",
         "grau": "",
         "id": "mare-de-azar-a",
         "servico": 4,
@@ -152,7 +126,7 @@
     [
       {
         "nome": "Reação em Cadeia",
-        "texto": "O filho de Fortuna força o destino a se voltar contra seus inimigos. Com um gesto sutil, ele impregna até 3 objetos inanimados em um raio de 5 quadrados com uma poderosa onda de má sorte. No início do seu próximo turno, o azar se manifesta simultaneamente nos objetos escolhidos, fazendo com que se rompam, caiam, explodam, travem ou provoquem outra falha plausível. Se um dos objetos afetados puder causar uma reação em outro elemento próximo, o efeito pode se propagar, criando uma pequena reação em cadeia.",
+        "texto": "No ápice de seu domínio sobre o destino, o veterano gira simbolicamente a grande roda de Fortuna no ar e altera a sorte de toda uma área de 8x8 quadrados ao seu redor durante dois turnos. Enquanto o domínio permanece ativo, a providência divina favorece exclusivamente o filho de Fortuna e seus aliados próximos, fazendo flechas inimigas desviarem em rajadas súbitas de vento, armas adversárias escorregarem das mãos suadas em choques de lâmina e os próprios passos da coorte encontrarem firmeza absoluta sobre qualquer terreno acidentado.",
         "reposicao": "1 vez por combate",
         "grau": "",
         "id": "reacao-em-cadeia-a",

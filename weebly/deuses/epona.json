@@ -1,0 +1,138 @@
+{
+  "id": "epona",
+  "nome": "Epona",
+  "estandarte": "https://i.imgur.com/ZXVCovj.png",
+  "titulo": "",
+  "introducao": [
+    "Epona é uma antiga divindade gaulesa associada aos cavalos, à equitação e à proteção dos cavaleiros. Reverenciada sobretudo pelos povos celtas, era considerada guardiã dos animais e daqueles que dependiam deles para viajar, trabalhar ou guerrear. Sua influência ultrapassou as fronteiras da Gália e chegou até mesmo a Roma, onde sua veneração se tornou especialmente popular entre soldados e membros da cavalaria.",
+    "Os semideuses descendentes de Epona nem sempre encontram acolhimento entre os legionários. Afinal, seus ancestrais gauleses foram, durante muito tempo, inimigos mortais de Roma, e alguns ainda os enxergam com desconfiança. Apesar disso, conquistam seu espaço graças à própria competência. São responsáveis por boa parte dos cuidados com os estábulos e os animais do Acampamento Júpiter, além de formarem os melhores cavaleiros e batedores da Legião. Poucos conhecem os caminhos da natureza e dominam a arte da equitação tão bem quanto eles."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Domador de Cavalos",
+        "texto": "Intrinsecamente ligados aos cavalos, os filhos de Epona são capazes de se comunicar com qualquer espécie de equino, seja ela comum ou mitológica. Com experiência, também podem desenvolver a capacidade de domá-los. Todo semideus inicia sua jornada acompanhado de um cavalo comum como montaria, que pode utilizar livremente em suas atividades cotidianas. Em combate, o animal pode se deslocar até cinco quadrados por ação e, uma vez por batalha, desferir um poderoso coice contra um adversário posicionado imediatamente atrás dele.",
+        "grau": "",
+        "id": "domador-de-cavalos-p",
+        "servico": 0,
+        "icone": "epona-domador-de-cavalos-p.jpg"
+      },
+      {
+        "nome": "Meio-bárbaro",
+        "texto": "A herança guerreira dos filhos de Epona remonta aos primeiros conflitos entre Roma e os povos celtas, cujos guerreiros eram temidos por sua ferocidade em batalha. Esses semideuses costumam ser altos, de musculatura avantajada e possuem aptidão natural para o combate, especialmente no manejo de lanças e dardos. Também apresentam uma tolerância à dor excepcional, sendo capazes de suportar ferimentos e continuar lutando mesmo sob condições que debilitariam a maioria dos semideuses.",
+        "grau": "",
+        "id": "meio-barbaro-p",
+        "servico": 0,
+        "icone": "epona-meio-barbaro-p.jpg"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Vae Victis!",
+        "texto": "O espírito combativo dos filhos de Epona se manifesta especialmente diante de adversários ligados ao panteão romano, sejam monstros, semideuses ou até mesmo deuses. Nessas disputas, seu orgulho e sua ferocidade tornam-se combustível para a batalha: uma única vez por combate, são capazes de resistir a um golpe que normalmente os desmaiaria ou incapacitaria. Quando isso acontece, seus ataques físicos tornam-se mais potentes pelo resto do combate, causando o dobro de dano.",
+        "grau": "",
+        "id": "vae-victis-p",
+        "servico": 2,
+        "icone": "epona-vae-victis-p.png"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Catafractário",
+        "texto": "A partir deste nível, o herói desenvolve a capacidade de equipar sua montaria com uma armadura de batalha feita sob medida. Com o revestimento adequado, o cavalo se torna uma verdadeira fortaleza ambulante, adquirindo resistência excepcional contra espadas, lanças, flechas e todo tipo de ofensa puramente física. Além disso, o peso e a proteção da armadura potencializam suas investidas, tornando qualquer colisão duas vezes mais destrutiva.\n\n________________",
+        "grau": "",
+        "id": "catafractario-p",
+        "servico": 4,
+        "icone": "epona-catafractario-p.png"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Arremesso Númida",
+        "texto": "Inspirado nas táticas da temida cavalaria ligeira de Aníbal, o Bárquida, o semideus imbui um dardo com o poder de Epona, garantindo que o projétil persiga um alvo dentro de 9x9 quadrados até acertá-lo. O arremesso pode ser executado mesmo quando o semideus está montado. Nem mesmo esquivas perfeitas são capazes de evitar o impacto, sendo necessário bloqueá-lo com um escudo ou uma habilidade que produza uma barreira.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "arremesso-numida-a",
+        "servico": 1,
+        "icone": "epona-arremesso-numida-a.png"
+      },
+      {
+        "nome": "Avante!",
+        "texto": "Atiçando sua montaria a avançar em disparada, o semideus inicia uma investida que dura duas rodadas, percorrendo até seis quadrados por turno. Qualquer adversário que cruzar seu caminho sofrerá uma colisão, mas os impactos são progressivamente mais fortes conforme a montaria ganha velocidade e momentum. No primeiro turno, os alvos são empurrados para fora do caminho. Entretanto, a partir do segundo, a investida alcança seu ápice, tornando-se violenta o suficiente para destruir portas e pequenas barreiras, além de arremessar brutalmente adversários aos capotes.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "avante-a",
+        "servico": 1,
+        "icone": "epona-avante-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Galope de Mestre",
+        "texto": "Filhos de Epona demonstram domínio excepcional sobre manobras evasivas. Ao ativar a habilidade, o semideus conduz sua montaria em uma sequência veloz de movimentos em zigue-zague, tornando-se extremamente difícil de acertar. Por duas rodadas, projéteis e quaisquer ataques físicos são automaticamente desviados. Não pode ser utilizada em lugares fechados ou terrenos montanhosos e lamacentos, a não ser que o legionário possua um cavalo voador.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "galope-de-mestre-a",
+        "servico": 2,
+        "icone": "epona-galope-de-mestre-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Maldição Asinina",
+        "texto": "Por meio de um golpe físico — seja um soco, chute ou até mesmo um coice de sua montaria —, o herdeiro de Epona amaldiçoa um adversário, transformando-o temporariamente em uma criatura meio-humana, meio-asno. Durante duas rodadas, a vítima permanece bípede, mas ganha orelhas compridas e cascos no lugar das mãos, ficando impossibilitada de empunhar armas. Além disso, sempre que tentar falar, emitirá apenas o zurro característico de um burro.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "maldicao-asinina-a",
+        "servico": 3,
+        "icone": "epona-maldicao-asinina-a.png"
+      },
+      {
+        "nome": "Irrííí!",
+        "texto": "Através de um processo místico de metamorfose, o filho de Epona assume a forma de uma criatura equina mitológica por cinco rodadas. Nessa condição, perde o acesso às habilidades que dependam de sua anatomia humana, mas novos poderes próprios da criatura escolhida. Sua nova forma também pode servir de montaria para até dois aliados, com exceção do Potro da Dardânia, que suporta apenas um cavaleiro.\n\nPÉGASO: Um majestoso cavalo alado, capaz de voar livremente. Pode executar o Galope de Mestre mesmo nos céus, realizando manobras evasivas no ar. Sua musculatura avantajada torna os coices bem perigosos.\n\nPOTRO DA DARDÂNIA: Uma criatura pequena e jovem, mas extremamente ágil. É capaz de correr até sobre a superfície da água. Durante toda a transformação, move-se tão rápido que é impossível de atingir sem o auxílio de poderes mágicos.\n\nHIPPALECTRYON: Um híbrido mitológico de cavalo e galo. Embora não consiga voar, possui saltos extraordinários e pode planar por curtas distâncias. Suas patas de galo são equipadas com poderosos esporões, capazes de rasgar armaduras com facilidade.",
+        "reposicao": "20 turnos",
+        "grau": "",
+        "id": "irriii-a",
+        "servico": 3,
+        "icone": "epona-irriii-a.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Arreios de Ouro",
+        "texto": "Inspirado nos arreios mágicos concedidos por Minerva a Belerofonte, o semideus invoca uma réplica encantada do artefato, capaz de subjugar um monstro selvagem por três turnos. Enquanto estiver equipado com os arreios, o semideus pode controlar a criatura e utilizá-la como montaria. O efeito não funciona em seres que, por suas características físicas ou natureza sobrenatural, sejam incapazes de servir como montaria, como fantasmas ou aberrações colossais.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "arreios-de-ouro-a",
+        "servico": 4,
+        "icone": "epona-arreios-de-ouro-a.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Tática Trimarcísia",
+        "texto": "O herói gaulês emite um assobio estridente que ecoa pelos céus, convocando três cavalos mágicos para auxiliá-lo. Após duas rodadas, as criaturas surgem e permanecem ao seu lado durante dez turnos, podendo ser escolhidas entre pégasos, potros da Dardânia e hipalectriões. Os três animais servem como montarias e transporte para seus aliados, que também podem usufruir das habilidades especiais de suas respectivas espécies, conforme descrito em IRRÍÍÍ!.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "tatica-trimarcisia-a",
+        "servico": 5,
+        "icone": "epona-tatica-trimarcisia-a.jpg"
+      }
+    ]
+  ]
+}

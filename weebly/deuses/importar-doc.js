@@ -13,7 +13,10 @@ const ESTANDARTES = require("./estandartes.json");
 const ehMaiuscula = (l) => l === l.toUpperCase() && /[A-ZÀ-Ú]/.test(l);
 const MINUSCULAS = new Set(["do", "da", "de", "dos", "das", "e", "o", "a", "os", "as", "em", "no", "na"]);
 const titulo = (s) => s.toLowerCase().split(" ")
-  .map((p, i) => (i > 0 && MINUSCULAS.has(p) ? p : p.charAt(0).toUpperCase() + p.slice(1))).join(" ");
+  .map((p, i) => {
+    if (/^(ii|iii|iv|vi)$/.test(p) || /^\d+[a-z]$/.test(p)) return p.toUpperCase();
+    return i > 0 && MINUSCULAS.has(p) ? p : p.charAt(0).toUpperCase() + p.slice(1);
+  }).join(" ");
 const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
   .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const ROMANO = ["", "I", "II", "III", "IV", "V", "VI"];
@@ -57,6 +60,7 @@ function converter(nome, texto) {
 
   for (; i < linhas.length; i++) {
     const l = linhas[i];
+    if (/^(★\s*EXTRAS|MERCADO)\s*$/i.test(l)) break; /* Mercado e extras não entram na árvore */
     if (/^HABILIDADES PASSIVAS/.test(l)) { fechar(); modo = "passivas"; servico = 0; continue; }
     if (/^HABILIDADES ATIVAS/.test(l)) { fechar(); modo = "ativas"; servico = 0; continue; }
     const s = indiceServico(l);

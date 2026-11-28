@@ -1,0 +1,170 @@
+{
+  "id": "feronia",
+  "nome": "Ferônia",
+  "estandarte": "https://i.imgur.com/qCxxEY8.png",
+  "titulo": "",
+  "introducao": [
+    "Ferônia é uma antiga divindade sabina cuja influência se espalhou por boa parte da Itália central antes de ser incorporada oficialmente à religião romana. Seu principal santuário ficava em um bosque sagrado próximo ao monte Soracte, conhecido como Lucus Feroniae, onde peregrinos se reuniam para oferecer sacrifícios, cumprir promessas e entregar as primeiras colheitas à deusa. Em Roma, recebeu um templo no Campo de Marte, com festividades próprias em novembro. Ferônia também era especialmente venerada por escravizados e libertos, sendo associada à emancipação e à conquista da liberdade.",
+    "Sua prole possui uma ligação quase indivisível com o mundo natural. São excelentes rastreadores, conhecedores da flora e da fauna e raramente são vistos sem seus companheiros feéricos. Muitos adotam filosofias de vida bastante disruptivas: alguns são hippies convictos ou ambientalistas ferrenhos, enquanto outros simplesmente escolhem viver de maneira rudimentar na mata após saírem da Casa do Lobo. Naturalmente, essas ideologias pouco combinam com o rigor militar do Acampamento Júpiter, e por isso frequentemente entram em conflito com a elite patrícia no Senado, sobretudo quando decisões políticas ameaçam a natureza ou os próprios Seres — ninfas, faunos e outras criaturas mágicas."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Guardião Feérico",
+        "texto": "Ferônia enviou a você um jovem animal mágico para ajudá-lo em sua perigosa jornada de semideus. Escolha entre um cão ou lobo, uma ave de rapina (gavião, falcão ou águia) ou um grande felino (tigre ou leão). Canídeos possuem olfato aguçado e rastreiam indivíduos específicos dentro de 12 quadrados; aves de rapina têm visão excepcional e enxergam perfeitamente à mesma distância; felinos possuem o dom da camuflagem, escondendo-se facilmente em ambientes escuros ou silvestres, além de serem combatentes ferozes. Todos são surpreendentemente grandes para animais adolescentes, mas a Névoa faz com que mortais os vejam como bichos de estimação comuns. Embora possuam carne e ossos, todos são entidades sobrenaturais ligadas à própria deusa da selva. Eles têm emoções, personalidades próprias, sentem dor, podem ser feridos e derrotados, mas não mortos permanentemente — não por meios convencionais.",
+        "grau": "",
+        "id": "guardiao-feerico-p",
+        "servico": 0,
+        "icone": "feronia-guardiao-feerico-p.png"
+      },
+      {
+        "nome": "Dr. Dolittle",
+        "texto": "É capaz de se comunicar com qualquer animal existente, embora não exerça autoridade sobre eles antes do Terceiro Serviço. Até lá, obter favores depende inteiramente de lábia e ocasião.",
+        "grau": "",
+        "id": "dr-dolittle-p",
+        "servico": 0,
+        "icone": "feronia-dr-dolittle-p.png"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Besta de Gevaudan [canídeo]",
+        "texto": "Ao consumir carne, seu companheiro canino desencadeia um processo acelerado de regeneração. Em cerca de três turnos, ferimentos superficiais cicatrizam e sangramentos cessam. O vigor também é restaurado, permitindo que o animal volte mais rapidamente ao combate.",
+        "grau": "",
+        "id": "besta-de-gevaudan-canideo-p",
+        "servico": 2,
+        "icone": "feronia-besta-de-gevaudan-canideo-p.png"
+      },
+      {
+        "nome": "Guarda Alada [ave de Rapina]",
+        "texto": "Sua ave de estimação desenvolve a capacidade de empunhar armas brancas com as garras, manejando-as com surpreendente destreza. Graças à sua capacidade de voo, consegue atacar de ângulos imprevisíveis, alternando investidas aéreas e golpes rasantes que tornam sua movimentação especialmente difícil de antecipar.",
+        "grau": "",
+        "id": "guarda-alada-ave-de-rapina-p",
+        "servico": 2,
+        "icone": "feronia-guarda-alada-ave-de-rapina-p.png"
+      },
+      {
+        "nome": "Hábitos Noturnos [felino]",
+        "texto": "Seu companheiro felino possui visão perfeita na escuridão, enxergando com a mesma clareza tanto à luz do dia quanto durante a noite. Por sinal, no período noturno, ele torna-se um caçador ainda mais perigoso: seus ataques causam dano adicional graças à facilidade em surpreender adversários e explorar suas vulnerabilidades.",
+        "grau": "",
+        "id": "habitos-noturnos-felino-p",
+        "servico": 2,
+        "icone": "feronia-habitos-noturnos-felino-p.jpg"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Sem Grilhões",
+        "texto": "Herdeiros da padroeira dos libertos, esses semideuses possuem uma resistência sobrenatural ao aprisionamento. Cordas afrouxam, algemas apresentam falhas inexplicáveis e mecanismos de contenção parecem conspirar a seu favor. Habilidades mágicas destinadas a imobilizá-los, aprisioná-los ou suprimir seus poderes têm sua duração reduzida pela metade. Afinal, nenhum filho de Ferônia nasceu para viver acorrentado.",
+        "grau": "",
+        "id": "sem-grilhoes-p",
+        "servico": 4,
+        "icone": "feronia-sem-grilhoes-p.jpg"
+      },
+      {
+        "nome": "Rito de Passagem",
+        "texto": "Seu guardião animal finalmente atinge a idade adulta. A ave atinge proporções extraordinárias, com quase sete metros de envergadura e garras capazes de envolver um crânio humano. O canídeo agora é um extinto cão quebra-ossos — o Epicyon haydeni — ou então um famigerado lobo-terrível. Por sua vez, o felino se transforma em um feroz dente-de-sabre ou um enorme leão-de-mosbach. Todos os três podem ser montados livremente e equipados com armaduras, ficando menos vulneráveis às mazelas do combate.\n\n________________",
+        "grau": "",
+        "id": "rito-de-passagem-p",
+        "servico": 4,
+        "icone": "feronia-rito-de-passagem-p.jpg"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Caçada em Matilha [canídeo]",
+        "texto": "O semideus e seu guardiãol cercam um adversário e coordenam uma emboscada, explorando sua vantagem numérica para desferir ataques simultâneos. A vítima é obrigada a escolher qual dos dois golpes defender, não podendo bloquear ambos caso não seja possível esquivar. Se houver outras criaturas invocadas pela habilidade Alcateia, elas também participam da investida, tornando o cerco ainda mais difícil de romper.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "cacada-em-matilha-canideo-a",
+        "servico": 1,
+        "icone": "feronia-cacada-em-matilha-canideo-a.jpg"
+      },
+      {
+        "nome": "Voo Panorâmico [ave de Rapina]",
+        "texto": "Com um rasante, a ave apanha um indivíduo pelos ombros e o transporta de maneira aérea por três rodadas, locomovendo-se 5 quadrados por turno. Monstros também podem ser erguidos — desde que não passem dos cem quilos — e abandonados em queda livre. A partir do Quarto Serviço, é possível transportar até três pessoas ou erguer uma criatura de meia tonelada.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "voo-panoramico-ave-de-rapina-a",
+        "servico": 1,
+        "icone": "feronia-voo-panoramico-ave-de-rapina-a.jpg"
+      },
+      {
+        "nome": "Nervos de Aço [felino]",
+        "texto": "Herdeiros de Ferônia compartilham com seus felinos a agilidade e os reflexos sobrenaturais dos grandes predadores. Ao ativar a habilidade, o semideus ou seu felino reage com velocidade extraordinária, realizando uma esquiva perfeita. Seus reflexos permitem antecipar movimentos adversários e escapar de investidas vindas de pontos cegos, inclusive pelas costas.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "nervos-de-aco-felino-a",
+        "servico": 1,
+        "icone": "feronia-nervos-de-aco-felino-a.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Instinto de Caça",
+        "texto": "O semideus utiliza seus conhecimentos de caça para criar e instalar uma armadilha em uma área de 3x3 quadrados. Ela pode assumir diferentes formas, como um buraco camuflado, um emaranhado de cordas ou uma cobertura de espinhos, e é acionada assim que alguém pisa sobre ela. Buracos e cordas são capazes de prender a vítima por duas rodadas, enquanto armadilhas de espinhos provocam ferimentos e dificultam sua movimentação. Os materiais necessários podem ser improvisados com recursos encontrados no ambiente.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "instinto-de-caca-a",
+        "servico": 2,
+        "icone": "feronia-instinto-de-caca-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Alcateia [canídeo]",
+        "texto": "Com um uivo, seu companheiro convoca três ferozes filhos de Lupa para auxiliá-lo em combate. Maiores, mais fortes e velozes do que lobos comuns, eles podem dividir seus ataques entre diferentes adversários ou concentrar suas investidas contra um único alvo, utilizando o Ataque Coordenado para sobrecarregá-lo com uma mordidas. As criaturas extras permanecem em combate por quatro rodadas.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "alcateia-canideo-a",
+        "servico": 3,
+        "icone": "feronia-alcateia-canideo-a.png"
+      },
+      {
+        "nome": "Vendaval [ave de Rapina]",
+        "texto": "Com um poderoso bater de asas, a ave libera uma rajada de vento que pode desviar projéteis, deslocar objetos ou desequilibrar e empurrar oponentes por alguns metros. Alternativamente, caso o terreno seja favorável, pode levantar uma nuvem de poeira em uma área próxima, prejudicando a visão dos presentes por duas rodadas. A ave só pode produzir um desses efeitos por ativação, e a intensidade do vento não é suficiente para arremessar criaturas de grande porte.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "vendaval-ave-de-rapina-a",
+        "servico": 3,
+        "icone": "feronia-vendaval-ave-de-rapina-a.png"
+      },
+      {
+        "nome": "Rugido [felino]",
+        "texto": "O felino solta um rugido poderoso que provoca medo e desorientação em inimigos a até 5 quadrados. Por uma rodada, os alvos atingidos têm dificuldade para manter a concentração e executar ações coordenadas, podendo hesitar em se aproximar ou interromper habilidades que exijam foco. Criaturas muito poderosas ou imunes ao medo podem resistir ao efeito.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "rugido-felino-a",
+        "servico": 3,
+        "icone": "feronia-rugido-felino-a.png"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Fusão Quimérica",
+        "texto": "A demonstração suprema do poder das feras. O semideus e seu familiar se fundem em uma única criatura por quatro rodadas, passando por uma metamorfose que lhe dá poderes especiais. O custo físico da habilidade é tão alto que os dois precisam dedicar pelo menos três turnos para descansar após voltarem ao normal.\n\nLOBISOMEM (CANÍDEO): Uma criatura de força física extraordinária, capaz de realizar saltos de até dez metros de altura e estraçalhar armaduras com as garras de navalha. Sua resistência sobrenatural torna-o especialmente difícil de ferir, sendo vulnerável apenas a armas de prata. Ambas garras e caninos inoculam veneno, causando gangrena nas feridas e febre alta por uma hora.\n\nGRIFO (AVE DE RAPINA): Tão grande quanto um automóvel, com bico e garras de Ouro Imperial, o grifo representa a soberania feérica dos céus, podendo voar livremente e percorrer até sete quadrados por ação. Com a força de suas patas, ergue e atira pelos ares criaturas de uma tonelada. A habilidade Vendaval vira uma verdadeira arma, devastando áreas de 8x3 quadrados com turbilhões de vento violento. Pode dar carona tranquilamente a até três pessoas em suas costas.\n\nMANTÍCORA (FELINO): A mantícora indiana possui uma aparência bem aterrorizante, cujo rosto humanoide provoca hesitação em adversários sem resistência mental ou proteção contra intimidação. É a mais ágil das bestas, podendo realizar até três esquivas consecutivas. Sua cauda de escorpião dispara espinhos venenosos a até seis quadrados de distância, capazes de induzir semideuses ao sono e debilitar gradualmente mortais e monstros.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "fusao-quimerica-a",
+        "servico": 5,
+        "icone": "feronia-fusao-quimerica-a.png"
+      }
+    ]
+  ]
+}

@@ -4,8 +4,9 @@
   "estandarte": "https://i.imgur.com/mKANqFJ.png",
   "titulo": "",
   "introducao": [
-    "Vulcano é o deus romano do fogo, das forjas e da metalurgia, senhor absoluto de tudo o que nasce do calor extremo e da transformação da matéria bruta em algo novo. Filho de Juno, gerado sozinha pela deusa como forma de retaliação contra Júpiter, Vulcano nasceu com uma deformidade nas pernas, o que lhe rendeu, ainda recém-nascido, a rejeição e o arremesso do Olimpo por parte da própria mãe, envergonhada de sua aparência. A queda o deixou permanentemente manco, mas foi justamente essa adversidade que moldou seu caráter reservado e sua devoção quase obsessiva ao trabalho manual, refúgio contra a rejeição sofrida na infância.",
-    "Apesar da aparência tosca e do temperamento reservado, poucos deuses são tão indispensáveis quanto Vulcano: de sua forja saíram algumas das armas e artefatos mais temidos e cobiçados da mitologia, forjados com uma perícia que nenhum outro ser, divino ou mortal, é capaz de igualar. Casou-se com Vênus, união desigual e amplamente conhecida por sua infelicidade, já que a deusa do amor nunca escondeu o desprezo pela aparência do marido, o que culminou no célebre caso adúltero entre ela e Marte — episódio que Vulcano expôs publicamente diante de todo o Olimpo, numa das raras vezes em que sua engenhosidade serviu à vingança, e não à criação."
+    "Para os gregos, Hefesto. Para os romanos, Vulcano. Deus supremo do fogo, das forjas, da metalurgia e das profundezas vulcânicas, é o senhor absoluto de tudo o que nasce do calor extremo e da transformação da matéria bruta em poder. Gerado sozinho por Juno em retaliação a Júpiter, veio ao mundo com uma deformidade nas pernas que levou sua própria mãe, tomada pelo orgulho ferido, a arremessá-lo do alto do Olimpo ainda recém-nascido. A queda terrível deixou-o permanentemente manco, mas o exílio nas profundezas do oceano e sob as chamas incandescentes do Monte Etna forjou um espírito inquebrável, reservado e devotado com obsessão genial à arte da criação.",
+    "Apesar da aparência austera, das mãos marcadas pela fuligem e do temperamento silencioso, nenhuma divindade no panteão é tão indispensável quanto o mestre ferreiro. De suas bigornas eternas — auxiliado pelos Ciclopes — saíram as armas e armaduras mais temidas e cobiçadas da Antiguidade: o raio mestre de Júpiter, o tridente de Netuno, o trono dourado que aprisionou Juno e as armas divinas entregues a Eneias para garantir a fundação de Roma. Desposou Vênus em uma união marcada pelo desprezo da deusa diante de sua aparência tosca; quando descobriu o caso adúltero entre sua esposa e Marte, Vulcano empregou sua engenhosidade não para destruir, mas para tecer uma rede invisível de bronze inquebrável que expôs os amantes ao escárnio de todo o Olimpo.",
+    "Os descendentes de Vulcano na Legião herdam a constituição robusta, a resistência implacável ao calor e a mente analítica de seu pai divino. Costumam ter mãos calejadas, postura firme e uma afinidade natural com o ouro imperial, a engenharia bélica e os mecanismos de cerco. Embora muitos prefiram o som rítmico do martelo na bigorna e a companhia das máquinas às palavras vazias da política romana, os legionários de Vulcano são pilares insubstituíveis da Quinta Coorte e de toda a Nova Roma, capazes de manter os arsenais operantes, domar autômatos rebeldes e sustentar a linha de frente com a força bruta de quem foi moldado no fogo."
   ],
   "destaque": null,
   "servicos": [
@@ -27,64 +28,37 @@
         "icone": "vulcano-mente-de-artifice-p.jpg"
       },
       {
-        "nome": "Impacto Forjado",
-        "texto": "A convivência constante com o calor e o trabalho das forjas torna os filhos de Vulcano naturalmente fortes e resistentes. Seus punhos possuem uma potência incomum, fazendo com que seus golpes físicos causem danos maiores e sejam capazes de ferir consideravelmente um adversário. A exposição contínua às chamas das forjas também lhes concede grande resistência ao calor.",
+        "nome": "Corpo da Forja",
+        "texto": "Moldados pelo calor incansável das bigornas e pelo trabalho pesado nas forjas de Vulcano, os descendentes do deus ferreiro desenvolvem uma constituição física densa, intimidadora e resistente. A exposição contínua às chamas concede ao semideus alta tolerância ao calor intenso e às queimaduras comuns, ao mesmo tempo em que torna sua postura firme e difícil de derrubar e atordoar em combate corpo a corpo, cedendo o equilíbrio apenas diante de golpes extremamente violentos e sequências pesadas de impacto. Essa mesma musculatura forjada na bigorna confere uma potência bruta descomunal aos seus punhos, permitindo que seus golpes desarmados abalem a guarda inimiga com facilidade enquanto sua mente permanece concentrada e fria mesmo sob forte pressão.",
         "grau": "",
-        "id": "impacto-forjado-p",
+        "id": "corpo-da-forja-p",
         "servico": 0,
-        "icone": "vulcano-impacto-forjado-p.jpg"
+        "icone": "vulcano-corpo-da-forja-p.jpg"
       }
     ],
-    [
-      {
-        "nome": "Tenacidade do Ferreiro",
-        "texto": "Os filhos de Vulcano possuem uma resistência física excepcional, sendo especialmente difíceis de derrubar e atordoar por ataques corporais. Mesmo sob forte pressão, conseguem manter a concentração e o raciocínio, cedendo apenas diante de golpes extremamente violentos ou uma sequência de ataques. Seu porte físico também lhes confere uma presença mais intimidadora, capaz de amedrontar seus oponentes.",
-        "grau": "",
-        "id": "tenacidade-do-ferreiro-p",
-        "servico": 1,
-        "icone": "vulcano-tenacidade-do-ferreiro-p.png"
-      }
-    ],
+    [],
     [
       {
         "nome": "Código de Ligação",
-        "texto": "O filho de Vulcano possui uma percepção aguçada para tecnologias e mecanismos, conseguindo identificar sua presença mesmo sem vê-los. Ao tocar uma superfície, é capaz de localizar máquinas e autômatos em uma área de 10x10 quadrados, reconhecendo sua posição. Sua afinidade com a engenharia também permite estabelecer uma comunicação simples com criações artificiais, que o reconhecem instintivamente como alguém de sua própria natureza.",
+        "texto": "O descendente de Vulcano possui uma sintonia instintiva com engrenagens, mecanismos complexos e criações da forja, sentindo o pulso sutil do metal trabalhado mesmo sem vê-lo. Ao tocar uma superfície sólida, o semideus capta as vibrações e o zumbido mecânico de autômatos, armadilhas ocultas e dispositivos de bronze em uma área de 10x10 quadrados, reconhecendo sua localização exata através de paredes e pisos desde que não estejam isolados por campos mágicos densos. Essa afinidade natural com a engenharia divina também permite estabelecer uma comunicação rudimentar e direta com autômatos e construtos artificiais, fazendo com que máquinas comuns o reconheçam como um mestre da forja e evitem atacá-lo sem ordens superiores diretas.",
         "grau": "",
         "id": "codigo-de-ligacao-p",
         "servico": 2,
         "icone": "vulcano-codigo-de-ligacao-p.jpg"
       }
     ],
+    [],
     [
       {
         "nome": "Corpo Incandescente",
-        "texto": "O filho de Vulcano torna-se completamente imune ao fogo, podendo permanecer em meio a incêndios ou exposto a temperaturas extremas sem sofrer qualquer dano. O calor das chamas não representa ameaça ao seu corpo, permitindo-lhe atravessar grandes incêndios sem dificuldades. Além disso, consegue respirar normalmente mesmo em ambientes tomados por fumaça, sem ter sua respiração e visão prejudicadas.",
+        "texto": "Carregando a essência ardente dos vulcões de Vulcano em seu próprio organismo, o semideus torna-se imune ao calor extremo, atravessando incêndios densos, vapores escaldantes e ambientes tomados por fumaça sem ter sua visão e fôlego prejudicados. Essa fornalha interna irradia continuamente para o espaço imediato ao redor do corpo em uma área de 3x3 quadrados, tornando o ar local denso e abafado. Incapaz de derreter equipamentos divinos, essa onda térmica constante castiga inimigos que lutam colados ao filho de Vulcano: guerreiros com armaduras pesadas de metal sentem o aço esquentar sobre a pele e aceleram sua exaustão, líquidos comuns como água e óleos evaporam rapidamente nas proximidades e o ar quente distorce a nitidez visual de quem tenta mirar à queima-roupa.\n\n________________",
         "grau": "",
         "id": "corpo-incandescente-p",
-        "servico": 3,
+        "servico": 4,
         "icone": "vulcano-corpo-incandescente-p.png"
       }
     ],
-    [
-      {
-        "nome": "Auréola de Fuligem",
-        "texto": "A essência dos vulcões de Vulcano passa a se manifestar ao redor do semideus na forma de uma pressão atmosférica invisível. O ar num raio de 3 quadrados ao seu redor torna-se denso, pesado e sutilmente superaquecido. Flechas, dardos e outros projéteis físicos menores que entrem nessa área perdem velocidade drasticamente devido à distorção térmica e à densidade do ar.",
-        "grau": "",
-        "id": "aureola-de-fuligem-p",
-        "servico": 4,
-        "icone": "vulcano-aureola-de-fuligem-p.jpg"
-      }
-    ],
-    [
-      {
-        "nome": "Reconhecimento Legítimo",
-        "texto": "A linhagem do semideus com o Deus das Forjas se torna tão evidente que sua presença impõe autoridade sobre toda e qualquer matéria artificial. Máquinas, autômatos, armadilhas complexas e sistemas de segurança reconhecem o filho de Vulcano como um mestre legítimo. Como consequência, essas entidades mecânicas hesitam e se recusam passivamente a atacá-lo de forma voluntária. Se forem forçadas a atacá-lo por ordens diretas de seus donos, seus movimentos tornam-se previsíveis.\n\n________________",
-        "grau": "",
-        "id": "reconhecimento-legitimo-p",
-        "servico": 5,
-        "icone": "vulcano-reconhecimento-legitimo-p.jpg"
-      }
-    ]
+    []
   ],
   "ativas": [
     [],
@@ -111,7 +85,7 @@
     [
       {
         "nome": "Comando de Inércia",
-        "texto": "Aproveitando a hesitação natural das criações artificiais, o filho de Vulcano é capaz de direcionar um comando verbal autoritário a um autômato numa distância de três quadrados. O sinal confunde as engrenagens e a lógica do construto por um breve período de um turno; costuma ser efetivo para interromper investidas inimigas, pois o autômato, por ação reflexa de sua programação, hesitará completamente e perderá sua ação.",
+        "texto": "Aproveitando a autoridade nata sobre as criações artificiais da forja, o filho de Vulcano direciona uma ordem verbal imperativa a um autômato posicionado em uma distância de até 6 quadrados. O comando ressoa diretamente nas engrenagens e na lógica interna do construto durante um turno, provocando uma pane imediata que trava suas articulações metálicas, emite faíscas pelos circuitos e anula completamente a ação ofensiva da máquina naquele instante, falhando apenas contra colossos titânicos blindados por encantamentos antigos.",
         "reposicao": "6 turnos",
         "grau": "",
         "id": "comando-de-inercia-a",
@@ -131,7 +105,7 @@
       },
       {
         "nome": "Lâmina de Fundição",
-        "texto": "O filho de Vulcano bate fortemente no cabo de sua arma, fazendo com que a estrutura de metal fique incandescente por um breve período de dois turnos. A alta temperatura aumenta o potencial do corte e a força do impacto; após o término dos dois turnos em combate, o semideus é apto para transferir o calor residual para a arma do oponente, gerando uma pequena queimadura nas mãos do adversário que, por ação reflexa, soltará a arma.",
+        "texto": "O filho de Vulcano golpeia fortemente a empunhadura de sua arma metálica, fazendo com que a lâmina fique incandescente por um período de dois turnos. A alta temperatura cauteriza cortes e torna o metal abrasador durante o duelo; ao término dos dois turnos em combate, caso realize o choque direto entre sua lâmina e a arma metálica de um oponente que esteja desprotegido, o semideus transfere todo o calor residual para o equipamento adversário. Essa descarga térmica súbita provoca uma queimadura imediata na palma do inimigo, forçando-o a soltar sua arma comum no chão por ação reflexa.",
         "reposicao": "8 turnos",
         "grau": "",
         "id": "lamina-de-fundicao-a",
@@ -149,6 +123,15 @@
         "id": "nucleo-tormenta-a",
         "servico": 5,
         "icone": "vulcano-nucleo-tormenta-a.jpg"
+      },
+      {
+        "nome": "Forja 4D",
+        "texto": "O semideus manifesta o domínio absoluto de Vulcano sobre os metais, sendo capaz de manipulá-los à distância como se trabalhasse em uma forja invisível. Por meio de sua vontade, pode contorcer, dobrar, esticar e remodelar qualquer estrutura metálica dentro de 9x9 quadrados, alterando suas formas sem a necessidade de ferramentas ou contato físico. Em combate, pode erguer muralhas, criar obstáculos, moldar placas de proteção e lançar fragmentos metálicos contra seus adversários. Não funciona em relíquias mágicas.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "forja-4d-a",
+        "servico": 5,
+        "icone": "vulcano-forja-4d-a.png"
       }
     ]
   ]

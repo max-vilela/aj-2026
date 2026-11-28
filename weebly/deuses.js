@@ -65,10 +65,11 @@
     cabeca.appendChild(ident);
     raiz.appendChild(cabeca);
 
-    var quadro = criar("figure", "quadro quadro--deus");
-    quadro.setAttribute("aria-hidden", d.imagem ? "false" : "true");
-    if (d.imagem) quadro.style.setProperty("--ilustracao", 'url("' + d.imagem + '")');
-    raiz.appendChild(quadro);
+    if (d.imagem) {
+      var quadro = criar("figure", "quadro quadro--deus");
+      quadro.style.setProperty("--ilustracao", 'url("' + d.imagem + '")');
+      raiz.appendChild(quadro);
+    }
 
     var texto = criar("div", "deus__texto");
     (d.introducao || []).forEach(function (p) {

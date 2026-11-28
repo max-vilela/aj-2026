@@ -1,0 +1,138 @@
+{
+  "id": "proserpina",
+  "nome": "Proserpina",
+  "estandarte": "https://i.imgur.com/Wz5xxR4.png",
+  "titulo": "",
+  "introducao": [
+    "Filha de Ceres e esposa de Plutão, Proserpina é uma das divindades mais singulares do panteão romano, dividindo sua existência entre dois mundos. Associada à primavera, ao florescimento e à renovação da vida, também governa o Mundo Inferior ao lado de seu consorte, exercendo autoridade sobre os mistérios da vida após a morte. Seu mito, marcado pelo rapto e pela descida ao reino subterrâneo, tornou-se uma representação do ciclo das estações: durante parte do ano, retorna à superfície para reencontrar sua mãe; no restante, reassume seu trono nas profundezas. Em Roma, era venerada tanto em associação com Ceres e as divindades agrícolas quanto ao lado de Dis Pater, em ritos noturnos ligados ao mundo dos mortos.",
+    "Os descendentes de Proserpina carregam a dualidade de sua mãe. Embora muitos demonstrem afinidade com a natureza, especialmente com flores, plantas e processos de renovação, também possuem uma ligação profunda com o Submundo e suas criaturas. São semideuses de temperamento frequentemente reservado, capazes de transitar entre a delicadeza da primavera e a solenidade da morte. Alguns encontram conforto nos jardins e bosques do acampamento, já outros demonstram mais interesse por fantasmas, maldições e antigos rituais funerários. Sua aparência costuma ser marcante, com uma beleza exuberante e ao mesmo tempo mórbida. Afinal, são filhos de uma deusa que conhece tanto o florescimento quanto a decomposição — e que reina sobre ambos."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Graça Primaveril",
+        "texto": "Os filhos de Proserpina herdam a beleza exótica e sobrenatural da deusa da primavera, facilmente atraindo a curiosidade de terceiros. Sua proximidade também exerce uma influência benéfica sobre a vegetação, estimulando o florescimento de plantas, a abertura de botões e o amadurecimento de frutos.",
+        "grau": "",
+        "id": "graca-primaveril-p",
+        "servico": 0,
+        "icone": "proserpina-graca-primaveril-p.jpg"
+      },
+      {
+        "nome": "Hellpo Baby",
+        "texto": "Monstros ctônicos reconhecem sua linhagem divina e demonstram relutância em atacá-los, jamais priorizando-os caso existam outros alvos potenciais. Além disso, todos possuem sensibilidade mediúnica desde a infância, sendo capazes de enxergar, ouvir e interagir com espíritos, identificar presenças hostis e reconhecer locais assombrados.",
+        "grau": "",
+        "id": "hellpo-baby-p",
+        "servico": 0,
+        "icone": "proserpina-hellpo-baby-p.jpg"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Flagelo Herbáceo",
+        "texto": "Adquire um chicote vegetal e senciente, de natureza sobrenatural, cuja extensão é coberta por espinhos afiados. A arma permanece normalmente enrolada em um dos braços do legionário, camuflada sob as roupas, mas pode ser manifestada livremente conforme sua vontade. Empunhando-a, é possível açoitar, engalfinhar e ferir inimigos a até quatro quadrados de distância.",
+        "grau": "",
+        "id": "flagelo-herbaceo-p",
+        "servico": 2,
+        "icone": "proserpina-flagelo-herbaceo-p.jpg"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Frugivorismo",
+        "texto": "A afinidade sobrenatural desses semideuses com frutos lhes dá uma vantagem prática: converter propriedades nutritivas em energia restauradora. Ao ingerir frutas, eles recuperam gradualmente sua vitalidade e aceleram a regeneração de seus ferimentos. Ferimentos leves desaparecem após três turnos, enquanto danos mais graves exigem cerca de seis turnos para serem completamente curados. A habilidade não permite regenerar membros ou órgãos perdidos, anular venenos e maldições ou recuperar-se de ferimentos fatais.\n\n________________",
+        "grau": "",
+        "id": "frugivorismo-p",
+        "servico": 4,
+        "icone": "proserpina-frugivorismo-p.jpg"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Manipulação de Feromônios",
+        "texto": "Exalando um perfume sobrenatural, o legionário desperta atração, simpatia e fascínio em alguém por três turnos. Aqueles afetados tornam-se mais receptivos à sua presença, podendo atender a pedidos simples e se tornando incapazes de reagir com hostilidade. A partir do Quarto Serviço, é possível convencer duas vítimas a protegê-lo ou atacar algum alvo específico. Pela natureza química e hormonal da habilidade, filhos de Baco e Esculápio são os únicos que apresentam resistência.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "manipulacao-de-feromonios-a",
+        "servico": 1,
+        "icone": "proserpina-manipulacao-de-feromonios-a.jpg"
+      },
+      {
+        "nome": "Fantasmagoria",
+        "texto": "O semideus convoca um Lêmure, espírito invisível que atua como extensão de sua vontade e permite movimentar coisas à distância por duas rodadas. Ele é capaz de erguer, arrastar, empurrar e arremessar objetos e pessoas com brusquidão. Para aqueles que desconhecem sua natureza, os efeitos parecem manifestações de bruxaria ou poderes telecinéticos. A princípio, só consegue afetar coisas no máximo das proporções de uma mesa ou uma pessoa adulta. Já no Quarto Serviço, o Lêmure é forte o suficiente para levitar múltiplos móveis de uma vez, destruir portas e jogar até um boi pelos ares.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "fantasmagoria-a",
+        "servico": 1,
+        "icone": "proserpina-fantasmagoria-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Contrato Degustativo",
+        "texto": "Adquire acesso a pequenas sementes mágicas de romã, o fruto sagrado de Proserpina. Caso consiga fazer com que alguém as coma, estabelece-se um vínculo sobrenatural que impede a vítima de deixar o local em que se encontra — um chalé, uma cozinha, uma clareira, um banheiro ou o que for — por duas horas. Caso a ingestão ocorra em um lugar aberto, ela não poderá se afastar mais do que 8 quadrados do ponto inicial.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "contrato-degustativo-a",
+        "servico": 2,
+        "icone": "proserpina-contrato-degustativo-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Flor Expiatória",
+        "texto": "Sela um efeito negativo oriundo de venenos, maldições ou poderes malignos numa flor pálida de asfódelo, livrando a si mesmo ou a um aliado do sofrimento. Não funciona em feridas — pode purificá-las, mas não curá-las, daí vem a necessidade dos filhos de Apolo e Esculápio. Quando termina de absorver a enfermidade, a flor murcha e morre.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "flor-expiatoria-a",
+        "servico": 3,
+        "icone": "proserpina-flor-expiatoria-a.jpg"
+      },
+      {
+        "nome": "Babá Espectral",
+        "texto": "Oferecendo uma pequena quantidade de sangue, convoca-se do Mundo Inferior duas tenebrae, espíritos femininos associados às mortes violentas e aos campos de batalha. As aparições flutuam, vestem armaduras de bronze e empunham armas. Durante três rodadas, acompanham o invocador em combate, golpeando adversários e fazendo com que inimigos de mente fraca — isto é, desprovidos de resistência mental — hesitem em se aproximar. Elas são imortais e imunes à dor, embora ainda sejam vulneráveis à magia. Ao fim do período, retornam para o inferno.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "baba-espectral-a",
+        "servico": 3,
+        "icone": "proserpina-baba-espectral-a.png"
+      }
+    ],
+    [
+      {
+        "nome": "Vem, Totó!",
+        "texto": "O semideus chama seu querido mascote: um cão infernal dos Campos de Punição. O totó possui incríveis duzentos e cinquenta quilos de pura maldade, garras de navalha e caninos grandes o suficiente para esganar um búfalo. Além de auxiliar o dono por três turnos, o cachorro pode, uma vez por combate, viajar com um passageiro por 10 quadrados de distância através da Viagem nas Sombras.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "vem-toto-a",
+        "servico": 4,
+        "icone": "proserpina-vem-toto-a.jpg"
+      }
+    ],
+    [
+      {
+        "nome": "Sementes do Jardim Orcino",
+        "texto": "O semideus adquire sementes do jardim particular de Proserpina no Submundo. Ao lançá-las ao solo, visgos e roseiras-vampiras germinam descontroladamente em uma área de 5x5 quadrados. Dotadas de vontade própria, as plantas se movem de maneira agressiva, espalhando suas vinhas e tentando capturar qualquer um ao alcance. Seus espinhos drenam gradualmente o sangue daqueles que conseguem prender. As flores, inicialmente brancas, adquirem uma coloração vermelha à medida que se alimentam. A não ser que sejam exterminadas por meios mágicos, elas permanecem no local indefinidamente, atacando qualquer um que se aproxime.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "sementes-do-jardim-orcino-a",
+        "servico": 5,
+        "icone": "proserpina-sementes-do-jardim-orcino-a.jpg"
+      }
+    ]
+  ]
+}
