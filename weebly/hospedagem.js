@@ -25,6 +25,24 @@ const TITULOS = {
   conquistas: "Conquistas", agradecimentos: "Agradecimentos", panteao: "Panteão",
 };
 
+/* o textinho de cada página no cartão de pré-visualização do link */
+const DESCRICOES = {
+  home: "RPG de fã de Percy Jackson na Duodécima Legião Fulminata. Atravesse os portões de Nova Roma e viva a Renascença do Acampamento Júpiter.",
+  inicio: "Tudo o que você precisa saber antes de entrar: o que é o projeto, o que muda em relação ao Acampamento Meio-Sangue, os cargos e os deuses disponíveis.",
+  trama: "A história recente da Duodécima Legião e o ponto de partida da campanha: a nova geração de legionários e a promessa de uma nova era.",
+  ambientacao: "Nova Roma e o Acampamento Júpiter em 2026: um período de prosperidade, abundância e ambições crescentes.",
+  cronologia: "A linha do tempo da Duodécima Legião, ano a ano.",
+  legados: "Como funcionam os legados simples, compostos e especiais, e as onze famílias patrícias de Nova Roma com suas relíquias, dons e maldições.",
+  mercado: "Perícias, vantagens e habilidades exclusivas à venda, e as relíquias guardadas no Relicário da Legião.",
+  coortes: "As cinco coortes da Duodécima Legião: apelidos, símbolos, lemas, campanhas e oficiais.",
+  senado: "Como o Senado de Nova Roma decide, quem vota e como funciona a Tribuna da Plebe.",
+  bestiario: "70 criaturas e monstros greco-romanos, com a história e as habilidades de cada um.",
+  arsenal: "As armas, escudos e armaduras permitidos na Legião, com alcance e regras gerais de uso.",
+  conquistas: "Os feitos heróicos dos legionários, registrados nos anais da Legião.",
+  agradecimentos: "A quem tornou possível o Acampamento Júpiter: A Renascença.",
+  panteao: "Os deuses disponíveis e a árvore de habilidades de cada um.",
+};
+
 const ler = (p) => fs.readFileSync(p, "utf8");
 const gravar = (rel, conteudo) => {
   const alvo = path.join(DIST, rel);
@@ -105,16 +123,33 @@ async function main() {
       .replace(/<script[^>]*\/files\/theme\/[^>]*><\/script>\s*/g, "")
       .replace("Rodapé do Weebly (exemplo)", rodape);
     t = local(bannersProprios(t));
-    const titulo = ehHome ? "Acampamento Júpiter" : (TITULOS[slug] || slug) + " | Acampamento Júpiter";
+    const titulo = ehHome ? "Acampamento Júpiter — A Renascença" : (TITULOS[slug] || slug) + " | Acampamento Júpiter";
     const url = DOMINIO + (ehHome ? "/" : "/" + slug + ".html");
+    const descricao = DESCRICOES[ehHome ? "home" : slug] || DESCRICOES.home;
+    const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+    const imagem = DOMINIO + "/assets/og/og.jpg";
+    /* o cartão que o Discord monta ao colar o link: título, textinho e imagem de cada página.
+       canonical e og:url só entram com o site aberto, para o Discord não buscar o endereço sem o código de visualização */
     const cabeca = [
       "  <title>" + titulo + "</title>",
       ABERTO ? "" : '  <meta name="robots" content="noindex, nofollow">',
-      '  <link rel="canonical" href="' + url + '">',
-      '  <meta property="og:title" content="' + titulo + '">',
+      '  <meta name="description" content="' + esc(descricao) + '">',
+      '  <meta name="theme-color" content="#5a2a73">',
+      ABERTO ? '  <link rel="canonical" href="' + url + '">' : "",
+      ABERTO ? '  <meta property="og:url" content="' + url + '">' : "",
+      '  <meta property="og:site_name" content="Acampamento Júpiter">',
+      '  <meta property="og:locale" content="pt_BR">',
       '  <meta property="og:type" content="website">',
-      '  <meta property="og:url" content="' + url + '">',
-      '  <meta property="og:image" content="' + DOMINIO + '/assets/imagens/aguia-512.png">',
+      '  <meta property="og:title" content="' + esc(titulo) + '">',
+      '  <meta property="og:description" content="' + esc(descricao) + '">',
+      '  <meta property="og:image" content="' + imagem + '">',
+      '  <meta property="og:image:width" content="1200">',
+      '  <meta property="og:image:height" content="630">',
+      '  <meta property="og:image:alt" content="Acampamento Júpiter: A Renascença">',
+      '  <meta name="twitter:card" content="summary_large_image">',
+      '  <meta name="twitter:title" content="' + esc(titulo) + '">',
+      '  <meta name="twitter:description" content="' + esc(descricao) + '">',
+      '  <meta name="twitter:image" content="' + imagem + '">',
     ].filter(Boolean).join("\n");
     return t.replace("</head>", cabeca + "\n</head>");
   };
@@ -139,7 +174,9 @@ async function main() {
   copiar(W("style.css"), "assets/style.css");
   gravar("assets/style.css", local(css).split('url("imagens/').join('url("/assets/imagens/'));
   for (const f of ["site.js", "carregamento.js", "deuses.js"]) copiar(W(f), "assets/" + f);
-  for (const f of fs.readdirSync(W("imagens"))) if (fs.statSync(W("imagens", f)).isFile()) copiar(W("imagens", f), "assets/imagens/" + f);
+  for (const f of fs.readdirSync(W("imagens"))) if (fs.statSync(W("imagens", f)).isFile() && f !== "og.jpg") copiar(W("imagens", f), "assets/imagens/" + f);
+  /* a imagem do cartão de link fica numa pasta própria, que o .htaccess deixa abrir mesmo com o site fechado */
+  copiar(W("imagens", "og.jpg"), "assets/og/og.jpg");
   const cacheEstandartes = W("hospedagem-cache-estandartes");
   execFileSync(process.execPath, [W("otimizar-imagens.js"), W("imagens", "estandartes"), cacheEstandartes, QUALIDADE], { stdio: "inherit" });
   for (const f of fs.readdirSync(cacheEstandartes)) copiar(path.join(cacheEstandartes, f), "assets/estandartes/" + f);
