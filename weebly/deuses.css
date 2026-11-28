@@ -635,8 +635,7 @@
 .arvore__celula--vazia { min-height: 1.2rem; }
 
 .nome__sub,
-.arvore__nota,
-.arvore__escolha {
+.arvore__nota {
   display: block;
   font-family: var(--fonte-texto);
   font-style: italic;
@@ -648,7 +647,6 @@
 
 .nome__sub { margin-top: 0.15rem; font-size: 0.78em; }
 .arvore__nota { margin-top: 0.3rem; font-size: 0.74rem; }
-.arvore__escolha { margin-top: 0.2rem; font-size: 0.66rem; opacity: 0.85; }
 .deus__aviso { margin-bottom: 2rem; }
 
 .arvore__nada {
@@ -678,6 +676,22 @@
 .arvore__grade { grid-template-columns: minmax(0, 1fr) 9rem minmax(0, 1fr); }
 .arvore__celula { gap: 0.9rem; flex-wrap: nowrap; }
 .deus[data-estilo="menu"] .no { max-width: 9.5rem; }
-.no__nome { overflow-wrap: anywhere; hyphens: auto; }
+
+/* Três habilidades lado a lado têm de caber na própria coluna, sem encostar no nome do serviço:
+   a largura de cada uma acompanha a largura da grade (até 9.5rem). */
+@media (min-width: 761px) {
+  .arvore__grade { container-type: inline-size; }
+  .no,
+  .deus[data-estilo="menu"] .no {
+    width: clamp(5.6rem, calc((100cqw - 9rem) / 6 - 1.9rem), 9.5rem);
+    min-width: 0;
+    max-width: none;
+    padding-inline: 0.3rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    overflow-wrap: break-word;
+  }
+}
+.no__nome { overflow-wrap: break-word; hyphens: auto; }
 .arvore__servico { font-size: 0.64rem; letter-spacing: 0.1em; }
 .arvore__servico::before, .arvore__servico::after { width: 0.32rem; height: 0.32rem; }

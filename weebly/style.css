@@ -2385,8 +2385,7 @@ body {
 }
 
 .nome__sub,
-.arvore__nota,
-.arvore__escolha {
+.arvore__nota {
   display: block;
   font-family: var(--fonte-texto);
   font-style: italic;
@@ -2403,11 +2402,6 @@ body {
 .arvore__nota {
   margin-top: 0.3rem;
   font-size: 0.74rem;
-}
-.arvore__escolha {
-  margin-top: 0.2rem;
-  font-size: 0.66rem;
-  opacity: 0.85;
 }
 .deus__aviso {
   margin-bottom: 2rem;
@@ -2455,8 +2449,24 @@ body {
 .deus[data-estilo="menu"] .no {
   max-width: 9.5rem;
 }
+
+@media (min-width: 761px) {
+  .arvore__grade {
+    container-type: inline-size;
+  }
+  .no,
+  .deus[data-estilo="menu"] .no {
+    width: clamp(5.6rem, calc((100cqw - 9rem) / 6 - 1.9rem), 9.5rem);
+    min-width: 0;
+    max-width: none;
+    padding-inline: 0.3rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    overflow-wrap: break-word;
+  }
+}
 .no__nome {
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   hyphens: auto;
 }
 .arvore__servico {

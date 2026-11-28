@@ -152,8 +152,6 @@
       var rot = criar("div", "arvore__servico");
       var texto = criar("span", null, serv);
       rot.appendChild(texto);
-      if ((d.ativas[t] || []).length > 1)
-        texto.appendChild(criar("small", "arvore__escolha", "escolha 1 ativa"));
       var ca = criar("div", "arvore__celula arvore__celula--ativas");
       [
         ["passivas", cp],
