@@ -44,7 +44,38 @@
       });
     }
 
+    var avisoTimer;
+    function esconderEmBreve() {
+      var aviso = document.getElementById("em-breve");
+      if (aviso) aviso.classList.remove("em-breve--ativo");
+      clearTimeout(avisoTimer);
+    }
+    document.addEventListener("click", function (e) {
+      var alvo = e.target.closest ? e.target.closest("[data-em-breve], #em-breve") : null;
+      if (!alvo) return;
+      e.preventDefault();
+      if (alvo.id === "em-breve") {
+        esconderEmBreve();
+        return;
+      }
+      var aviso = document.getElementById("em-breve");
+      if (!aviso) {
+        aviso = document.createElement("div");
+        aviso.id = "em-breve";
+        aviso.className = "em-breve";
+        aviso.setAttribute("role", "status");
+        aviso.innerHTML = "<span>Em breve</span>";
+        document.body.appendChild(aviso);
+      }
+      aviso.classList.remove("em-breve--ativo");
+      void aviso.offsetWidth;
+      aviso.classList.add("em-breve--ativo");
+      clearTimeout(avisoTimer);
+      avisoTimer = setTimeout(esconderEmBreve, 2400);
+    });
+
     document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") esconderEmBreve();
       if (e.key !== "Escape") return;
       if (panteao && panteao.checked) panteao.checked = false;
       if (gaveta && gaveta.checked) {

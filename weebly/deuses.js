@@ -484,13 +484,15 @@
       }
       fetch(raiz.getAttribute("data-fonte"))
         .then(function (r) {
+          if (!r.ok) throw new Error("ausente");
           return r.json();
         })
         .then(function (d) {
           montar(raiz, d);
         })
         .catch(function () {
-          raiz.textContent = "Não foi possível carregar esta página agora.";
+          raiz.textContent = "";
+          raiz.appendChild(criar("p", "deus__embreve", "Em breve"));
         });
     });
   }

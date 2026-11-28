@@ -3102,3 +3102,104 @@ body {
 #wsite-content .ano__subtitulo--pergunta {
   font-size: 1rem !important;
 }
+
+.item__preco--exclusivo {
+  font-size: 0.7rem;
+  color: var(--purpura);
+}
+
+.faq__resposta .habilidade {
+  margin: 0 0 0.7em;
+}
+.faq__resposta .habilidade strong {
+  color: var(--purpura);
+}
+
+.em-breve {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  visibility: hidden;
+  pointer-events: none;
+  background: rgb(28 10 34 / 0.45);
+  cursor: pointer;
+}
+
+.em-breve span {
+  padding: 1.6rem 3.4rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  letter-spacing: 0.35em;
+  padding-left: calc(3.4rem + 0.35em);
+  text-transform: uppercase;
+  color: var(--purpura);
+  background: #f4ead8 var(--img-pergaminho, none) center / cover;
+  border: 1px solid var(--ouro);
+  box-shadow:
+    inset 0 0 0 4px rgb(244 234 216 / 0.9),
+    inset 0 0 0 5px rgb(176 135 58 / 0.45),
+    0 2rem 4rem -1rem rgb(20 8 25 / 0.6);
+}
+
+.em-breve--ativo {
+  visibility: visible;
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .em-breve--ativo {
+    animation: em-breve-fundo 2.4s ease both;
+  }
+  .em-breve--ativo span {
+    animation: em-breve-caixa 2.4s cubic-bezier(0.2, 0.85, 0.25, 1) both;
+  }
+}
+
+@keyframes em-breve-fundo {
+  0% {
+    opacity: 0;
+  }
+  10%,
+  82% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes em-breve-caixa {
+  0% {
+    opacity: 0;
+    scale: 0.9;
+    translate: 0 0.8rem;
+    letter-spacing: 0.1em;
+  }
+  14% {
+    opacity: 1;
+    scale: 1;
+    translate: 0 0;
+    letter-spacing: 0.35em;
+  }
+  82% {
+    opacity: 1;
+    scale: 1;
+  }
+  100% {
+    opacity: 0;
+    scale: 1.03;
+  }
+}
+
+.deus__embreve {
+  margin: 6rem 0;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-size: 1.6rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--purpura);
+}

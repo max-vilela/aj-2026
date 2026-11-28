@@ -16,10 +16,12 @@ const QUALIDADE = process.env.QUALIDADE || "0.8";
 const DOMINIO = "https://acampamentojupiter.com.br";
 /* ABERTO=1 gera o site para o público (liberado para buscadores); sem isso, sai com noindex */
 const ABERTO = process.env.ABERTO === "1";
+/* páginas de deuses que não vão para o site ainda (a página mostra "Em breve" se alguém abrir o endereço direto) */
+const FORA_DO_AR = ["amazonas.json"];
 
 const TITULOS = {
   inicio: "Início", trama: "Trama", ambientacao: "Ambientação", cronologia: "Cronologia", guias: "Guias",
-  legados: "Legados", coortes: "Coortes", senado: "Senado", bestiario: "Bestiário", arsenal: "Arsenal",
+  legados: "Legados", mercado: "Mercado", coortes: "Coortes", senado: "Senado", bestiario: "Bestiário", arsenal: "Arsenal",
   conquistas: "Conquistas", agradecimentos: "Agradecimentos", panteao: "Panteão",
 };
 
@@ -57,7 +59,7 @@ async function main() {
   for (const s of slugs) textos[s] = lerPreview(s);
   textos.home = lerPreview("home");
   const css = ler(W("style.css"));
-  const jsons = fs.readdirSync(W("deuses")).filter((f) => f.endsWith(".json") && !["avisos.json", "ajustes.json", "estandartes.json", "dicionario.json"].includes(f));
+  const jsons = fs.readdirSync(W("deuses")).filter((f) => f.endsWith(".json") && !["avisos.json", "ajustes.json", "estandartes.json", "dicionario.json", ...FORA_DO_AR].includes(f));
   const dados = {};
   for (const j of jsons) dados[j] = ler(W("deuses", j));
 
@@ -114,6 +116,19 @@ async function main() {
 
   for (const s of slugs) gravar(s + ".html", paginar(s, textos[s], false));
   gravar("index.html", paginar("home", textos.home, true));
+  /* Guias não tem página própria: quem clica no menu cai no Início */
+  gravar("guias.html", `<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Início | Acampamento Júpiter</title>
+  <meta http-equiv="refresh" content="0; url=/inicio.html">
+  <link rel="canonical" href="${DOMINIO}/inicio.html">
+  <script>location.replace("/inicio.html");</script>
+</head>
+<body><a href="/inicio.html">Ir para o Início</a></body>
+</html>
+`);
 
   /* ---------- arquivos de apoio ---------- */
   copiar(W("style.css"), "assets/style.css");
@@ -157,6 +172,9 @@ async function main() {
     "</IfModule>",
     "",
     ...(ABERTO ? [] : ["# Enquanto o site não abre: nada de buscadores", "<IfModule mod_headers.c>", '  Header set X-Robots-Tag "noindex, nofollow"', "</IfModule>", ""]),
+    "# Guias leva ao Início",
+    "RedirectMatch 302 ^/guias(\\.html)?$ /inicio.html",
+    "",
     "ErrorDocument 404 /404.html",
     "DirectoryIndex index.html",
     "",

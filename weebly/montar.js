@@ -58,6 +58,7 @@ const PAGINAS = [
   ["cronologia", "Cronologia", ""],
   ["guias", "Guias", "Passo a passo para criar o personagem e começar a jogar."],
   ["legados", "Legados", "Quem são os legados e como suas linhagens funcionam no acampamento."],
+  ["mercado", "Mercado", "Perícias, vantagens e relíquias que os legionários podem adquirir."],
   ["coortes", "Coortes", "As cinco coortes da Duodécima Legião e o que cada uma representa."],
   ["senado", "Senado", "O Senado de Nova Roma, os pretores e as decisões que moldam o acampamento."],
   ["bestiario", "Bestiário", "Monstros e criaturas que ameaçam semideuses e legionários."],
@@ -153,7 +154,36 @@ const siteJs = `/* Scripts compartilhados do site: marca a página atual no menu
       });
     }
 
+    /* links marcados com data-em-breve não abrem página: mostram um aviso por alguns segundos */
+    var avisoTimer;
+    function esconderEmBreve() {
+      var aviso = document.getElementById("em-breve");
+      if (aviso) aviso.classList.remove("em-breve--ativo");
+      clearTimeout(avisoTimer);
+    }
+    document.addEventListener("click", function (e) {
+      var alvo = e.target.closest ? e.target.closest("[data-em-breve], #em-breve") : null;
+      if (!alvo) return;
+      e.preventDefault();
+      if (alvo.id === "em-breve") { esconderEmBreve(); return; }
+      var aviso = document.getElementById("em-breve");
+      if (!aviso) {
+        aviso = document.createElement("div");
+        aviso.id = "em-breve";
+        aviso.className = "em-breve";
+        aviso.setAttribute("role", "status");
+        aviso.innerHTML = "<span>Em breve</span>";
+        document.body.appendChild(aviso);
+      }
+      aviso.classList.remove("em-breve--ativo");
+      void aviso.offsetWidth;
+      aviso.classList.add("em-breve--ativo");
+      clearTimeout(avisoTimer);
+      avisoTimer = setTimeout(esconderEmBreve, 2400);
+    });
+
     document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") esconderEmBreve();
       if (e.key !== "Escape") return;
       if (panteao && panteao.checked) panteao.checked = false;
       if (gaveta && gaveta.checked) { gaveta.checked = false; atualizar(); }
@@ -201,9 +231,12 @@ for (const s of SLUGS) corpo = corpo.split('href="/' + s + '"').join('href="/' +
 corpo = corpo.split(' aria-current="page"').join("");
 /* Panteão: cada deus com habilidades prontas ganha link para a sua página */
 const NOME_DEUS = {};
+/* páginas que ainda não abrem: o clique no Panteão mostra "Em breve" (Amazonas passa por revisão) */
+const EM_BREVE = ["amazonas"];
 for (const id of JSON.parse(ler("weebly/deuses/lista.json"))) NOME_DEUS[JSON.parse(ler("weebly/deuses/" + id + ".json")).nome] = id;
 corpo = corpo.replace(/<li><a href="#">(<img src="[^"]*"[^>]*><span>([^<]+)<\/span>)<\/a><\/li>/g,
-  (todo, miolo, nome) => (NOME_DEUS[nome] ? `<li><a href="/panteao.html?deus=${NOME_DEUS[nome]}">${miolo}</a></li>` : todo));
+  (todo, miolo, nome) => (EM_BREVE.includes(NOME_DEUS[nome]) ? `<li><a href="#" data-em-breve>${miolo}</a></li>`
+    : NOME_DEUS[nome] ? `<li><a href="/panteao.html?deus=${NOME_DEUS[nome]}">${miolo}</a></li>` : todo));
 corpo = corpo.replace(/<!--[\s\S]*?-->\n?\s*/g, (m) => (m.includes("Janela do Panteão") || m.includes("gaveta") ? m : ""));
 corpo = corpo.replace(/\n{3,}/g, "\n\n");
 /* O Weebly usa toda <img src> do HTML como og:image (pré-visualização de links). Para o link mostrar só o
