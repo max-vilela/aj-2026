@@ -632,6 +632,8 @@
 .arvore__grade { row-gap: 1.9rem; }
 
 /* célula sem habilidade naquele serviço */
+.arvore__celula--vazia { min-height: 1.2rem; }
+
 .arvore__nada {
   margin: 0;
   padding: 0.5rem 1rem;

@@ -142,18 +142,7 @@
         ["ativas", ca],
       ].forEach(function (par) {
         var lista = d[par[0]][t] || [];
-        if (!lista.length) {
-          par[1].classList.add("arvore__celula--vazia");
-          par[1].appendChild(
-            criar(
-              "p",
-              "arvore__nada",
-              par[0] === "ativas"
-                ? "Nenhuma habilidade ativa neste serviço."
-                : "Nenhuma habilidade passiva neste serviço.",
-            ),
-          );
-        }
+        if (!lista.length) par[1].classList.add("arvore__celula--vazia");
         lista.forEach(function (h) {
           var b = criar("button", "no");
           b.type = "button";
