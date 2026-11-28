@@ -2904,3 +2904,176 @@ body {
   font-family: var(--fonte-titulo) !important;
   font-size: 0.8rem !important;
 }
+
+.ano__texto .oficiais {
+  margin: 1.3rem 0 0;
+  padding-top: 1rem;
+  display: grid;
+  gap: 0.35rem;
+  border-top: 1px solid rgb(176 135 58 / 0.35);
+  text-align: center;
+}
+
+.ano__texto .oficiais div {
+  display: block;
+}
+
+.ano__texto .oficiais dt {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+
+.ano__texto .oficiais dd {
+  margin: 0;
+}
+
+.faq {
+  margin: 1.5rem 0 0;
+}
+
+.faq__item {
+  margin: 0 0 0.7rem;
+  background: rgb(255 250 238 / 0.55);
+  border: 1px solid var(--ouro);
+  box-shadow: inset 0 0 0 3px rgb(255 250 238 / 0.7);
+}
+
+.faq__item summary {
+  position: relative;
+  padding: 0.95rem 3rem 0.95rem 1.2rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  color: var(--purpura);
+}
+
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq__item summary::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 1.3rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  translate: 0 -70%;
+  rotate: 45deg;
+  border-right: 2px solid var(--ouro);
+  border-bottom: 2px solid var(--ouro);
+  transition:
+    rotate 0.3s ease,
+    translate 0.3s ease;
+}
+
+.faq__item[open] summary::after {
+  rotate: 225deg;
+  translate: 0 -20%;
+}
+.faq__item summary:focus-visible {
+  outline: 2px solid var(--ouro);
+  outline-offset: -4px;
+}
+
+.faq__resposta {
+  padding: 0.2rem 1.4rem 1.3rem;
+}
+.faq__resposta p {
+  margin: 0 0 0.9em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq__item[open] .faq__resposta {
+    animation: gens-abrir 0.4s ease-out both;
+  }
+}
+
+.faq__grupo {
+  margin: 1.4rem 0 0.6rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--purpura);
+}
+
+.faq__deuses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.faq__deuses li {
+  padding: 0.25rem 0.7rem;
+  background: rgb(255 250 238 / 0.7);
+  border: 1px solid rgb(176 135 58 / 0.5);
+  font-size: 0.9rem;
+}
+
+.faq__deuses a {
+  color: inherit;
+  text-decoration: none;
+}
+.faq__deuses a:hover {
+  color: var(--purpura);
+  text-decoration: underline;
+}
+
+.faq__livre,
+.faq__marca {
+  font-family: var(--fonte-titulo);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+
+.faq__marca {
+  font-size: 0.9rem;
+}
+
+.faq__legenda {
+  margin: 1rem 0 0 !important;
+  font-size: 0.82rem;
+  color: var(--tinta-suave);
+}
+
+#wsite-content .faq__item summary {
+  font-family: var(--fonte-titulo) !important;
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+}
+#wsite-content .faq__grupo {
+  font-family: var(--fonte-titulo) !important;
+  font-size: 0.82rem !important;
+}
+
+.ano__texto .ano__subtitulo {
+  margin: 2rem 0 0.9rem;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--purpura);
+}
+
+#wsite-content .ano__subtitulo {
+  font-family: var(--fonte-titulo) !important;
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+}
