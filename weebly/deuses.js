@@ -8,6 +8,14 @@
     return e;
   }
 
+  /* "Nome [animal]" vira o nome e, abaixo, o animal em subtítulo */
+  function nomeEmDuasLinhas(el, nome, grau) {
+    var m = String(nome).match(/^(.*?)\s*\[(.+?)\]\s*$/);
+    el.appendChild(document.createTextNode((m ? m[1] : nome) + (grau ? " " + grau : "")));
+    if (m) el.appendChild(criar("span", "nome__sub", m[2].toLowerCase()));
+    return el;
+  }
+
   function paragrafos(pai, texto, classe) {
     String(texto || "")
       .split(/\n\n+/)
@@ -86,6 +94,12 @@
 
     var arvore = criar("section", "arvore");
     arvore.setAttribute("aria-label", "Árvore de habilidades de " + d.nome);
+    if (d.aviso) {
+      var aviso = criar("aside", "deus__destaque deus__aviso");
+      aviso.appendChild(criar("h3", null, d.aviso.titulo));
+      paragrafos(aviso, d.aviso.texto);
+      arvore.appendChild(aviso);
+    }
     var controle = criar("div", "arvore__controle");
     controle.appendChild(criar("span", "arvore__rotulo", "Anos de serviço"));
     var grupo = criar("div", "arvore__niveis");
@@ -128,6 +142,7 @@
       criar("span", "arvore__vazio"),
       criar("h4", "arvore__coluna arvore__coluna--ativas", "Habilidades ativas"),
     ];
+    topo[2].appendChild(criar("span", "arvore__nota", "1 por serviço, de qualquer trilha"));
     topo.forEach(function (e) {
       grade.appendChild(e);
     });
@@ -135,7 +150,10 @@
     d.servicos.forEach(function (serv, t) {
       var cp = criar("div", "arvore__celula arvore__celula--passivas");
       var rot = criar("div", "arvore__servico");
-      rot.appendChild(criar("span", null, serv));
+      var texto = criar("span", null, serv);
+      rot.appendChild(texto);
+      if ((d.ativas[t] || []).length > 1)
+        texto.appendChild(criar("small", "arvore__escolha", "escolha 1 ativa"));
       var ca = criar("div", "arvore__celula arvore__celula--ativas");
       [
         ["passivas", cp],
@@ -156,7 +174,7 @@
             moldura.appendChild(fig);
             b.appendChild(moldura);
           }
-          b.appendChild(criar("span", "no__nome", h.nome));
+          b.appendChild(nomeEmDuasLinhas(criar("span", "no__nome"), h.nome));
           if (h.grau) b.appendChild(criar("span", "no__grau", h.grau));
           b.appendChild(criar("span", "no__marca", "★"));
           b.addEventListener("click", function () {
@@ -371,7 +389,7 @@
         mold.appendChild(fi);
         cab.appendChild(mold);
       }
-      cab.appendChild(criar("h4", "detalhe__nome", h.nome + (h.grau ? " " + h.grau : "")));
+      cab.appendChild(nomeEmDuasLinhas(criar("h4", "detalhe__nome"), h.nome, h.grau));
       var chips = criar("div", "detalhe__chips");
       chips.appendChild(criar("span", "chip chip--" + n.tipo, n.tipo === "passivas" ? "Passiva" : "Ativa"));
       chips.appendChild(criar("span", "chip", d.servicos[n.servico]));
@@ -435,7 +453,11 @@
         n.botao.classList.toggle("no--marcado", estado.marcadas.has(id));
         n.botao.classList.toggle("no--selecionado", id === estado.selecionada);
         n.botao.setAttribute("aria-pressed", id === estado.selecionada ? "true" : "false");
-        n.botao.title = n.dado.nome + (n.dado.grau ? " " + n.dado.grau : "") + " — " + d.servicos[n.servico];
+        n.botao.title =
+          n.dado.nome.replace(/\s*\[(.+?)\]/, " ($1)") +
+          (n.dado.grau ? " " + n.dado.grau : "") +
+          " — " +
+          d.servicos[n.servico];
       });
       desenharDetalhe();
       guardar(CHAVE, { nivel: estado.nivel, marcadas: Array.from(estado.marcadas) });

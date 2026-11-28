@@ -634,6 +634,23 @@
 /* célula sem habilidade naquele serviço */
 .arvore__celula--vazia { min-height: 1.2rem; }
 
+.nome__sub,
+.arvore__nota,
+.arvore__escolha {
+  display: block;
+  font-family: var(--fonte-texto);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  color: var(--tinta-suave);
+}
+
+.nome__sub { margin-top: 0.15rem; font-size: 0.78em; }
+.arvore__nota { margin-top: 0.3rem; font-size: 0.74rem; }
+.arvore__escolha { margin-top: 0.2rem; font-size: 0.66rem; opacity: 0.85; }
+.deus__aviso { margin-bottom: 2rem; }
+
 .arvore__nada {
   margin: 0;
   padding: 0.5rem 1rem;

@@ -9,6 +9,7 @@ const entrada = process.argv[2];
 if (!entrada) { console.error("uso: node importar-doc.js <todos.txt>"); process.exit(1); }
 
 const ESTANDARTES = require("./estandartes.json");
+const AVISOS = require("./avisos.json");
 
 const ehMaiuscula = (l) => l === l.toUpperCase() && /[A-ZÀ-Ú]/.test(l);
 const MINUSCULAS = new Set(["do", "da", "de", "dos", "das", "e", "o", "a", "os", "as", "em", "no", "na"]);
@@ -96,6 +97,7 @@ for (const b of blocos) {
   const quebra = b.indexOf("\n");
   const nome = b.slice(0, quebra).trim();
   const d = converter(nome, b.slice(quebra + 1));
+  if (AVISOS[d.id]) d.aviso = AVISOS[d.id]; /* avisos.json: nota que fica acima da árvore */
   const alvo = path.join(__dirname, d.id + ".json");
   /* mantém o que já foi revisado à mão (ícones, imagem) */
   if (fs.existsSync(alvo)) {
