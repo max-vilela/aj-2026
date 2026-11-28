@@ -1,0 +1,158 @@
+/* Monta o site completo para hospedagem comum (Hostinger): páginas HTML de verdade, com todos os arquivos
+   no mesmo domínio, sem Weebly, sem jsDelivr e sem imgur.
+   Uso:  node weebly/montar.js && node weebly/hospedagem.js
+   Saída: dist/ (pronta para subir em public_html) e dist.zip */
+
+const fs = require("fs");
+const path = require("path");
+const { execFileSync } = require("child_process");
+
+const RAIZ = path.join(__dirname, "..");
+const W = (...p) => path.join(__dirname, ...p);
+const DIST = path.join(RAIZ, "dist");
+const CACHE = W("hospedagem-cache");
+const DOMINIO = "https://acampamentojupiter.com.br";
+
+const TITULOS = {
+  inicio: "Início", trama: "Trama", ambientacao: "Ambientação", cronologia: "Cronologia", guias: "Guias",
+  legados: "Legados", coortes: "Coortes", senado: "Senado", bestiario: "Bestiário", arsenal: "Arsenal",
+  conquistas: "Conquistas", agradecimentos: "Agradecimentos", panteao: "Panteão",
+};
+
+const ler = (p) => fs.readFileSync(p, "utf8");
+const gravar = (rel, conteudo) => {
+  const alvo = path.join(DIST, rel);
+  fs.mkdirSync(path.dirname(alvo), { recursive: true });
+  fs.writeFileSync(alvo, conteudo);
+};
+const copiar = (de, rel) => {
+  const alvo = path.join(DIST, rel);
+  fs.mkdirSync(path.dirname(alvo), { recursive: true });
+  fs.copyFileSync(de, alvo);
+};
+
+/* ---------- imagens do imgur: baixa uma vez e passa a servir do próprio domínio ---------- */
+const IMGUR = /https:\/\/i\.imgur\.com\/([A-Za-z0-9]+)\.(png|jpg|jpeg|webp|gif)/g;
+
+async function baixar(id, ext) {
+  const arq = path.join(CACHE, id + "." + ext);
+  if (fs.existsSync(arq) && fs.statSync(arq).size > 0) return arq;
+  const r = await fetch("https://i.imgur.com/" + id + "." + ext);
+  if (!r.ok) throw new Error("imgur " + id + " respondeu " + r.status);
+  fs.mkdirSync(CACHE, { recursive: true });
+  fs.writeFileSync(arq, Buffer.from(await r.arrayBuffer()));
+  return arq;
+}
+
+async function main() {
+  fs.rmSync(DIST, { recursive: true, force: true });
+
+  const lerPreview = (slug) => ler(W("preview", slug + ".html"));
+  const slugs = fs.readdirSync(W("preview")).map((f) => f.replace(/\.html$/, "")).filter((s) => s !== "home" && TITULOS[s]);
+  const textos = {};
+  for (const s of slugs) textos[s] = lerPreview(s);
+  textos.home = lerPreview("home");
+  const css = ler(W("style.css"));
+  const jsons = fs.readdirSync(W("deuses")).filter((f) => f.endsWith(".json") && !["avisos.json", "ajustes.json", "estandartes.json", "dicionario.json"].includes(f));
+  const dados = {};
+  for (const j of jsons) dados[j] = ler(W("deuses", j));
+
+  /* quais imagens do imgur o site usa */
+  const usadas = new Map();
+  const varrer = (t) => { for (const m of t.matchAll(IMGUR)) usadas.set(m[1], m[2]); };
+  Object.values(textos).forEach(varrer); varrer(css); Object.values(dados).forEach(varrer);
+  console.log("imagens do imgur: " + usadas.size);
+  for (const [id, ext] of usadas) {
+    const arq = await baixar(id, ext);
+    copiar(arq, "assets/img/" + id + "." + ext);
+  }
+  const local = (t) => t.replace(IMGUR, (_, id, ext) => "/assets/img/" + id + "." + ext);
+
+  /* ---------- páginas ---------- */
+  const rodape = "Acampamento Júpiter · A Renascença";
+  const paginar = (slug, html, ehHome) => {
+    let t = html
+      .split("/weebly/preview/home.html").join("/index.html")
+      .replace(/\/weebly\/preview\/([a-z]+)\.html/g, "/$1.html")
+      .split('"../style.css"').join('"/assets/style.css"')
+      .split('"../site.js"').join('"/assets/site.js"')
+      .split('"../carregamento.js"').join('"/assets/carregamento.js"')
+      .split('"../deuses.js"').join('"/assets/deuses.js"')
+      .split('src="../deuses.js"').join('src="/assets/deuses.js"')
+      .split('data-base="../deuses/"').join('data-base="/assets/deuses/"')
+      .split('"../imagens/').join('"/assets/imagens/')
+      .replace(/<script[^>]*\/files\/theme\/[^>]*><\/script>\s*/g, "")
+      .replace("Rodapé do Weebly (exemplo)", rodape);
+    t = local(t);
+    const titulo = ehHome ? "Acampamento Júpiter" : (TITULOS[slug] || slug) + " | Acampamento Júpiter";
+    const url = DOMINIO + (ehHome ? "/" : "/" + slug + ".html");
+    const cabeca = [
+      "  <title>" + titulo + "</title>",
+      '  <meta name="robots" content="noindex, nofollow">',
+      '  <link rel="canonical" href="' + url + '">',
+      '  <meta property="og:title" content="' + titulo + '">',
+      '  <meta property="og:type" content="website">',
+      '  <meta property="og:url" content="' + url + '">',
+      '  <meta property="og:image" content="' + DOMINIO + '/assets/imagens/aguia-512.png">',
+    ].join("\n");
+    return t.replace("</head>", cabeca + "\n</head>");
+  };
+
+  for (const s of slugs) gravar(s + ".html", paginar(s, textos[s], false));
+  gravar("index.html", paginar("home", textos.home, true));
+
+  /* ---------- arquivos de apoio ---------- */
+  copiar(W("style.css"), "assets/style.css");
+  gravar("assets/style.css", local(css).split('url("imagens/').join('url("/assets/imagens/'));
+  for (const f of ["site.js", "carregamento.js", "deuses.js"]) copiar(W(f), "assets/" + f);
+  for (const f of fs.readdirSync(W("imagens"))) copiar(W("imagens", f), "assets/imagens/" + f);
+  for (const j of jsons) gravar("assets/deuses/" + j, local(dados[j]));
+  const pastaIcones = W("deuses", "icones");
+  for (const f of fs.readdirSync(pastaIcones)) copiar(path.join(pastaIcones, f), "assets/deuses/icones/" + f);
+
+  gravar("404.html", paginar("404", textos.inicio, false)
+    .replace(/<title>[\s\S]*?<\/title>/, "<title>Página não encontrada | Acampamento Júpiter</title>"));
+  gravar("robots.txt", "User-agent: *\nDisallow: /\n");
+  gravar(".htaccess", [
+    "# Cache longo para imagens, fontes, scripts e estilos; HTML sempre confere de novo",
+    "<IfModule mod_expires.c>",
+    "  ExpiresActive On",
+    '  ExpiresByType image/png "access plus 1 year"',
+    '  ExpiresByType image/webp "access plus 1 year"',
+    '  ExpiresByType image/jpeg "access plus 1 year"',
+    '  ExpiresByType text/css "access plus 1 week"',
+    '  ExpiresByType text/javascript "access plus 1 week"',
+    '  ExpiresByType application/javascript "access plus 1 week"',
+    '  ExpiresByType application/json "access plus 1 day"',
+    '  ExpiresByType text/html "access plus 0 seconds"',
+    "</IfModule>",
+    "",
+    "<IfModule mod_deflate.c>",
+    "  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json",
+    "</IfModule>",
+    "",
+    "# Enquanto o site não abre: nada de buscadores",
+    '<IfModule mod_headers.c>',
+    '  Header set X-Robots-Tag "noindex, nofollow"',
+    "</IfModule>",
+    "",
+    "ErrorDocument 404 /404.html",
+    "DirectoryIndex index.html",
+    "",
+  ].join("\n"));
+
+  /* confere se sobrou referência ao Weebly, ao jsDelivr ou ao imgur */
+  const sobras = [];
+  const checar = (rel) => {
+    const t = ler(path.join(DIST, rel));
+    for (const m of t.matchAll(/jsdelivr|weebly\.com|\/files\/theme|imgur\.com/gi)) { sobras.push(rel + ": " + m[0]); break; }
+  };
+  for (const f of fs.readdirSync(DIST)) if (f.endsWith(".html")) checar(f);
+  checar("assets/style.css");
+  console.log(sobras.length ? "ATENÇÃO, sobras:\n  " + sobras.join("\n  ") : "sem referências ao Weebly, jsDelivr ou imgur");
+
+  const total = (function soma(d) { return fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? soma(path.join(d, e.name)) : fs.statSync(path.join(d, e.name)).size), 0); })(DIST);
+  console.log("dist/: " + (total / 1048576).toFixed(1) + " MB");
+}
+
+main().catch((e) => { console.error(e); process.exit(1); });

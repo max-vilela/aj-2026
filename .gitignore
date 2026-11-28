@@ -11,3 +11,8 @@ weebly/deuses/catalogo/
 # Perfil do Chrome usado para publicar (fora do git)
 weebly/publicar/perfil/
 weebly/publicar/node_modules/
+
+# Site pronto para hospedagem (gerado por weebly/hospedagem.js)
+dist/
+dist.zip
+weebly/hospedagem-cache/

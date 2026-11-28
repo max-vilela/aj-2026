@@ -4,8 +4,20 @@
     {
       "name": "aj-2026-static",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "4173"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4173"
+      ],
       "port": 4173
+    },
+    {
+      "name": "aj-2026-dist",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "weebly/servir-dist.js"
+      ],
+      "port": 4180
     }
   ]
 }
