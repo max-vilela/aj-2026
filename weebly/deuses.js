@@ -315,7 +315,10 @@
         d[tipo].forEach(function (tier, t) {
           var apagada = t > estado.nivel ? " arvore__linha--apagada" : "";
 
-          if (tipo === "passivas" && tier.length > 1) {
+          var porAnimal = tier.some(function (h) {
+            return /\[.+\]/.test(h.nome);
+          });
+          if (tipo === "passivas" && tier.length > 1 && !porAnimal) {
             for (var i = 0; i < tier.length - 1; i++) {
               var ea = nos[tier[i].id].botao,
                 eb = nos[tier[i + 1].id].botao;
