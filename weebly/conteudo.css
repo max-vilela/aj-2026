@@ -502,7 +502,5 @@ html { scroll-behavior: smooth; }
 /* Seres: o estandarte de cada um abre a seção */
 .ser__estandarte { display: block; width: auto; height: 15rem; max-width: 100%; margin: 0.4rem auto 1.4rem; object-fit: contain; }
 
-/* Bestiário: miniatura da criatura ao lado do nome */
-.faq__item summary:has(.criatura__mini) { display: flex; align-items: center; gap: 0.9rem; }
-.criatura__mini { flex: none; width: 5.6rem; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid var(--ouro); border-radius: 0.2rem; background: #2a1a22; }
-@media (max-width: 480px) { .criatura__mini { width: 4.4rem; } }
+/* Bestiário: ilustração da criatura no topo do bloco aberto */
+.criatura__imagem { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: 0.4rem 0 1.1rem; border: 1px solid var(--ouro); border-radius: 0.25rem; background: #2a1a22; }

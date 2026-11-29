@@ -3289,25 +3289,16 @@ html {
   object-fit: contain;
 }
 
-.faq__item summary:has(.criatura__mini) {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-}
-.criatura__mini {
-  flex: none;
-  width: 5.6rem;
+.criatura__imagem {
+  display: block;
+  width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
+  margin: 0.4rem 0 1.1rem;
   border: 1px solid var(--ouro);
-  border-radius: 0.2rem;
+  border-radius: 0.25rem;
   background: #2a1a22;
-}
-@media (max-width: 480px) {
-  .criatura__mini {
-    width: 4.4rem;
-  }
 }
 
 html {
