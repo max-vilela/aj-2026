@@ -185,6 +185,8 @@ async function main() {
   for (const f of fs.readdirSync(W("imagens"))) if (fs.statSync(W("imagens", f)).isFile() && f !== "og.jpg") copiar(W("imagens", f), "assets/imagens/" + f);
   /* a imagem do cartão de link fica numa pasta própria, que o .htaccess deixa abrir mesmo com o site fechado */
   copiar(W("imagens", "og.jpg"), "assets/og/og.jpg");
+  /* miniaturas das criaturas do Bestiário */
+  for (const f of fs.readdirSync(W("imagens", "bestiario"))) copiar(W("imagens", "bestiario", f), "assets/imagens/bestiario/" + f);
   const cacheEstandartes = W("hospedagem-cache-estandartes");
   execFileSync(process.execPath, [W("otimizar-imagens.js"), W("imagens", "estandartes"), cacheEstandartes, QUALIDADE], { stdio: "inherit" });
   for (const f of fs.readdirSync(cacheEstandartes)) copiar(path.join(cacheEstandartes, f), "assets/estandartes/" + f);

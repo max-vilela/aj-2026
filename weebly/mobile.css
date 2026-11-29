@@ -2,6 +2,8 @@
    O site nasceu em 1280 px de largura fixa. Daqui para baixo a coluna ocupa a tela, o menu vira a gaveta (botão do brasão)
    e as janelas, a árvore de habilidades e as listas se reorganizam. */
 
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
 @media (max-width: 900px) {
   body {
     min-width: 0;
@@ -30,13 +32,16 @@
     position: absolute;
     top: 100%;
     left: 50%;
-    translate: -50% 0.15rem;
+    translate: -50% 0.2rem;
+    padding: 0.1rem 0.45rem;
+    border: 1px solid var(--ouro);
+    border-radius: 0.6rem;
+    background: rgb(255 250 238 / 0.94);
     font-family: var(--fonte-titulo);
     font-size: 0.55rem;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--purpura);
-    text-shadow: 0 0 0.4rem #f8f0e0, 0 0 0.4rem #f8f0e0;
   }
 
   /* botão do Panteão logo abaixo do topo */
@@ -54,7 +59,7 @@
   /* texto justificado em tela estreita abre buracos: alinha à esquerda */
   .ano__texto p,
   .faq__resposta p,
-  .conteudo-texto p { text-align: left; hyphens: auto; }
+  .conteudo-texto p { text-align: left; hyphens: manual; }
 
   /* janela do Panteão */
   .panteao__janela { padding: 0.5rem; }

@@ -33,10 +33,11 @@ for (const g of grupos) for (const c of g.criaturas) {
   c.descricao = c.descricao.filter((d) => !c.habilidades.some((h) => h.texto === d));
 }
 
+const slug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const p = (t, ind) => ind + "<p>" + escapar(t) + "</p>";
 const secoes = grupos.map((g, n) => {
   const itens = g.criaturas.map((c) => `      <details class="faq__item" name="bestiario-${n + 1}">
-        <summary>${escapar(c.nome)}</summary>
+        <summary><img class="criatura__mini" src="/assets/imagens/bestiario/${slug(c.nome)}.webp" alt="" width="160" height="90" loading="lazy"><span>${escapar(c.nome)}</span></summary>
         <div class="faq__resposta">
 ${c.descricao.map((d) => p(d, "          ")).join("\n")}
 ${c.habilidades.map((h) => '          <p class="habilidade"><strong>' + escapar(h.nome) + ".</strong> " + escapar(h.texto) + "</p>").join("\n")}

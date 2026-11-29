@@ -3289,6 +3289,32 @@ html {
   object-fit: contain;
 }
 
+.faq__item summary:has(.criatura__mini) {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.criatura__mini {
+  flex: none;
+  width: 5.6rem;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--ouro);
+  border-radius: 0.2rem;
+  background: #2a1a22;
+}
+@media (max-width: 480px) {
+  .criatura__mini {
+    width: 4.4rem;
+  }
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 @media (max-width: 900px) {
   body {
     min-width: 0;
@@ -3326,15 +3352,16 @@ html {
     position: absolute;
     top: 100%;
     left: 50%;
-    translate: -50% 0.15rem;
+    translate: -50% 0.2rem;
+    padding: 0.1rem 0.45rem;
+    border: 1px solid var(--ouro);
+    border-radius: 0.6rem;
+    background: rgb(255 250 238 / 0.94);
     font-family: var(--fonte-titulo);
     font-size: 0.55rem;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--purpura);
-    text-shadow:
-      0 0 0.4rem #f8f0e0,
-      0 0 0.4rem #f8f0e0;
   }
 
   .panteao {
@@ -3366,7 +3393,7 @@ html {
   .faq__resposta p,
   .conteudo-texto p {
     text-align: left;
-    hyphens: auto;
+    hyphens: manual;
   }
 
   .panteao__janela {

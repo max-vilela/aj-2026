@@ -83,13 +83,13 @@
     ],
     [
       {
-        "nome": "Contrato Degustativo",
-        "texto": "Adquire acesso a pequenas sementes mágicas de romã, o fruto sagrado de Proserpina. Caso consiga fazer com que alguém as coma, estabelece-se um vínculo sobrenatural que impede a vítima de deixar o local em que se encontra — um chalé, uma cozinha, uma clareira, um banheiro ou o que for — por duas horas. Caso a ingestão ocorra em um lugar aberto, ela não poderá se afastar mais do que 8 quadrados do ponto inicial.",
-        "reposicao": "15 turnos",
+        "nome": "Mito da Romã",
+        "texto": "Adquire acesso a pequenas sementes mágicas de romã, o mesmo fruto que deu início ao mito de Proserpina. Caso consiga fazer com que alguém as coma, estabelece-se um vínculo sobrenatural que impede a vítima de deixar o local em que se encontra, seja uma cozinha, sala, chalé, por duas horas — no caso de mortais, monstros, deuses e qualquer outra entidade mitológica, um dia inteiro. Se a ingestão ocorrer em um lugar aberto, ela não poderá se afastar mais do que 8 quadrados do ponto inicial. Alternativamente, é possível plantá-las, dando origem a uma pequena romãzeira com dois frutos suculentos que curam ferimentos leves e aliviam a dor. Deve-se tomar cuidado para não ingerir as sementes, do contrário sofrerá do vínculo temporário exposto anteriormente.",
+        "reposicao": "1 vez por combate",
         "grau": "",
-        "id": "contrato-degustativo-a",
+        "id": "mito-da-roma-a",
         "servico": 2,
-        "icone": "proserpina-contrato-degustativo-a.png"
+        "icone": "proserpina-mito-da-roma-a.jpg"
       }
     ],
     [
