@@ -235,7 +235,7 @@ corpo = corpo.split(' aria-current="page"').join("");
 /* Panteão: cada deus com habilidades prontas ganha link para a sua página */
 const NOME_DEUS = {};
 /* páginas que ainda não abrem: o clique no Panteão mostra "Em breve" (Amazonas passa por revisão) */
-const EM_BREVE = ["amazonas"];
+const EM_BREVE = [];
 /* os seres não têm árvore: abrem a página Seres, na seção de cada um */
 const SERES = { Faunos: "faunos", Lares: "lares", Ninfas: "ninfas" };
 for (const id of JSON.parse(ler("weebly/deuses/lista.json"))) NOME_DEUS[JSON.parse(ler("weebly/deuses/" + id + ".json")).nome] = id;

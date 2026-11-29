@@ -17,7 +17,7 @@ const DOMINIO = "https://acampamentojupiter.com.br";
 /* ABERTO=1 gera o site para o público (liberado para buscadores); sem isso, sai com noindex */
 const ABERTO = process.env.ABERTO === "1";
 /* páginas de deuses que não vão para o site ainda (a página mostra "Em breve" se alguém abrir o endereço direto) */
-const FORA_DO_AR = ["amazonas.json"];
+const FORA_DO_AR = [];
 
 const TITULOS = {
   inicio: "Início", trama: "Trama", ambientacao: "Ambientação", cronologia: "Cronologia", guias: "Guias",
