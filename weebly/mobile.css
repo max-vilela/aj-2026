@@ -56,10 +56,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .conteudo-texto,
   .pagina .conteudo { padding-inline: 0; }
 
-  /* texto justificado em tela estreita abre buracos: alinha à esquerda */
+  /* texto justificado, sem hifenização (palavras inteiras) */
   .ano__texto p,
   .faq__resposta p,
-  .conteudo-texto p { text-align: left; hyphens: manual; }
+  .conteudo-texto p { text-align: justify; hyphens: none; }
 
   /* janela do Panteão */
   .panteao__janela { padding: 0.5rem; }
@@ -164,7 +164,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (max-width: 760px) {
   .arvore__janela p,
   .deus__texto p,
-  .deus__destaque p { text-align: left; }
+  .deus__destaque p { text-align: justify; }
 }
 
 /* Janela do Panteão no celular: estandartes em grade de três por linha, sem os pontos entre os nomes */

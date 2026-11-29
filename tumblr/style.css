@@ -1181,7 +1181,7 @@ html:has(.panteao__toggle:checked) {
 .ano__texto p {
   margin: 0 0 1em;
   text-align: justify;
-  hyphens: auto;
+  hyphens: none;
   text-wrap: pretty;
 }
 

@@ -1183,7 +1183,7 @@ html:has(.panteao__toggle:checked) {
 .ano__texto p {
   margin: 0 0 1em;
   text-align: justify;
-  hyphens: auto;
+  hyphens: none;
   text-wrap: pretty;
 }
 
@@ -1715,7 +1715,7 @@ body {
 .deus__destaque p {
   margin: 0 0 1em;
   text-align: justify;
-  hyphens: auto;
+  hyphens: none;
   text-wrap: pretty;
 }
 
@@ -2081,7 +2081,7 @@ body {
 .detalhe__texto p {
   margin: 0 0 1em;
   text-align: justify;
-  hyphens: auto;
+  hyphens: none;
   text-wrap: pretty;
 }
 
@@ -2614,7 +2614,7 @@ body {
 .conteudo-texto p {
   margin: 0 0 1em;
   text-align: justify;
-  hyphens: auto;
+  hyphens: none;
   text-wrap: pretty;
 }
 
@@ -3383,8 +3383,8 @@ html {
   .ano__texto p,
   .faq__resposta p,
   .conteudo-texto p {
-    text-align: left;
-    hyphens: manual;
+    text-align: justify;
+    hyphens: none;
   }
 
   .panteao__janela {
@@ -3541,7 +3541,7 @@ html {
   .arvore__janela p,
   .deus__texto p,
   .deus__destaque p {
-    text-align: left;
+    text-align: justify;
   }
 }
 
