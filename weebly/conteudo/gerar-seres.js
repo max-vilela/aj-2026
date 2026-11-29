@@ -58,6 +58,8 @@ const iNinfasIni = iNinfasGabs + 2;
 const fimNinfas = linhas.findIndex((l, i) => i > iNinfasIni && CUSTO.test(l) && !nomesNinfas.includes(linhas[i - 1]));
 const ninfas = lerEntradas(iNinfasIni, fimNinfas, (l, i) => nomesNinfas.includes(l) && CUSTO.test(linhas[i + 1] || ""));
 ninfas.forEach((e) => { if (e.nome === "NEBULAE") e.nome = "Nebulae"; });
+/* ajuste pedido: Náiade é livre (o documento traz $30) */
+ninfas.forEach((e) => { if (e.nome === "Náiade") e.custo = "Livre"; });
 const introNinfas = linhas.slice(iNinfasGabs, iNinfasGabs + 2);
 
 /* Faunos: LIVRE seguido da descrição e dos níveis */
