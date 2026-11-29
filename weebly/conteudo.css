@@ -498,3 +498,6 @@ html { scroll-behavior: smooth; }
   text-transform: uppercase;
   color: var(--purpura);
 }
+
+/* Seres: o estandarte de cada um abre a seção */
+.ser__estandarte { display: block; width: auto; height: 15rem; max-width: 100%; margin: 0.4rem auto 1.4rem; object-fit: contain; }

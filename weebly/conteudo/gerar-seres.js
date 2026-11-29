@@ -42,6 +42,9 @@ function lerEntradas(inicio, fim, ehNome) {
 const comoNome = (s) => s.replace(/^★\s*/, "").toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase());
 const lares = lerEntradas(iLaresGabs + 2, iNinfasGabs, (l) => /^★ LAR /.test(l));
 lares.forEach((e) => { e.nome = comoNome(e.nome); });
+/* preços que o documento não traz */
+const PRECO_LAR = { "Lar Cônsul": "$15", "Lar Imperial": "$20" };
+lares.forEach((e) => { if (!e.custo && PRECO_LAR[e.nome]) e.custo = PRECO_LAR[e.nome]; });
 const introLares = linhas.slice(iLaresGabs, iLaresGabs + 2);
 /* o fim dos Lares é a primeira introdução de Ninfas (versão antiga): corta no primeiro texto fora dos níveis */
 for (const e of lares) {
@@ -80,6 +83,7 @@ const secao = (id, titulo, subtitulo, intro, corpo) => `  <li class="ano" id="${
     <h2 class="ano__titulo">${escapar(titulo)}</h2>
     <p class="ano__apelido">${escapar(subtitulo)}</p>
     <div class="ano__texto">
+      <img class="ser__estandarte" src="/assets/estandartes/ser_${id}.webp" alt="Estandarte dos ${escapar(titulo)}" width="303" height="647" loading="lazy">
 ${intro.map((t) => p(t, "      ")).join("\n")}
 ${corpo}
     </div>

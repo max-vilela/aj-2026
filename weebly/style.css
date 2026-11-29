@@ -3280,6 +3280,15 @@ html {
   color: var(--purpura);
 }
 
+.ser__estandarte {
+  display: block;
+  width: auto;
+  height: 15rem;
+  max-width: 100%;
+  margin: 0.4rem auto 1.4rem;
+  object-fit: contain;
+}
+
 @media (max-width: 900px) {
   body {
     min-width: 0;
