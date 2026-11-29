@@ -79,11 +79,9 @@ const { intro, reliquias } = lerRelicario();
 
 const html = `<ol class="anais">
 ${secao("mercado", "Mercado", ["Perícias, vantagens e utensílios que os legionários podem adquirir."], [
-  '      <nav class="indice" aria-label="Partes do Mercado"><a href="#mercado">Perícias e vantagens</a><a href="#habilidades-exclusivas">Habilidades exclusivas</a><a href="#relicario">Relicário</a></nav>',
+  '      <nav class="indice" aria-label="Partes do Mercado"><a href="#mercado">Perícias e vantagens</a><a href="#relicario">Relicário</a></nav>',
   ...gerais.map((x) => item(x.nome, x.preco, x.corpo)),
 ])}
-
-${secao("habilidades-exclusivas", "Habilidades exclusivas", ["Poderes que só os filhos de um deus específico podem comprar."], exclusivos.map((x) => item(x.nome, x.preco, x.corpo, x.exclusivo)))}
 
 ${secao("relicario", "Relicário", intro, reliquias.map((x) => item(x.nome, x.preco, x.corpo)))}
 </ol>
