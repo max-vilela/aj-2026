@@ -61,6 +61,7 @@ const PAGINAS = [
   ["mercado", "Mercado", "Perícias, vantagens e relíquias que os legionários podem adquirir."],
   ["coortes", "Coortes", "As cinco coortes da Duodécima Legião e o que cada uma representa."],
   ["senado", "Senado", "O Senado de Nova Roma, os pretores e as decisões que moldam o acampamento."],
+  ["seres", "Seres", "Lares, ninfas e faunos: os espíritos da natureza que vivem no Acampamento Júpiter."],
   ["bestiario", "Bestiário", "Monstros e criaturas que ameaçam semideuses e legionários."],
   ["arsenal", "Arsenal", "Armas, armaduras e equipamentos da Legião."],
   ["conquistas", "Conquistas", "Marcos, honrarias e feitos dos jogadores."],
@@ -235,10 +236,13 @@ corpo = corpo.split(' aria-current="page"').join("");
 const NOME_DEUS = {};
 /* páginas que ainda não abrem: o clique no Panteão mostra "Em breve" (Amazonas passa por revisão) */
 const EM_BREVE = ["amazonas"];
+/* os seres não têm árvore: abrem a página Seres, na seção de cada um */
+const SERES = { Faunos: "faunos", Lares: "lares", Ninfas: "ninfas" };
 for (const id of JSON.parse(ler("weebly/deuses/lista.json"))) NOME_DEUS[JSON.parse(ler("weebly/deuses/" + id + ".json")).nome] = id;
 corpo = corpo.replace(/<li><a href="#">(<img src="[^"]*"[^>]*><span>([^<]+)<\/span>)<\/a><\/li>/g,
   (todo, miolo, nome) => (EM_BREVE.includes(NOME_DEUS[nome]) ? `<li><a href="#" data-em-breve>${miolo}</a></li>`
-    : NOME_DEUS[nome] ? `<li><a href="/panteao.html?deus=${NOME_DEUS[nome]}">${miolo}</a></li>` : todo));
+    : NOME_DEUS[nome] ? `<li><a href="/panteao.html?deus=${NOME_DEUS[nome]}">${miolo}</a></li>`
+    : SERES[nome] ? `<li><a href="/seres.html#${SERES[nome]}">${miolo}</a></li>` : todo));
 corpo = corpo.replace(/<!--[\s\S]*?-->\n?\s*/g, (m) => (m.includes("Janela do Panteão") || m.includes("gaveta") ? m : ""));
 corpo = corpo.replace(/\n{3,}/g, "\n\n");
 /* O Weebly usa toda <img src> do HTML como og:image (pré-visualização de links). Para o link mostrar só o

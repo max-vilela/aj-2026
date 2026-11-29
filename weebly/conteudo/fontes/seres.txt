@@ -1,0 +1,489 @@
+﻿O Acampamento Júpiter é povoado e protegido pelos espíritos da natureza — o termo correto para se referir a eles —, criaturas associadas aos deuses, que nasceram e se desenvolveram na vegetação local, sendo dotados de dons divinos para executar ações de proteção ao equilíbrio de seu habitat.
+
+
+Diferentemente do Acampamento Meio-Sangue, os espíritos da natureza que habitam o lado romano são muito menos envolvidos nos assuntos dos semideuses, sendo meramente visitantes pacíficos, desfrutando da proteção do local para passar o tempo à companhia uns dos outros e dos semideuses, sem preocupações.
+
+
+Desprovidos de qualquer tipo de conselho que reja por eles, são essencialmente criaturas livres, que por vez ou outra concedem uma ajuda ao Acampamento nas tarefas cotidianas, tudo em busca de lazer e de alguns trocados. Suas presenças não são toleradas em meio às fileiras das coortes ou mesmo como espectadores no senado.
+Nas ruas de mármore de Nova Roma e ao longo das muralhas do Acampamento Júpiter, o passado jamais repousa em silêncio. Os Lares são os espíritos ancestrais de antigos legionários, magistrados e cidadãos honrados que dedicaram suas vidas à glória de Roma e permaneceram ligados ao plano mortal como guardiões eternos do lar e da cidade. Envoltos em uma aura púrpura translúcida, vestindo togas senatoriais e armaduras espectrais de épocas passadas, esses espectros benignos vigiam cada encruzilhada, templo e quartel, zelando pela segurança das coortes e pela preservação das tradições romanas.
+Reverenciados diariamente nos pequenos santuários domésticos conhecidos como larários, onde recebem oferendas de incenso, vinho e bolos de mel, os Lares possuem um vínculo espiritual inquebrável com o território romano. Embora existam fora da hierarquia marcial ativa dos semideuses vivos, sua influência reflete a grandeza que alcançaram em vida e os séculos de devoção acumulados após a morte, organizando-se em três patamares distintos de autoridade cívica e espiritual: o Lar Tribuno, vigilante atento das fronteiras e dos recrutas; o Lar Cônsul, conselheiro respeitado do Senado e protetor das coortes; e o Lar Imperial, guardião supremo das relíquias e da herança eterna de Roma.
+
+
+HABILIDADES COMUNS
+INTANGIBILIDADE
+Habilidade Passiva
+Os lares são intangíveis a todo momento, permitindo atravessar objetos e obstáculos como paredes, campistas e afins. Isso se reflete também na ocasião que um legionário tentar atacar um lar. Nessa ocasião, o ataque do legionário irá atravessar o espectro, independentemente da região em que este foi atacado. Entretanto, da mesma forma acontecerá quando um lar atacar um legionário, já que o espectro não tem capacidade de transformar o seu corpo em algo tangível.
+
+
+ELOQUÊNCIA
+Habilidade Passiva
+O lar possui uma facilidade enorme para discursar em público, além de que é fluente em várias línguas diferentes, incluindo algumas mortas. Outra coisa notável em seu jeito de falar são as gírias antigas e a formalidade. Dependendo de como diz, consegue facilmente convencer alguém do que é certo e errado ou de certa forma influenciá-lo a mudar de ideia ou opinião sobre algo ou alguém.
+
+
+★ LAR TRIBUNO
+LIVRE
+
+
+BRILHO ESPECTRAL
+Habilidade Passiva
+Os lares conseguem alterar a luminosidade espectral do seu corpo, mesmo que de forma precária. Assim como ainda não são capazes de desaparecerem por completo, apenas são capazes de aumentar a luminescência de seu espectro o suficiente para causar uma irritação severa em quem olhá-los.
+
+
+SENSAÇÃO TRANSPASSADA
+Habilidade Passiva
+Ao atravessar alguém na altura da barriga, consegue transmitir ao indivíduo uma sensação passageira de mal estar, que, dependendo da intensidade, pode chegar até um repentino enjoo.
+
+
+★ LAR CÔNSUL
+
+
+INVISIBILIDADE
+Habilidade Ativa
+O lar possui a capacidade de se tornar completamente invisível. Deste modo, o espírito consegue ouvir diversas conversas pessoais e presenciar momentos íntimos, também conseguindo tomar posse de um corpo, caso seja sua vontade, assim como um eidolon faz. O dom não dura tanto tempo, alcançando apenas quatro turnos para que o Lar retorne a sua forma, ou abandone o corpo do domado.
+Tempo de Reposição: 5 turnos.
+
+
+MUTAÇÃO FACIAL
+Habilidade Passiva
+O rosto fantasmagórico se altera para qualquer figura amedrontadora, personificando animais, pessoas ou monstros. Não é possível imitar perfeitamente um legionário, visto que o corpanzil transparente iria denunciar o Lar, mas a voz é copiada com facilidade.
+
+
+
+
+★ LAR IMPERIAL
+
+
+TANGIBILIDADE
+Habilidade Ativa
+Consegue manter contato físico por cinco turnos, abandonando a forma espectral para conviver por pouco tempo com os semideuses. Pode ser usada mais de uma vez no dia, mas causa uma extrema fadiga, sendo recomendado a utilização máxima de três vezes. 
+Tempo de Reposição: 20 turnos.
+
+
+TELETRANSPORTE
+Habilidade Passiva
+O lar consegue, de qualquer lugar, viajar pelo mundo dos espíritos, transportando seu corpo diretamente à sua casa, ou seja, o coração do Acampamento Júpiter (o centro de Nova Roma ou da Via Principalis).
+
+
+Nas ruas de mármore de Nova Roma e ao longo das muralhas do Acampamento Júpiter, o passado jamais repousa em silêncio. Os Lares são os espíritos ancestrais de antigos legionários, magistrados e cidadãos honrados que dedicaram suas vidas à glória de Roma e permaneceram ligados ao plano mortal como guardiões eternos do lar e da cidade. Envoltos em uma aura púrpura translúcida, vestindo togas senatoriais e armaduras espectrais de épocas passadas, esses espectros benignos vigiam cada encruzilhada, templo e quartel, zelando pela segurança das coortes e pela preservação das tradições romanas.
+Reverenciados diariamente nos pequenos santuários domésticos conhecidos como larários, onde recebem oferendas de incenso, vinho e bolos de mel, os Lares possuem um vínculo espiritual inquebrável com o território romano. Embora existam fora da hierarquia marcial ativa dos semideuses vivos, sua influência reflete a grandeza que alcançaram em vida e os séculos de devoção acumulados após a morte, organizando-se em três patamares distintos de autoridade cívica e espiritual: o Lar Tribuno, vigilante atento das fronteiras e dos recrutas; o Lar Cônsul, conselheiro respeitado do Senado e protetor das coortes; e o Lar Imperial, guardião supremo das relíquias e da herança eterna de Roma.
+
+
+★ LAR TRIBUNO
+LIVRE
+
+
+NÍVEL I — DESPERTAR
+Envolto na aura púrpura translúcida dos guardiões ancestrais de Nova Roma, o Lar Tribuno atravessa paredes, portas trancadas e muralhas sem esforço, ignorando golpes de armas mundanas enquanto permanece em forma espiritual. Sua vigília constante detecta a aproximação de invasores e monstros em um raio de quatro quadrados, revelando passagens ocultas e rotas seguras através do território romano. Como guardião do altar doméstico, ele canaliza o fogo sagrado das oferendas do larário para disparar esferas de chamas violetas a até quatro quadrados de distância, queimando a pele de oponentes hostis e incendiando flechas inimigas em pleno voo, exigindo três turnos para condensar novamente o fogo espiritual.
+
+
+NÍVEL II — SINTONIA
+Assumindo a função sagrada dos antigos Lares Compitales que vigiavam as encruzilhadas e puniam quem violava os limites de Roma, o espírito aprende a materializar correntes e estacas de energia púrpura a partir do próprio solo e das paredes ao seu redor em um raio de cinco quadrados. Na prática, o guardião pode emergir de repente do chão atrás das linhas inimigas para prender os tornozelos de um oponente que tente fugir, erguer estacas espectrais para bloquear uma passagem estreita durante dois turnos e arremessar seu antigo pilo espiritual com precisão cirúrgica para cravar no ombro de um atacante distante, travando os movimentos do braço atingido por um turno inteiro antes de precisar descansar seis turnos.
+NÍVEL III — PLENITUDE
+Fortalecido pela devoção contínua dos legionários vivos, o Lar Tribuno aprende a adensar sua essência espectral durante dois turnos para entrar no combate direto com armadura e gládio púrpuras solidificados. Cada corte desferido pela lâmina espiritual transmite o frio sepulcral do mundo dos mortos diretamente para a carne do adversário, provocando espasmos musculares imediatos, entorpecendo os membros atingidos e retardando os reflexos do inimigo por um turno inteiro. Enquanto mantém a forma sólida, o espírito também pode usar seu escudo etéreo para interceptar investidas contra aliados próximos e liberar um brado marcial severo que impõe respeito e faz criaturas menores recuarem dois quadrados, retornando ao estado intangível por quatro turnos após o esforço.
+
+
+★ LAR CÔNSUL
+
+
+NÍVEL I — DESPERTAR
+Antigos chefes de estado e presidentes do Senado, esses guardiões ostentam uma aura púrpura densa sobre suas togas senatoriais, atravessam paredes e portas trancadas sem esforço e ignoram golpes de armas comuns enquanto permanecem intangíveis. Quando precisa agir nas sombras, o Cônsul apaga o próprio brilho violeta fora de embates diretos para caminhar invisível entre mortais e semideuses. Sua prerrogativa de consultar os auspícios sagrados antes das batalhas concede uma percepção imediata sobre armadilhas mágicas, emboscadas ocultas e intenções hostis em um raio de oito quadrados, permitindo proferir um decreto vocal que limpa encantamentos de medo, pânico e controle mental leve. Para defender o território, ele ainda canaliza o fogo sagrado dos grandes templos de Roma para disparar rajadas amplas de chamas violetas a até seis quadrados, queimando múltiplos adversários próximos e incinerando barreiras físicas simples antes de aguardar seis turnos para condensar o fogo novamente.
+
+
+NÍVEL II — SINTONIA
+Trazendo para o plano espiritual a autoridade punitiva dos lictores que escoltavam os mais altos magistrados de Roma, o Cônsul materializa feixes de varas e machados de energia púrpura em uma área de três quadrados a até seis quadrados de distância, prendendo os braços e o torso de até dois adversários por um turno inteiro para travar conjurações e movimentos no meio do ato. Por serem projeções puramente etéreas e sem massa física, esses feixes e machados não cortam a carne e não causam ferimentos a semideuses, atuando estritamente como amarras espirituais de contenção. Além disso, o espírito pode decretar uma sanção senatorial sobre um oponente no mesmo alcance, marcando o alvo com um selo violeta por dois turnos que impede o inimigo de receber curas, bênçãos e auxílios externos de seus companheiros até que a punição expire, aguardando oito turnos para repetir o decreto.
+
+
+NÍVEL III — PLENITUDE
+Reivindicando o imperium supremo que governava exércitos inteiros em campanha, o Lar Cônsul solidifica sua armadura dourada e púrpura junto de seu gládio flamejante por quatro turnos inteiros, tornando-se finalmente capaz de desferir dano físico real e direto contra os adversários. Enquanto permanece sólido, seus cortes carregam fogo espiritual que rasga a guarda inimiga, abre ferimentos reais e entorpece os músculos atingidos, ao mesmo tempo em que ele pode erguer uma barreira espectral em formato de tartaruga romana (testudo) que protege a si mesmo e aos aliados adjacentes contra disparos e magias frontais por um turno. Antes de encerrar a manifestação, o comandante ancora o gládio no solo e libera uma onda de choque púrpura em um raio de quatro quadrados ao seu redor, empurrando os oponentes próximos dois quadrados para trás e derrubando os menos resistentes no chão, retornando ao estado intangível por dez turnos após o esforço.
+
+
+★ LAR IMPERIAL
+
+
+NÍVEL I — DESPERTAR
+Espíritos dos antigos imperadores divinizados e dos fundadores sagrados de Roma, os Lares Imperiais irradiam uma aura púrpura e dourada de majestade incontestável sobre suas vestes imperiais. Além de atravessar qualquer barreira física, ignorar golpes mundanos em forma espiritual e apagar o próprio brilho para caminhar completamente invisível fora de combates diretos, o guardião domina a travessia instantânea pelas brasas e sombras sagradas de Roma. A cada seis turnos, o Lar Imperial dissolve sua silhueta em faíscas violetas para reaparecer instantaneamente em qualquer ponto livre dentro de um raio de seis quadrados, permitindo cruzar linhas inimigas e escapar de cercos sem percorrer o espaço intermediário. Sua percepção imperial ainda detecta invasores, armadilhas e perturbações espirituais a até seis quadrados de distância, enquanto suas mãos canalizam o fogo perpétuo dos templos capitolinos em rajadas intensas que queimam adversários e purificam ilusões ao redor.
+NÍVEL II — SINTONIA
+Invocando a prerrogativa sagrada do Genius imperial que regia o destino de todo o Império, o guardião canaliza temporariamente uma fração de sua essência espiritual para dentro do equipamento de um aliado posicionado a até seis quadrados de distância durante dois turnos. Enquanto o vínculo dura, a lâmina do companheiro passa a emitir labaredas violetas que atravessam defesas físicas simples e sua armadura repele maldições e encantamentos mentais. Em paralelo, o Lar Imperial irradia a imponência intimidadora da Maiestas romana contra até dois adversários no mesmo alcance, despertando um temor reverente súbito que faz os alvos hesitarem com a guarda aberta e perderem a iniciativa de ataque por um turno inteiro sem sofrerem ferimentos físicos diretos, aguardando oito turnos para repetir o feito. 
+NÍVEL III — PLENITUDE
+Reivindicando a apoteose divina de seu antigo trono, o Lar Imperial solidifica por completo sua armadura imperial ornamentada em ouro e púrpura junto de seu gládio e cetro flamejantes durante seis turnos inteiros para desferir dano físico real na linha de frente. Ao assumir a forma material, ele convoca dois espectros da antiga Guarda Pretoriana para escoltar seus flancos durante a manifestação, bloqueando investidas laterais e pressionando inimigos adjacentes enquanto os próprios cortes do Imperador abrem ferimentos reais e queimam a guarda adversária. Como golpe final antes de retornar ao plano etéreo por doze turnos, o guardião crava seu cetro dourado no solo para liberar uma onda circular de fogo imperial que ilumina a área de até oito quadrados, dissipa a névoa mágica ao redor e empurra os oponentes próximos três quadrados para trás.
+
+
+
+
+
+
+As ninfas são seres divinos oriundos da união entre um titã ou um deus com a natureza. Elas não possuem nenhum tipo de elo mortal, sendo concebidas do gameta divino que fertiliza a mãe-terra – ou a água, em certos casos.
+
+
+
+
+
+
+
+
+Dríade
+LIVRE
+
+
+As dríades são as ninfas associadas a árvores, como macieiras, laranjeiras e roseiras. Por questões de sobrevivência, não podem passar muito tempo longe de seu habitat natural, e cada ninfa nasce junto a uma árvore em específico, sendo esta um receptáculo de sua vida. Possuem características físicas que lembram os elfos, como os olhos e as orelhas, e suas vestimentas provém de materiais retirados das plantas dos bosques e da terra, como as folhas e as flores. Todas as ninfas vivem nos bosques do Acampamento Júpiter, e seu humor está diretamente envolvido com as estações do ano, que afeta diretamente a vitalidade do ambiente. Embora sejam, em sua maioria, pacíficas, sofrem oscilações em seu humor quando a natureza onde vive está sendo ameaçada, o que as torna bastante raivosas e motivadas a enfrentar as ameaças.
+
+
+★ “PROBATIO”
+ELO NATURAL
+Habilidade Passiva
+O elo natural sentido pela dríade em relação à natureza ao seu redor permite que ela note as alterações ocorridas na floresta. Por meio desta concentração, torna-se factível notar a presença de ameaças à sua volta, a uma distância de até oito quadrados. Se algo estiver errado com a floresta, ela é sempre a primeira a identificar tais problemas.
+
+
+★ PRIMEIRO SERVIÇO
+ARBORESCER
+Habilidade Passiva
+A ninfa consegue se transformar em uma árvore completa, transformando seu corpo em um caule enrijecido para se camuflar ou descansar nos bosques e nas matas.
+
+
+★ SEGUNDO SERVIÇO
+CONTROLE DE CIPÓS
+Habilidade Ativa
+Possui a capacidade de expandir os cipós de uma árvore a uma distância de cinco quadrados, podendo manuseá-lo para chicotear alvos e amarrar seus pés e mãos. São pouco resistentes, partindo-se com cerca de três ataques.
+Tempo de Reposição: 20 turnos.
+
+
+★ TERCEIRO SERVIÇO
+FOTOSSÍNTESE
+Habilidade Passiva
+À luz do sol, a dríade é capaz de regenerar parte de seus ferimentos, geralmente os mais leves. Sua disposição, fôlego e energia são constantemente recuperados enquanto está exposta a luz solar.
+
+
+★ QUARTO SERVIÇO
+MAGIA DAS FOLHAS
+Habilidade Passiva
+Dá à dríade uma infinidade de possibilidades com as folhas. Pode conjurá-las das próprias mãos e as arremessar como dardos perfurantes, como também materializar uma estirpe com fortes propriedades curativas, capazes de sarar ferimentos em dois turnos. Conseguem também criar venenos a partir de suas seivas, que podem ser utilizados em lâminas e afins.
+
+
+★ QUINTO SERVIÇO
+ESCAVAÇÃO
+Habilidade Ativa
+Diferente do teletransporte, a ninfa pode ser "sugada" pela terra e reaparecer em outro lugar em uma zona previamente estabelecida, agindo como um portal. Consegue carregar até 2 indivíduos consigo. É importante ressaltar que, a depender da distância percorrida, o ser acaba desgastado, justamente por estar longe de sua árvore-mãe.
+Tempo de Reposição: 2 vezes por combate.
+
+
+Náiade
+$30
+
+
+As náiades são as ninfas da água doce, e possuem habilidades relacionadas à cura e à profecia, podendo também se comunicar com os seres aquáticos. No acampamento, habitam o Pequeno Tibre, e ficam doentes quando este ambiente sofre poluição, podendo chegar à morte. Sua pele possui um tom claro azul, e seus olhos acompanham a mesma coloração. Os longos cabelos apresentam uma grande variedade de cores, e normalmente são ondulados. As náiades, assim como as dríades, protegem o seu habitat natural e a natureza como um todo, tornando-se extremamente agressivas quando necessário. Por conta de sua doce voz, podem ser comparadas com sereias. Assim como qualquer ninfa, este grupo também se sente mais seguro quando se encontra em contato com o seu habitat natural.
+
+
+★ “PROBATIO”
+OÁSIS
+Habilidade Passiva
+Pode localizar água doce, independentemente de sua distância. Quando utiliza este poder, a ninfa também pode descobrir os obstáculos que estarão em seu caminho para que chegue até a elemento em questão e os elementos geográficos nos arredores.
+
+
+★ PRIMEIRO SERVIÇO
+LÁGRIMA
+Habilidade Passiva
+Tem a habilidade de curar ferimentos leves com uma simples lágrima, como arranhões e cortes superficiais. Se usado em demasia pode deixar a náiade muito cansada, que só recupera suas energias se voltar ao seu habitat no Pequeno Tibre. 
+
+
+★ SEGUNDO SERVIÇO
+HIDROCINESE LIMITADA
+Habilidade Ativa
+A partir de uma superfície líquida existente, projeta um jato pressurizado com potência suficiente para derrubar um semideus ou um monstro menor. Pode também utilizar a água para fabricar pequenas coisas, como projéteis. 
+Tempo de Reposição: 20 turnos.
+
+
+★ TERCEIRO SERVIÇO
+REFLEXO DO FUTURO
+Habilidade Passiva
+Por meio do contato com as águas dos rios e lagos onde vivem, de forma involuntária e quando menos esperam, as náiades conseguem enxergar fragmentos do futuro.
+
+
+★ QUARTO SERVIÇO
+MUDANÇA DE FLUXO
+Habilidade Passiva
+A náiade possui a capacidade de alterar percursos fluviais, como a queda das cascatas e a correnteza dos rios. Por ser uma influência passiva, não consegue diretamente utilizar essa mudança de fluxo para atacar um alvo, mas fontes d’água sempre vão se alterar para protegê-la, constituindo barreiras, desviando o curso de projéteis e afins.
+
+
+★ QUINTO SERVIÇO
+PEQUENO TIBRE
+Habilidade Ativa
+Batizado em homenagem ao rio Tibre, da Roma Antiga, o Pequeno Tibre pode ser pequeno, mas é dotado de grande poder. Ele funciona como uma barreira que mantém os inimigos da Legião afastados e é capaz de lavar maldições. Invocando a água do próprio rio, independente do local em que esteja, a náiade consegue limpar qualquer efeito em um indivíduo, seja um feitiço, um poder semidivino, um veneno, uma maldição, etc.
+Tempo de Reposição: 2 vezes por combate.
+
+
+Bacante
+$30
+
+
+Desprovidas do sentimento de classe e sempre exaltadas, as bacantes são extremamente livres, diferenciando-se por completo das dríades, suas meias-irmãs. São espíritos que acompanham o deus Baco e, portanto, apresentam pele de coloração roxa e olhos castanhos escuros, além de possuírem longos cabelos de cores variadas, o que as tornam muito belas. Estão sempre acompanhadas de taças de vinho e, dependendo da variação de seu humor, podem realizar muitas travessuras com os legionários e faunos. Quando uma bacante morre, aquele que a ceifou é amaldiçoado pelo deus das festas, sendo levado à loucura. No Acampamento Júpiter, seu habitat natural é o Jardim de Baco.
+
+
+★ “PROBATIO”
+FESTA TODO DIA
+Habilidade Passiva
+A bacante esbanja uma aura contagiante que provoca sentimentos de euforia e êxtase. Se estiver em um ambiente comum, todos se sentirão no desejo de dançar e realizar travessuras ao seu lado. Em combate, serve para atiçar emoções mais fortes nos seus aliados, como uma versão fortificada de adrenalina.
+
+
+★ PRIMEIRO SERVIÇO
+VINHO TAMBÉM CURA
+Habilidade Passiva
+A bacante é capaz de curar ferimentos, luxações e certas enfermidades ao fazer usufruto do vinho. A bebida age como um medicamento como se fosse um xarope ou uma pomada. Quando a substância entra em contato com a superfície da pele do alvo, provoca um pouco de ardência antes de alcançar seu êxito.
+
+
+★ SEGUNDO SERVIÇO
+ESPÍRITO DE FARRA
+Habilidade Ativa
+A beleza e lascividade de uma bacante é transmitida quando ela realiza qualquer feito boêmio, como beber, dançar e cantar. Durante essas ações, qualquer indivíduo que olhar para a bacante é tomado pelo “espírito de farra” e acaba sendo seduzido a acompanhá-la, deixando qualquer coisa que estiver fazendo de lado. Consegue reunir até cinco alvos em seu fervo particular que dura cinco turnos.
+Tempo de Reposição: 1 vez por combate.
+
+
+★ TERCEIRO SERVIÇO
+TRANSFORMAÇÃO FELINA
+Habilidade Passiva
+Bacantes podem se transformar em felinos de pequeno e médio porte. Elas ganham as propriedades destes animais, tais quais a agilidade e a furtividade.
+
+
+★ QUARTO SERVIÇO
+VINÍCOLA NATURAL
+Habilidade Passiva
+A festividade é uma necessidade a ser seguida pelas bacantes, e esse fato nunca deve ser alterado. Por estarem sempre distantes de qualquer civilização, a dançar e cantar, Baco cedeu a capacidade de transformar qualquer outra bebida em vinho. Em teor alcoólico elevado, qualquer um que decidir tomar um gole do vinho produzido acaba preso em uma alucinação sexual envolvendo a própria ninfa.
+
+
+★ QUINTO SERVIÇO
+EXPLOSÃO DE UVA
+Habilidade Ativa
+Em momentos de fúria, quando sua vida ou a de uma das suas semelhantes corre perigo, a bacante é capaz de invocar uma forte rede de videiras espinhosas. O emaranhado estende-se em uma área de 5x5 quadrados e enrosca-se nas pernas dos alvos, prejudicando seus movimentos. Causam sangramento e ardência e a bacante tem pleno controle sobre sua plantação, impedindo que ataquem aliados. O efeito dura três turnos.
+Tempo de Reposição: 2 vezes por combate.
+
+
+NEBULAE
+$30
+
+
+D
+
+
+★ “PROBATIO”
+F
+Habilidade Passiva
+A
+
+
+★ PRIMEIRO SERVIÇO
+V
+Habilidade Passiva
+A
+
+
+★ SEGUNDO SERVIÇO
+E
+Habilidade Ativa
+A
+Tempo de Reposição: 1 vez por combate.
+
+
+★ TERCEIRO SERVIÇO
+TRANSFORMAÇÃO FELINA
+Habilidade Passiva
+B
+
+
+★ QUARTO SERVIÇO
+VINÍCOLA NATURAL
+Habilidade Passiva
+A
+
+
+★ QUINTO SERVIÇO
+EXPLOSÃO DE UVA
+Habilidade Ativa
+E
+Tempo de Reposição: 2 vezes por combate.
+
+
+
+
+Lâmpade
+Merecimento
+
+
+São as ninfas da magia e também seguidoras da deusa Hécate. São seres raros e considerados ctônicos, assim como a própria deusa. As Lâmpades são muito versadas em feitiçaria e estão entre as ninfas mais poderosas, dividindo o pódio com as Hespérides. São mais poderosas do que semideuses. Têm tons de pele variados, mas sempre com cabelos negros caídos nos ombros. Vestem roupas escuras e carregam uma capa de penas pretas por cima das vestes. Possuem mais de uma personalidade, similares à da deusa Hécate, oscilando de humor facilmente. Num geral, são misteriosas, frias e impõem respeito.
+
+
+★ “PROBATIO”
+PARTE DA MATILHA
+Habilidade Passiva
+As lâmpades desenvolvem uma resistência natural contra as criaturas do Mundo Inferior, que as reconhecem como afins à deusa Hécate e, por isso, nunca os escolhem como alvos prioritários em combate. Empousai — criaturas forjadas pela própria deusa — e cães infernais jamais as atacarão. Fantasmas e espectros tratam a ninfa como aliada.
+
+
+★ PRIMEIRO SERVIÇO
+NUNCA SE PERDE
+Habilidade Passiva
+As lâmpades, durante a noite, possuem um senso de direção incrível. A lua nos céus ilumina seus caminhos por onde quer que estejam, e chamas, como tochas, parecem se acender por onde a ninfa traça rumo, revelando passagens ainda que estejam ocultas pela Névoa.
+
+
+★ SEGUNDO SERVIÇO
+MANIPULAÇÃO DA NÉVOA
+Habilidade Ativa
+A Névoa é uma força mística primordial responsável por distorcer a percepção dos mortais, protegendo-os da verdadeira face do mundo divino. As lâmpades conseguem enxergar através dela e distorcê-la a seu favor, alterando leis físicas, aparências, memórias e até eventos do mundo real. Por oito turnos, é capaz de moldar o ambiente conforme sua criatividade e os limites do seu vigor físico e mágico, afetando os cinco sentidos sensoriais simultaneamente ou não.
+Tempo de Reposição: 1 vez por combate.
+
+
+★ TERCEIRO SERVIÇO
+VIAGEM NAS SOMBRAS
+Habilidade Ativa
+Abrindo um portal em um local pouco iluminado, consegue viajar pelas sombras, percorrendo distâncias enormes — sumindo e reaparecendo nos extremos de um quarto — em questão de segundos, podendo levar um aliado consigo na travessia. Fora de combate, a habilidade permite deslocamentos ainda maiores, atravessando cidades inteiras em segundos. Exige um alto dispêndio de energia da ninfa, podendo levá-la a síncope, com exceção de deslocamentos para locais de poder relacionados à Hécate, como exemplo, seus templos.
+Tempo de Reposição: 20 turnos.
+
+
+★ QUARTO SERVIÇO
+FUNÇÃO EMERGENCIAL
+Habilidade Passiva
+Encurralada em um momento difícil do combate ou em uma situação constrangedora, a lâmpade é capaz de se partir em duas, gerando uma segunda lâmpade e regenerando o corpo da primeira. Dessa forma, uma auxilia a outra, seja em combate ou em qualquer ato público. A réplica não é perfeita e a força destas é enfraquecida pela metade. Dependendo do contexto em que houver a transformação, estas permanecem dispostas a lutar.
+
+
+★ QUINTO SERVIÇO
+MANIPULAÇÃO ELEMENTAL
+Habilidade Ativa
+Controlam os quatro elementos básicos da natureza: fogo, água, terra e ar, além dos elementos que os circundam, como o gelo, a eletricidade, os metais e as plantas. Contudo, por se tratar de uma manipulação puramente mística e derivada da bruxaria, esses elementos carecem da conexão viva e da magnitude física que os filhos dos deuses regentes possuem; a água manifestada não responderá com a mesma fluidez e escala de um herdeiro de Netuno, assim como as chamas não terão o calor ou o vigor destrutivo da linhagem de Vulcano, atuando como recursos inferiores em potência bruta.
+Tempo de Reposição: 10 turnos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ao redor das muralhas de mármore de Nova Roma, nos bosques sagrados e nas águas cristalinas do Pequeno Tibre, pulsa a energia antiga das Ninfas. Espíritos femininos da natureza dotados de graça imortal e temperamento indomável, elas são a própria voz viva das florestas, dos rios, das nuvens e das sendas ocultas do mundo mortal. Embora existam fora da hierarquia marcial das coortes legionárias, mantêm uma aliança secular com o Acampamento Júpiter, protegendo as fronteiras naturais do vale, abençoando as colheitas da cidade e lutando com ferocidade sempre que o equilíbrio da terra e a paz de Roma são ameaçados.
+Cada ninfa carrega em sua essência a força vital e o caráter do elemento ao qual está vinculada, refletindo tanto a serenidade quanto a fúria selvagem da natureza romana. Nas terras e nos domínios que cercam o acampamento, manifestam-se em cinco linhagens distintas: as Dríades, guardiãs ancestrais das árvores e das florestas; as Náiades, espíritos fluidos dos rios, fontes e lagos; as Bacantes, seguidoras extáticas e imprevisíveis ligadas aos vinhedos e ao frenesi de Baco; as Nebulae, ninfas etéreas das nuvens, névoas e correntes de vento; e as Lâmpades, portadoras de tochas espectrais que habitam o Submundo e iluminam os caminhos sombrios de Proserpina e Hécate.
+
+
+Dríade
+LIVRE
+Espíritos femininos das florestas e dos bosques sagrados que cercam Nova Roma, as Dríades têm suas almas ligadas diretamente à força vital de uma árvore específica. Vestidas com túnicas entrelaçadas de folhas e fibras naturais, exibem pele com tons suaves de madeira jovem e cabelos que mudam de cor conforme as estações do ano. Embora não possam afastar-se por longos períodos de sua árvore natal sem enfraquecer, são guardiãs atentas e ferozes que protegem os limites verdes do vale contra qualquer ameaça que coloque em risco a vida de suas florestas.
+NÍVEL I — DESPERTAR
+Espíritos femininos da natureza ligados à essência viva das árvores, as Dríades carregam a força vital da floresta em seus próprios corpos. Sempre que pisam em solo fértil e vegetação natural, recuperam o fôlego rapidamente e fecham cortes superficiais ao longo de dois turnos, enquanto seus sentidos captam a aproximação de invasores e o murmúrio das folhas a até seis quadrados de distância. Quando precisam defender seu território, fundem sua silhueta diretamente ao tronco de árvores próximas para ocultar-se de perseguidores e saltar em emboscadas rápidas, além de estenderem os dedos para fazer cipós e raízes brotarem do solo e prenderem os tornozelos de um adversário a até quatro quadrados por um turno inteiro, aguardando quatro turnos para despertar a vegetação novamente.
+NÍVEL II — SINTONIA
+Aprofundando sua comunhão com os bosques antigos de Nova Roma, a Dríade endurece a própria pele para assumir a resistência fibrosa da casca de carvalho durante dois turnos, amortecendo impactos contundentes e desviando raspões de lâminas comuns sem sofrer ferimentos graves. Nesse estágio, a ninfa também aprende a comandar a flora ao redor em uma área de três quadrados a até seis quadrados de distância, fazendo galhos retorcidos e espinhos densos crescerem subitamente para bloquear passagens estreitas e arranhar inimigos que tentem cruzar o perímetro. Ao mesmo tempo, ela extrai a seiva revitalizante de plantas próximas para fechar ferimentos leves e médios de um aliado adjacente, precisando descansar cinco turnos após o uso.
+NÍVEL III — PLENITUDE
+No auge de sua conexão primordial com a terra, a Dríade desperta a fúria selvagem da floresta sobre uma área de 5x5 quadrados ao seu redor durante três turnos. Sob seu comando, raízes colossais irrompem do terreno para esmagar escudos comuns, derrubar adversários no solo e travar o avanço das fileiras inimigas, enquanto nuvens de pólen tranquilizante espalham-se pelo ar para deixar os oponentes próximos sonolentos e com a pontaria comprometida. Durante essa manifestação, a ninfa molda duas lâminas longas de madeira viva endurecida diretamente em seus antebraços para lutar na linha de frente, repousando sua energia natural por quatro turnos ao término do combate. 
+
+
+
+
+
+
+Náiade
+$30
+
+
+Espíritos femininos das águas doces que habitam o Pequeno Tibre, os lagos e as fontes cristalinas de Nova Roma, as Náiades possuem sua essência vital ligada diretamente ao fluxo dos rios e nascentes. Com cabelos fluídos que lembram correntes d'água e um temperamento tão mutável quanto as marés, protegem com ferocidade os cursos naturais contra poluição e invasores, atuando como guardiãs ágeis e imprevisíveis das fronteiras fluviais do vale. 
+
+
+NÍVEL I — DESPERTAR
+Vinculadas às nascentes e correntezas cristalinas, as Náiades respiram debaixo d'água com naturalidade absoluta e deslocam-se submersas no dobro da velocidade comum sem sofrer o arrasto da correnteza. Sempre que entram em contato direto com água limpa, suas peles absorvem o vigor do rio para dissipar a fadiga e fechar cortes superficiais ao longo de dois turnos, embora fiquem vulneráveis e enfraquecidas caso sejam expostas a lama poluída e fontes contaminadas. Para defender suas margens, a ninfa condensa a umidade próxima e dispara jatos pressurizados a até cinco quadrados de distância, empurrando adversários dois quadrados para trás e apagando chamas comuns no trajeto antes de aguardar cinco turnos para reunir a água novamente.
+
+
+NÍVEL II — SINTONIA
+Aprofundando seu domínio sobre os rios e fontes de Nova Roma, a Náiade torna-se capaz de diluir parcialmente o próprio corpo em água corrente durante dois turnos sempre que está submersa e sob chuva intensa, fazendo golpes físicos comuns atravessarem sua silhueta fluida com impacto reduzido. Nesse estágio, ela também molda redemoinhos e laços líquidos a partir de qualquer fonte próxima em um raio de seis quadrados, prendendo os tornozelos de até dois oponentes por um turno inteiro e derrubando inimigos em fuga sobre o solo encharcado. Em paralelo, a ninfa purifica águas turvas com o toque e utiliza a frescura cristalina para fechar ferimentos leves de um aliado próximo, precisando descansar cinco turnos após o esforço.
+NÍVEL III — PLENITUDE
+No ápice de sua sintonia com as águas vivas, a Náiade convoca uma cheia impetuosa sobre uma área de 5x5 quadrados ao seu redor durante três turnos, inundando o terreno com correntes agitadas que derrubam os adversários no chão e dificultam a corrida dos inimigos de Roma. Enquanto a maré cobre o solo, a ninfa ergue paredes espessas de água giratória para interceptar flechas e projéteis dirigidos aos aliados, além de moldar chicotes líquidos cortantes em suas mãos capazes de açoitar inimigos à distância e desarmar oponentes desprevenidos com precisão fluida, repousando sua energia elemental por quatro turnos ao término da manifestação.
+
+
+
+
+Bacante
+$30
+
+
+Devotas extáticas e imprevisíveis ligadas ao séquito selvagem de Baco, as Bacantes percorrem as encostas de vinhedos e os bosques além das muralhas de Nova Roma embaladas pelo som de tamborins e pelo aroma doce de uvas maduras. Vestidas com túnicas fluidas e peles de leopardo sobre os ombros, carregam o tirso sagrado entrelaçado de hera e pinha como símbolo de celebração e perigo. Sob aparência festiva, escondem uma fúria primordial capaz de transformar qualquer festa em um turbilhão selvagem sempre que o vinho corre solto e a paz de seus domínios sofre ameaças. 
+
+
+NÍVEL I — DESPERTAR
+Acostumadas aos banquetes extremos de Baco, as Bacantes são imunes à embriaguez e a toxinas ingeridas, além de possuírem um temperamento volátil que torna suas reações imprevisíveis em duelos próximos. Sempre que gira seu tirso adornado com hera e pinha, a ninfa libera um vapor adocicado de uva fermentada em um alvo a até quatro quadrados, induzindo um estado de euforia descontrolada por um turno inteiro. Sob essa embriaguez mágica, o oponente tropeça nos próprios passos, baixa a guarda defensiva e perde a coordenação para aparar golpes diretos, com um intervalo de quatro turnos para condensar o vapor outra vez.
+NÍVEL II — SINTONIA
+Em vez de recuar diante de cercos, a Bacante usa a dança frenética do cortejo de Baco para transformar a linha de frente em um caos absoluto. Ao bater seus címbalos por dois turnos, ela provoca uma alucinação auditiva e visual em até dois adversários a até cinco quadrados de distância, fazendo com que os inimigos enxerguem aliados como monstros e passem a atacar uns aos outros com golpes básicos caso estejam lado a lado. Durante essa dança extática, a própria ninfa desliza entre os oponentes sem sofrer ataques de oportunidade ao mudar de posição, precisando aguardar seis turnos antes de iniciar o ritmo novamente.
+NÍVEL III — PLENITUDE
+No auge do transe selvagem, a Bacante abandona qualquer prudência e canaliza a fúria ancestral das Mênades para um único bote devastador contra um adversário a até quatro quadrados. Saltando com a agilidade de um leopardo, ela crava a ponta encantada de seu tirso e golpeia com força bestial capaz de estilhaçar escudos mundanos, abrir cortes profundos e arremessar o oponente três quadrados para trás. Caso o golpe derrube o alvo no solo, o entusiasmo selvagem renova imediatamente o fôlego físico da ninfa para continuar avançando na arena, cobrando oito turnos de recarga para concentrar tal ímpeto novamente.
+
+
+
+
+NEBULAE
+$30
+Espíritos etéreos das nuvens, das brisas frescas e das neblinas que envolvem os picos ao redor de Nova Roma, as Nebulae carregam a leveza mutável do céu em suas próprias formas. Vestidas com véus translúcidos que ondulam como vapor ao vento, flutuam com graça silenciosa acima do solo e vigiam os horizontes do vale, surgindo de repente entre bancos de névoa para desorientar invasores e guiar mensagens pelos ventos.
+NÍVEL I — DESPERTAR
+Com corpos quase tão leves quanto o próprio vapor atmosférico, as Nebulae não sofrem dano por quedas de qualquer altura, caminham sobre nuvens densas e saltam o dobro da distância comum sem fazer ruído nos passos. Quando precisam ocultar uma retirada e preparar uma emboscada, expiram uma cortina espessa de neblina fria em uma área de 3x3 quadrados ao seu redor durante dois turnos. Dentro do nevoeiro, a visibilidade dos adversários cai a zero para ataques à distância, enquanto a ninfa enxerga perfeitamente através do vapor e desliza sem ser vista, aguardando seis turnos para condensar outra nuvem.
+NÍVEL II — SINTONIA
+Dominando as correntes de ar e os caprichos das nuvens carregadas, a Nebula aprende a moldar miragens atmosféricas e rajadas cortantes de vento em até seis quadrados de distância. Ela pode criar até duas cópias ilusórias feitas de névoa densa ao seu lado por dois turnos para confundir a mira dos inimigos e fazer disparos atravessarem os falsos alvos, além de disparar uma lâmina de vento comprimido que desvia flechas em pleno voo e empurra um oponente dois quadrados para trás, precisando aguardar seis turnos entre as manifestações.
+NÍVEL III — PLENITUDE
+No auge de sua conexão com os céus elevados, a Nebula condensa o vapor do ambiente sob os próprios pés para voar livremente pelos ares durante três turnos, mantendo-se fora do alcance de armas corpo a corpo enquanto dispara descargas estáticas acumuladas nas nuvens de tempestade. Cada relâmpago breve lançado de suas mãos a até sete quadrados atinge um adversário com choque paralisante que entorpece os braços por um turno inteiro e força escudos metálicos a soltarem faíscas, encerrando o voo com uma descida suave em espiral de névoa e exigindo dez turnos de repouso aéreo.
+
+
+
+
+
+
+Lâmpade
+Merecimento
+
+
+Espíritos portadores de tochas que habitam as cavernas profundas do Submundo e escoltam o séquito noturno de Proserpina e Trívia, as Lâmpades caminham entre as sombras da noite e as fronteiras ocultas de Nova Roma. Com peles pálidas banhadas pelo brilho bruxuleante de suas chamas espectrais e olhos que enxergam através da escuridão absoluta, iluminam as sendas dos mortos, dissipam ilusões da Névoa e lançam o fogo frio dos abismos sobre quem ousa profanar seus domínios.
+NÍVEL I — DESPERTAR
+Criadas nas profundezas sem luz do reino de Plutão, as Lâmpades enxergam na escuridão total com nitidez absoluta e possuem imunidade natural contra fogo comum e fumaça sufocante. Ao erguer sua tocha espectral por dois turnos, a ninfa projeta uma chama azulada que ilumina um raio de cinco quadrados ao redor, revelando inimigos ocultos nas sombras, desfazendo disfarces leves da Névoa e queimando adversários adjacentes com um fogo frio que provoca arrepios intensos na carne sem incendiar tecidos mundanos, aguardando seis turnos para reacender o fulgor.
+NÍVEL II — SINTONIA
+Aprofundando seu vínculo com os mistérios sombrios de Trívia e os caminhos do Submundo, a Lâmpade aprende a manipular as sombras projetadas pela luz de sua própria tocha a até seis quadrados de distância. Com um movimento firme do braço, ela lança faíscas pálidas que se agarram à sombra de até dois oponentes por um turno inteiro, ancorando seus pés no solo e impedindo qualquer deslocamento e salto enquanto o brilho durar. Em paralelo, o calor espectral da tocha drena uma parcela da energia vital de criaturas e mortos-vivos próximos para renovar o fôlego físico da ninfa, exigindo oito turnos de intervalo entre os usos.
+NÍVEL III — PLENITUDE
+No auge de sua conexão com as profundezas abissais, a Lâmpade libera o clarão aterrador das encruzilhadas noturnas sobre um cone de até seis quadrados à sua frente durante dois turnos. A luz fantasmagórica faz os inimigos atingidos enxergarem vultos horripilantes do Submundo emergindo ao redor deles, instaurando um pânico profundo que obriga os adversários a recuarem dois quadrados e quebra imediatamente qualquer concentração mágica. Enquanto a chama suprema arde em suas mãos, a ninfa dispara duas línguas de fogo abissal capazes de atravessar defesas físicas comuns e queimar diretamente o vigor espiritual do alvo, cobrando dez turnos de repouso após a manifestação.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LIVRE
+Nos bosques que cercam Nova Roma e pelas praças movimentadas próximas ao Fórum, caminham os Faunos, espíritos antigos da natureza selvagem e dos rebanhos que compartilham a vida cotidiana dos romanos. Meio humanos da cintura para cima e meio bodes da cintura para baixo, ostentam pequenos chifres sobre os cabelos encaracolados, cascos ágeis e flautas de junco inseparáveis. Diferente dos sátiros gregos que atuam como protetores ocultos nas escolas mortais, os faunos do Acampamento Júpiter vivem livremente como cidadãos bem-humorados, apreciadores incansáveis de música, comida farta e latas de alumínio crocantes.
+Apesar da aparência festiva e do jeito despreocupado, carregam em seu sangue a herança primordial de Fauno e Silvano, os antigos guardiões das florestas e das fronteiras indomadas da Itália. Nos momentos de perigo real, abandonam qualquer indolência para revelar sentidos animalescos aguçados, agilidade surpreendente em terrenos acidentados e uma magia silvestre profunda capaz de despertar a fúria da terra ao som de suas flautas.
+NÍVEL I — DESPERTAR
+Espíritos antigos dos bosques e rebanhos que não possuem alma mortal e renascem como flores e mudas jovens ao término de seus séculos de vida, os Faunos carregam a natureza indomada em cada fibra do corpo. Dotados de faro aguçado para rastrear semideuses e monstros à distância, pupilas de bode que enxergam com nitidez na penumbra e empatia instintiva para ler emoções e conversar com animais, alimentam-se de folhas, frutos e até latas de alumínio crocantes sem sofrer qualquer mal. Nas ruas de Nova Roma, sua esperteza de andarilho rende três denários extras por dia, além de talento natural para preparar refeições nutritivas, criar abrigos improvisados e aplicar emplastros simples de ervas. Em combate inicial, suas pernas musculosas de bode garantem um quadrado extra de movimento em corridas, firmeza para escalar encostas íngremes e coices vigorosos capazes de empurrar adversários comuns dois quadrados para trás.
+NÍVEL II — SINTONIA
+Aprofundando sua sintonia com a magia silvestre e a herança pastoral de Fauno e Silvano, o fauno canaliza magia por meio da melodia de qualquer instrumento de sopro, como flautas de junco, bambu, conchas, clarinetes e apitos, variando o efeito conforme o repertório escolhido a até seis quadrados de distância. Ao soprar Maroon 5 - Animals, convoca animais de pequeno porte próximos, como pássaros e roedores, para auxiliar em emergências e favores simples com alcance ampliado. Com Queen - We Are The Champions, desperta nos aliados um sentimento ardente de bravura por três turnos, motivando-os a ignorar o cansaço até o fim da investida. Tocando Lil Dicky - Earth, germina sementes e estica plantas do solo para prender as pernas de um adversário com a firmeza de amarras comuns por um turno inteiro. Ao entoar Lady Gaga & Bradley Cooper - Shallow, abençoa a si mesmo e um aliado por cinco turnos para flutuarem sobre a água sem risco de afundar e afogar, além de tornar a água potável e suavizar correntezas próximas. Por fim, ao tocar The Beatles - Help!, fecha ferimentos simples e restaura o fôlego perdido de um companheiro, precisando aguardar doze turnos antes de executar uma nova melodia mágica.
+NÍVEL III — PLENITUDE
+No auge de seu condicionamento físico e de sua autoridade selvagem, o fauno torna-se mestre absoluto no famoso estilo marcial do Kung-Fu Bode, executando saltos acrobáticos de até dois metros, voadoras certeiras e esquivas ágeis em combate próximo com velocidade superior à dos recrutas comuns. Ao mesmo tempo, sua oratória de bardo viajante cativa multidões e intimida adversários hesitantes antes mesmo do choque de armas. Quando a batalha exige seu recurso mais temido, o fauno canaliza a fúria primordial do antigo deus Pã e solta um balido ensurdecedor e sobrenatural que reverbera em um raio de seis quadrados ao seu redor, instaurando pânico profundo e desorientação nos inimigos próximos por dois turnos para fazê-los recuar com a guarda aberta, cobrando o preço de exaustão completa que impede o uso de novas habilidades mágicas pelo restante do embate.

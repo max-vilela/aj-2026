@@ -22,7 +22,7 @@ const FORA_DO_AR = ["amazonas.json"];
 const TITULOS = {
   inicio: "Início", trama: "Trama", ambientacao: "Ambientação", cronologia: "Cronologia", guias: "Guias",
   legados: "Legados", mercado: "Mercado", coortes: "Coortes", senado: "Senado", bestiario: "Bestiário", arsenal: "Arsenal",
-  conquistas: "Conquistas", agradecimentos: "Agradecimentos", panteao: "Panteão",
+  conquistas: "Conquistas", agradecimentos: "Agradecimentos", seres: "Seres", panteao: "Panteão",
 };
 
 /* o textinho de cada página no cartão de pré-visualização do link */
@@ -36,6 +36,7 @@ const DESCRICOES = {
   mercado: "Perícias, vantagens e utensílios à venda, e as relíquias guardadas no Relicário da Legião.",
   coortes: "As cinco coortes da Duodécima Legião: apelidos, símbolos, lemas, campanhas e oficiais.",
   senado: "Como o Senado de Nova Roma decide, quem vota e como funciona a Tribuna da Plebe.",
+  seres: "Lares, ninfas e faunos: os espíritos da natureza do Acampamento Júpiter, seus patamares e habilidades por nível.",
   bestiario: "70 criaturas e monstros greco-romanos, com a história e as habilidades de cada um.",
   arsenal: "As armas, escudos e armaduras permitidos na Legião, com alcance e regras gerais de uso.",
   conquistas: "Os feitos heróicos dos legionários, registrados nos anais da Legião.",
