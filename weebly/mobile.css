@@ -1,0 +1,183 @@
+/* ---------- Celular e tablet pequeno ----------
+   O site nasceu em 1280 px de largura fixa. Daqui para baixo a coluna ocupa a tela, o menu vira a gaveta (botão do brasão)
+   e as janelas, a árvore de habilidades e as listas se reorganizam. */
+
+@media (max-width: 900px) {
+  body {
+    min-width: 0;
+    font-size: 1.05rem;
+  }
+
+  /* topo */
+  .topo { min-height: 14rem; padding: 1.4rem 1rem 1.2rem; }
+  .topo__titulo { font-size: clamp(1.3rem, 6.4vw, 2rem); letter-spacing: 0.07em; line-height: 1.15; }
+  .topo__brasao { width: 3.4rem; }
+
+  /* o menu da página vira a gaveta: o botão do brasão fica sempre à vista */
+  .menu { display: none; }
+  .gaveta__botao,
+  .gaveta__botao.oculto {
+    top: 0.8rem;
+    left: 0.8rem;
+    width: 3rem;
+    height: 3rem;
+    opacity: 1 !important;
+    translate: 0 0 !important;
+    pointer-events: auto !important;
+  }
+  .gaveta__botao::after {
+    content: "Menu";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    translate: -50% 0.15rem;
+    font-family: var(--fonte-titulo);
+    font-size: 0.55rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--purpura);
+    text-shadow: 0 0 0.4rem #f8f0e0, 0 0 0.4rem #f8f0e0;
+  }
+
+  /* botão do Panteão logo abaixo do topo */
+  .panteao { margin-top: 0.6rem; }
+
+  /* coluna de texto e molduras */
+  .ano { --coluna: 100%; }
+  .ano__texto { padding-inline: 1.15rem; }
+  .quadro { width: calc(100% - 3.2rem); margin-top: 1.5rem; }
+  .ano__titulo { font-size: clamp(1.35rem, 6vw, 1.7rem); }
+  .ano + .ano::before { margin: 2rem 0; }
+  .conteudo-texto,
+  .pagina .conteudo { padding-inline: 0; }
+
+  /* texto justificado em tela estreita abre buracos: alinha à esquerda */
+  .ano__texto p,
+  .faq__resposta p,
+  .conteudo-texto p { text-align: left; hyphens: auto; }
+
+  /* janela do Panteão */
+  .panteao__janela { padding: 0.5rem; }
+  .panteao__caixa { padding: 1.1rem 0.8rem 1.4rem; max-height: 96dvh; }
+  .panteao__fechar { margin: -0.4rem -0.4rem 0 0; }
+  .pt-fileira { gap: 0.8rem 0.6rem; }
+
+  /* listas e cartões */
+  .faq__item summary { padding: 0.85rem 2.6rem 0.85rem 0.9rem; font-size: 0.9rem; }
+  .faq__resposta { padding: 0.1rem 0.9rem 1rem; }
+  .gens summary { padding: 0.85rem 2.6rem 0.85rem 0.9rem; }
+  .gens__corpo { padding: 0.2rem 0.9rem 1rem; }
+  .item { padding-left: 0.8rem; }
+  .indice a { padding: 0.3rem 0.7rem; }
+
+  /* deuses disponíveis: nomes centralizados e em colunas iguais */
+  .faq__deuses {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(8.6rem, 1fr));
+    justify-content: center;
+  }
+  .faq__deuses li { text-align: center; }
+
+  /* rodapé */
+  .rodape { padding-inline: 1rem; }
+}
+
+/* Lista de deuses no Início: em qualquer tela, centralizada */
+.faq__deuses { justify-content: center; }
+.faq__deuses li { text-align: center; }
+
+@media (min-width: 901px) {
+  .faq__deuses {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(8.8rem, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .faq__deuses { grid-template-columns: repeat(2, 1fr); }
+  .topo { min-height: 12rem; }
+}
+
+/* Árvore de habilidades no celular: uma coluna só (Passivas ou Ativas, escolhidas nas abas) */
+@media (max-width: 760px) {
+  .arvore__grade {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.3rem;
+    container-type: inline-size;
+  }
+  .arvore__servico,
+  .arvore__vazio,
+  .arvore__coluna { display: none; }
+
+  .arvore__celula {
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem 0.4rem;
+    padding-top: 1.9rem;
+  }
+  .arvore__celula::before {
+    content: attr(data-servico);
+    position: absolute;
+    top: 0;
+    left: 50%;
+    translate: -50% 0;
+    white-space: nowrap;
+    font-family: var(--fonte-titulo);
+    font-size: 0.62rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--tinta-suave);
+  }
+  .arvore__celula--vazia { display: none !important; }
+
+  .no,
+  .deus[data-estilo="menu"] .no {
+    width: clamp(5.2rem, calc(100cqw / 3 - 1rem), 9rem);
+    min-width: 0;
+    max-width: none;
+    padding-inline: 0.25rem;
+    font-size: 0.66rem;
+    letter-spacing: 0.04em;
+  }
+
+  .arvore__niveis { flex-wrap: wrap; justify-content: center; max-width: 100%; }
+  .arvore__nivel { min-width: 2.9rem; padding: 0.45rem 0.6rem; }
+  .arvore__abas { margin-bottom: 1rem; }
+  .arvore__controle { padding-inline: 0.5rem; }
+
+  .deus > * { padding-inline: 0.2rem; }
+  .deus__aviso { margin-inline: 0.6rem; }
+}
+
+@media (max-width: 760px) {
+  /* as ligações desenhadas para a grade de três colunas não servem na coluna única: os grupos já vêm com o nome do serviço */
+  .arvore__ligacoes { display: none; }
+  .deus[data-estilo="menu"] .arvore__grade .arvore__celula { gap: 0.9rem 0.35rem; }
+}
+
+@media (max-width: 760px) {
+  .arvore__janela p,
+  .deus__texto p,
+  .deus__destaque p { text-align: left; }
+}
+
+/* Janela do Panteão no celular: estandartes em grade de três por linha, sem os pontos entre os nomes */
+@media (max-width: 760px) {
+  .panteao__caixa .pt-grupo .pt-fileira {
+    --vao: 0.6rem;
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 0.6rem;
+    row-gap: 1.1rem;
+  }
+  .pt-fileira li::before { display: none !important; }
+  .pt-fileira img { max-height: 11rem; width: auto; max-width: 100%; margin-inline: auto; }
+  .pt-fileira span { font-size: 0.66rem; letter-spacing: 0.04em; overflow-wrap: anywhere; }
+  .pt-grupo + .pt-grupo,
+  .pt-dupla { margin-top: 1rem; }
+  .pt-dupla { display: block; }
+  .pt-dupla > * + * { margin-top: 1.4rem; }
+  .pt-titulo__louro { width: min(100%, 22rem); }
+}

@@ -154,6 +154,9 @@
       var texto = criar("span", null, serv);
       rot.appendChild(texto);
       var ca = criar("div", "arvore__celula arvore__celula--ativas");
+      /* no celular o nome do serviço vira o título de cada grupo (ver mobile.css) */
+      cp.setAttribute("data-servico", serv);
+      ca.setAttribute("data-servico", serv);
       [
         ["passivas", cp],
         ["ativas", ca],

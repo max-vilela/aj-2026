@@ -121,7 +121,10 @@ async function main() {
       .split('"../imagens/').join('"/assets/imagens/')
       .split("(../imagens/").join("(/assets/imagens/")
       .replace(/<script[^>]*\/files\/theme\/[^>]*><\/script>\s*/g, "")
-      .replace("Rodapé do Weebly (exemplo)", rodape);
+      .replace("<html>", '<html lang="pt-BR">')
+      .replace("Rodapé do Weebly (exemplo)", rodape)
+      .replace('<meta name="viewport" content="width=1280" />', '<meta name="viewport" content="width=device-width, initial-scale=1" />')
+      .replace('<meta name="viewport" content="width=1280">', '<meta name="viewport" content="width=device-width, initial-scale=1">');
     /* ?v=<hash do arquivo> faz o navegador buscar de novo o CSS e os scripts sempre que eles mudam,
        mesmo que a versão antiga ainda esteja guardada (o servidor manda guardar por uma semana) */
     t = t.replace(/\/assets\/(style\.css|site\.js|carregamento\.js|deuses\.js)"/g, (_, arq) =>
