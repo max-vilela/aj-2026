@@ -35,6 +35,12 @@ for (const arq of fs.readdirSync(raiz).filter((f) => f.endsWith(".json"))) {
 
 const dicionario = JSON.parse(fs.readFileSync(path.join(raiz, "dicionario.json"), "utf8"));
 const dados = { acervo, escolhidos, dicionario };
+/* PUBLICO=1: versão online leve. Ícones em folhas de sprites (acervo-publico/) e os escolhidos vêm do próprio site */
+const PUBLICO = process.env.PUBLICO === "1";
+if (PUBLICO) {
+  dados.sprite = JSON.parse(fs.readFileSync(path.join(raiz, "acervo-publico", "mapa.json"), "utf8"));
+  dados.usadosEm = "/assets/deuses/icones/";
+}
 
 const html = `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -66,6 +72,9 @@ const html = `<!DOCTYPE html>
   .cartao { display: grid; gap: 0.15rem; justify-items: center; text-align: center; padding: 0.4rem; background: var(--painel); border: 1px solid var(--borda); border-radius: 0.35rem; }
   .cartao img { width: 100%; max-width: 96px; aspect-ratio: 1; object-fit: cover; border-radius: 0.25rem; cursor: pointer; }
   .cartao b { font-size: 0.78rem; }
+  .sp { display: block; width: var(--tam); aspect-ratio: 1; background-size: calc(var(--tam) * 32) auto; background-position: calc(var(--c) * var(--tam) * -1) calc(var(--r) * var(--tam) * -1); background-repeat: no-repeat; border-radius: 0.25rem; }
+  .ic .sp { width: 100%; background-size: calc(var(--tam) * 32) auto; }
+  ${[0,1,2,3,4,5,6,7].map((n) => ".s" + n + " { background-image: url(s" + n + ".webp); }").join("\n  ")}
   .vazio { padding: 3rem 1rem; text-align: center; color: var(--suave); }
   dialog { width: min(30rem, 92vw); padding: 1.2rem; color: var(--texto); background: var(--painel); border: 1px solid var(--ouro); border-radius: 0.6rem; }
   dialog::backdrop { background: rgb(0 0 0 / 0.7); }
@@ -99,6 +108,7 @@ const html = `<!DOCTYPE html>
 <main id="conteudo"></main>
 <dialog id="detalhe">
   <img id="d-img" alt="">
+  <div id="d-sprite" hidden style="display:flex;justify-content:center;margin-bottom:1rem"></div>
   <p id="d-info" class="info"></p>
   <code id="d-nome"></code>
   <div class="acoes"><button id="d-copiar">Copiar nome</button><button id="d-fechar">Fechar</button></div>
@@ -136,16 +146,32 @@ var DADOS = ${JSON.stringify(dados)};
   }
   function casa(txt, ts) { return ts.every(function (vars) { return vars.some(function (v) { return txt.indexOf(v) >= 0; }); }); }
 
+  var SPRITE = DADOS.sprite || null;
+  /* versão online: o ícone é um recorte da folha de sprites (64 px por ícone) */
+  function recorte(arq, tam) {
+    var s = SPRITE[arq], e = document.createElement("i");
+    e.className = "sp s" + s[0]; e.style.setProperty("--c", s[1]); e.style.setProperty("--r", s[2]);
+    if (tam) e.style.setProperty("--tam", tam + "px");
+    return e;
+  }
   function abrir(src, arq, info) {
-    $("d-img").src = src; $("d-nome").textContent = arq; $("d-info").textContent = info || "";
+    var d = $("d-img");
+    if (SPRITE && SPRITE[arq]) { d.removeAttribute("src"); d.hidden = true; var v = $("d-sprite"); v.innerHTML = ""; v.appendChild(recorte(arq, 224)); v.hidden = false; }
+    else { $("d-sprite").hidden = true; d.hidden = false; d.src = src; }
+    $("d-nome").textContent = arq; $("d-info").textContent = info || "";
     $("detalhe").showModal();
   }
   function botao(arq, pasta, info) {
     var b = document.createElement("button"); b.className = "ic"; b.title = arq;
-    var im = document.createElement("img"); im.loading = "lazy"; im.decoding = "async"; im.alt = arq; im.src = pasta + arq;
-    b.appendChild(im); b.onclick = function () { abrir(pasta + arq, arq, info); };
+    if (SPRITE && SPRITE[arq]) b.appendChild(recorte(arq));
+    else {
+      var im = document.createElement("img"); im.loading = "lazy"; im.decoding = "async"; im.alt = arq; im.src = pasta + arq;
+      b.appendChild(im);
+    }
+    b.onclick = function () { abrir(pasta + arq, arq, info); };
     return b;
   }
+  var urlUsado = function (arq) { return DADOS.usadosEm ? DADOS.usadosEm + arq.replace(/\\.[a-z]+$/i, ".webp") : "icones/" + arq; };
 
   function desenhar() {
     var alvo = $("conteudo"); alvo.innerHTML = "";
@@ -182,8 +208,8 @@ var DADOS = ${JSON.stringify(dados)};
       var g = document.createElement("div"); g.className = "grade";
       porDeus[n].forEach(function (e) {
         var c = document.createElement("div"); c.className = "cartao";
-        var im = document.createElement("img"); im.loading = "lazy"; im.src = "icones/" + e[3]; im.alt = e[1];
-        im.onclick = function () { abrir("icones/" + e[3], e[3], n + " · " + e[1] + " (" + e[2] + ")"); };
+        var im = document.createElement("img"); im.loading = "lazy"; im.src = urlUsado(e[3]); im.alt = e[1];
+        im.onclick = function () { abrir(urlUsado(e[3]), e[3], n + " · " + e[1] + " (" + e[2] + ")"); };
         var b = document.createElement("b"); b.textContent = e[1];
         var r = document.createElement("span"); r.className = "rotulo"; r.textContent = e[2];
         c.appendChild(im); c.appendChild(b); c.appendChild(r); g.appendChild(c);
@@ -222,5 +248,6 @@ var DADOS = ${JSON.stringify(dados)};
 </body>
 </html>
 `;
-fs.writeFileSync(path.join(raiz, "acervo.html"), html, "utf8");
+if (PUBLICO) fs.writeFileSync(path.join(raiz, "acervo-publico", "index.html"), html, "utf8");
+else fs.writeFileSync(path.join(raiz, "acervo.html"), html, "utf8");
 console.log("acervo.html: " + acervo.length + " ícones no acervo, " + escolhidos.length + " em uso, " + Math.round(html.length / 1024) + " KB");
