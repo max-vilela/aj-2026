@@ -3108,6 +3108,48 @@ body {
   color: var(--purpura);
 }
 
+.indice {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 0.7rem;
+  margin: 0.2rem 0 1.8rem;
+}
+
+.indice a {
+  padding: 0.3rem 0.9rem;
+  font-family: var(--fonte-titulo);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--purpura);
+  background: rgb(255 250 238 / 0.7);
+  border: 1px solid var(--ouro);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.indice a:hover,
+.indice a:focus-visible {
+  color: #f6ead0;
+  background: var(--purpura);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+#wsite-content .indice a {
+  font-family: var(--fonte-titulo) !important;
+  font-size: 0.72rem !important;
+}
+
 .faq__resposta .habilidade {
   margin: 0 0 0.7em;
 }

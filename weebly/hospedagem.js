@@ -27,7 +27,7 @@ const TITULOS = {
 
 /* o textinho de cada página no cartão de pré-visualização do link */
 const DESCRICOES = {
-  home: "RPG de fã de Percy Jackson na Duodécima Legião Fulminata. Atravesse os portões de Nova Roma e viva a Renascença do Acampamento Júpiter.",
+  home: "Atravesse os portões de Nova Roma e viva a Renascença do Acampamento Júpiter.",
   inicio: "Tudo o que você precisa saber antes de entrar: o que é o projeto, o que muda em relação ao Acampamento Meio-Sangue, os cargos e os deuses disponíveis.",
   trama: "A história recente da Duodécima Legião e o ponto de partida da campanha: a nova geração de legionários e a promessa de uma nova era.",
   ambientacao: "Nova Roma e o Acampamento Júpiter em 2026: um período de prosperidade, abundância e ambições crescentes.",
