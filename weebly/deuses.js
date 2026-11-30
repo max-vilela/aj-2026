@@ -359,10 +359,7 @@
               var xa = ra.right - caixa.left,
                 xb = rb.left - caixa.left;
               svg.appendChild(
-                linhaSvg(
-                  "M" + xa + " " + meioY + " H" + xb,
-                  "arvore__linha arvore__linha--irmas" + apagada + (apagada ? "" : " arvore__linha--obtida"),
-                ),
+                linhaSvg("M" + xa + " " + meioY + " H" + xb, "arvore__linha arvore__linha--irmas" + apagada),
               );
               /* o "+" no meio da ligação: as duas passivas do serviço são obtidas */
               var mx = (xa + xb) / 2;
@@ -401,18 +398,9 @@
                   ? "M" + x1 + " " + y1 + " V" + y2
                   : "M" + x1 + " " + y1 + " V" + (y1 + y2) / 2 + " H" + x2 + " V" + y2;
               var acesa = tipo === "ativas" && acesos.arestas[p.id + ">" + h.id];
-              var obtida = tipo === "passivas" && !apagada;
               svg.appendChild(
-                linhaSvg(
-                  caminho,
-                  "arvore__linha" +
-                    rota +
-                    apagada +
-                    (obtida ? " arvore__linha--obtida" : "") +
-                    (acesa ? " arvore__linha--acesa" : ""),
-                ),
+                linhaSvg(caminho, "arvore__linha" + rota + apagada + (acesa ? " arvore__linha--acesa" : "")),
               );
-              if (acesa) svg.appendChild(linhaSvg(caminho, "arvore__linha arvore__linha--faisca"));
             });
           });
         });
