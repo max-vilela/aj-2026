@@ -2589,24 +2589,20 @@ body {
 /* linha acesa: só a rota das ativas marcadas na árvore */
 .deus .arvore__ligacoes .arvore__linha.arvore__linha--acesa {
   stroke: var(--ouro-claro);
-  stroke-width: 2.6;
+  stroke-width: 3;
   opacity: 1;
-  filter: drop-shadow(0 0 3px rgb(220 193 131 / 0.85));
-}
-.arvore__soma circle {
-  fill: var(--purpura);
-  stroke: var(--ouro-claro);
-  stroke-width: 1.5;
-}
-.arvore__soma text {
-  fill: var(--ouro-claro);
-  font: 700 14px/1 var(--fonte-titulo);
-}
-.arvore__soma--apagada {
-  opacity: 0.3;
 }
 .no--no-caminho .no__icone {
   box-shadow: 0 0 0 2px var(--ouro-claro);
+}
+
+.arvore__moldura {
+  fill: rgb(255 250 238 / 0.35);
+  stroke: var(--ouro);
+  stroke-width: 1.4;
+}
+.arvore__moldura--apagada {
+  opacity: 0.3;
 }
 
 /* páginas de conteúdo */

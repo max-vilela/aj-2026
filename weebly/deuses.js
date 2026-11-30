@@ -332,6 +332,8 @@
       return { arestas: arestas, nos: noscaminho };
     }
 
+    var jaAcesas = null; /* arestas já acesas no desenho anterior: só as novas animam */
+
     function desenhar() {
       var acesos = calcularAcesos();
       var caixa = grade.getBoundingClientRect();
@@ -339,47 +341,82 @@
       svg.setAttribute("height", caixa.height);
       svg.setAttribute("viewBox", "0 0 " + caixa.width + " " + caixa.height);
       svg.textContent = "";
+
+      /* passivas do mesmo serviço (fora trilhas alternativas e de animal): as duas são obtidas, então ficam numa moldura única */
+      var molduras = {};
+      d.passivas.forEach(function (tier, t) {
+        var porAnimal = tier.some(function (h) {
+          return h.alternativa || /\[.+\]/.test(h.nome);
+        });
+        if (tier.length < 2 || porAnimal) return;
+        var rs = tier.map(function (h) {
+          var b = nos[h.id].botao;
+          return b.offsetParent ? b.getBoundingClientRect() : null;
+        });
+        if (
+          rs.some(function (r) {
+            return !r || Math.abs(r.top - rs[0].top) > 4;
+          })
+        )
+          return;
+        var esq =
+          Math.min.apply(
+            null,
+            rs.map(function (r) {
+              return r.left;
+            }),
+          ) - 14;
+        var dir =
+          Math.max.apply(
+            null,
+            rs.map(function (r) {
+              return r.right;
+            }),
+          ) + 14;
+        var topo =
+          Math.min.apply(
+            null,
+            rs.map(function (r) {
+              return r.top;
+            }),
+          ) - 10;
+        var base =
+          Math.max.apply(
+            null,
+            rs.map(function (r) {
+              return r.bottom;
+            }),
+          ) + 8;
+        var m = { x: (esq + dir) / 2 - caixa.left, topo: topo - caixa.top, base: base - caixa.top };
+        molduras[t] = m;
+        tier.forEach(function (h) {
+          molduras[h.id] = m;
+        });
+        var r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+        r.setAttribute("x", esq - caixa.left);
+        r.setAttribute("y", m.topo);
+        r.setAttribute("width", dir - esq);
+        r.setAttribute("height", base - topo);
+        r.setAttribute("rx", 14);
+        r.setAttribute("class", "arvore__moldura" + (t > estado.nivel ? " arvore__moldura--apagada" : ""));
+        svg.appendChild(r);
+      });
+
+      /* ponto de saída (embaixo) e de chegada (em cima) de uma habilidade: o centro da moldura, se ela estiver numa */
+      function saida(id, a) {
+        var m = molduras[id];
+        return m ? { x: m.x, y: m.base } : { x: a.left + a.width / 2 - caixa.left, y: a.bottom - caixa.top };
+      }
+      function chegada(id, f) {
+        var m = molduras[id];
+        return m ? { x: m.x, y: m.topo } : { x: f.left + f.width / 2 - caixa.left, y: f.top - caixa.top };
+      }
+
+      var feitos = {};
+      var novas = [];
       ["passivas", "ativas"].forEach(function (tipo) {
         d[tipo].forEach(function (tier, t) {
           var apagada = t > estado.nivel ? " arvore__linha--apagada" : "";
-
-          var porAnimal = tier.some(function (h) {
-            return h.alternativa || /\[.+\]/.test(h.nome);
-          });
-          if (tipo === "passivas" && tier.length > 1 && !porAnimal) {
-            for (var i = 0; i < tier.length - 1; i++) {
-              var ea = nos[tier[i].id].botao,
-                eb = nos[tier[i + 1].id].botao;
-              if (!ea.offsetParent || !eb.offsetParent) continue;
-              var ra = ea.getBoundingClientRect(),
-                rb = eb.getBoundingClientRect();
-              if (rb.left <= ra.right || Math.abs(ra.top - rb.top) > 4) continue;
-              var ic = ea.querySelector(".no__icone");
-              var meioY = ra.top - caixa.top + (ic ? ic.getBoundingClientRect().height / 2 : 28);
-              var xa = ra.right - caixa.left,
-                xb = rb.left - caixa.left;
-              svg.appendChild(
-                linhaSvg("M" + xa + " " + meioY + " H" + xb, "arvore__linha arvore__linha--irmas" + apagada),
-              );
-              /* o "+" no meio da ligação: as duas passivas do serviço são obtidas */
-              var mx = (xa + xb) / 2;
-              var disco = document.createElementNS("http://www.w3.org/2000/svg", "g");
-              disco.setAttribute("class", "arvore__soma" + (apagada ? " arvore__soma--apagada" : ""));
-              var c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
-              c.setAttribute("cx", mx);
-              c.setAttribute("cy", meioY);
-              c.setAttribute("r", 9);
-              var tx = document.createElementNS("http://www.w3.org/2000/svg", "text");
-              tx.setAttribute("x", mx);
-              tx.setAttribute("y", meioY + 4.5);
-              tx.setAttribute("text-anchor", "middle");
-              tx.textContent = "+";
-              disco.appendChild(c);
-              disco.appendChild(tx);
-              svg.appendChild(disco);
-            }
-          }
-
           tier.forEach(function (h, i) {
             var filho = nos[h.id].botao;
             if (!filho.offsetParent) return;
@@ -388,23 +425,54 @@
             pais(tipo, t, h, i).forEach(function (p) {
               var pai = nos[p.id].botao;
               if (!pai.offsetParent) return;
-              var a = pai.getBoundingClientRect();
-              var x1 = a.left + a.width / 2 - caixa.left;
-              var y1 = a.bottom - caixa.top;
-              var x2 = f.left + f.width / 2 - caixa.left;
-              var y2 = f.top - caixa.top;
+              var a = saida(p.id, pai.getBoundingClientRect());
+              var b = chegada(h.id, f);
               var caminho =
-                Math.abs(x1 - x2) < 2
-                  ? "M" + x1 + " " + y1 + " V" + y2
-                  : "M" + x1 + " " + y1 + " V" + (y1 + y2) / 2 + " H" + x2 + " V" + y2;
-              var acesa = tipo === "ativas" && acesos.arestas[p.id + ">" + h.id];
-              svg.appendChild(
-                linhaSvg(caminho, "arvore__linha" + rota + apagada + (acesa ? " arvore__linha--acesa" : "")),
-              );
+                Math.abs(a.x - b.x) < 2
+                  ? "M" + a.x + " " + a.y + " V" + b.y
+                  : "M" + a.x + " " + a.y + " V" + (a.y + b.y) / 2 + " H" + b.x + " V" + b.y;
+              if (feitos[caminho]) return; /* os dois lados de uma moldura compartilham a mesma linha */
+              feitos[caminho] = true;
+              svg.appendChild(linhaSvg(caminho, "arvore__linha" + rota + apagada));
+              var chave = p.id + ">" + h.id;
+              if (tipo === "ativas" && acesos.arestas[chave])
+                novas.push({ caminho: caminho, chave: chave, t: t });
             });
           });
         });
       });
+
+      /* a rota marcada acende de cima para baixo; ao recarregar a página (ou redimensionar) já nasce acesa */
+      var menor = Math.min.apply(
+        null,
+        novas
+          .map(function (x) {
+            return x.t;
+          })
+          .concat([99]),
+      );
+      var agora = {};
+      novas.forEach(function (x) {
+        agora[x.chave] = true;
+        var l = linhaSvg(x.caminho, "arvore__linha arvore__linha--acesa");
+        svg.appendChild(l);
+        if (ANIMA && jaAcesas && !jaAcesas[x.chave] && l.getTotalLength) {
+          var comp = l.getTotalLength();
+          l.animate(
+            [
+              { strokeDasharray: comp, strokeDashoffset: comp },
+              { strokeDasharray: comp, strokeDashoffset: 0 },
+            ],
+            {
+              duration: 420,
+              delay: (x.t - menor) * 380,
+              easing: SUAVE,
+              fill: "backwards",
+            },
+          );
+        }
+      });
+      jaAcesas = agora;
     }
 
     function selecionar(id) {
