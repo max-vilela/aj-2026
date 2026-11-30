@@ -142,17 +142,24 @@
       criar("span", "arvore__vazio"),
       criar("h4", "arvore__coluna arvore__coluna--ativas", "Habilidades ativas"),
     ];
+    var porAnimal = function (tier) {
+      return tier.some(function (h) {
+        return h.alternativa || /\[.+\]/.test(h.nome);
+      });
+    };
     var comPar = d.passivas.some(function (tier) {
-      return (
-        tier.length > 1 &&
-        !tier.some(function (h) {
-          return h.alternativa || /\[.+\]/.test(h.nome);
-        })
-      );
+      return tier.length > 1 && !porAnimal(tier);
     });
     if (comPar)
       topo[0].appendChild(
-        criar("span", "arvore__nota", d.notaPassivas || "todas as passivas do serviço são obtidas"),
+        criar(
+          "span",
+          "arvore__nota",
+          d.notaPassivas ||
+            (d.passivas.some(porAnimal)
+              ? "as do serviço são obtidas, exceto as de animal"
+              : "todas as passivas do serviço são obtidas"),
+        ),
       );
     if (d.notaAtivas !== "")
       topo[2].appendChild(criar("span", "arvore__nota", d.notaAtivas || "1 por serviço, de qualquer trilha"));
@@ -325,21 +332,32 @@
     function calcularAcesos() {
       var arestas = {};
       var noscaminho = {};
-      function subir(id) {
+      var etiqueta = function (nome) {
+        var m = String(nome).match(/\[(.+?)\]/);
+        return m ? m[1].toLowerCase() : "";
+      };
+      /* quem escolheu um animal (ex.: Ferônia) segue só a trilha dele */
+      function subir(id, animal) {
         var n = nos[id];
         if (!n || noscaminho[id]) return;
         noscaminho[id] = true;
+        var meu = etiqueta(n.dado.nome) || animal;
         var ps = pais("ativas", n.servico, n.dado, (d.ativas[n.servico] || []).indexOf(n.dado));
         var marcados = ps.filter(function (p) {
           return estado.marcadas.has(p.id);
         });
-        (marcados.length ? marcados : ps).forEach(function (p) {
+        var doAnimal = meu
+          ? ps.filter(function (p) {
+              return etiqueta(p.nome) === meu;
+            })
+          : [];
+        (marcados.length ? marcados : doAnimal.length ? doAnimal : ps).forEach(function (p) {
           arestas[p.id + ">" + id] = true;
-          subir(p.id);
+          subir(p.id, meu);
         });
       }
       estado.marcadas.forEach(function (id) {
-        if (nos[id] && nos[id].tipo === "ativas") subir(id);
+        if (nos[id] && nos[id].tipo === "ativas") subir(id, "");
       });
       return { arestas: arestas, nos: noscaminho };
     }
