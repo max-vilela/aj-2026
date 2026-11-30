@@ -2602,6 +2602,13 @@ body {
   opacity: 1;
 }
 
+.no--fechado {
+  display: none;
+}
+.arvore__controle--animal {
+  margin-top: 0.7rem;
+}
+
 /* páginas de conteúdo */
 .conteudo-texto {
   width: min(var(--coluna, 36rem), 100%);

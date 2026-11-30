@@ -711,3 +711,7 @@
   stroke-linecap: butt;
   opacity: 1;
 }
+
+/* trilha fechada: outro animal que não o escolhido no Guardião Feérico */
+.no--fechado { display: none; }
+.arvore__controle--animal { margin-top: 0.7rem; }

@@ -45,6 +45,7 @@
     var estado = {
       nivel: typeof salvo.nivel === "number" ? Math.min(salvo.nivel, ultimo) : ultimo,
       marcadas: new Set(salvo.marcadas || []),
+      animal: salvo.animal || "",
       selecionada: null,
       vista: "passivas",
     };
@@ -121,6 +122,42 @@
     });
     controle.appendChild(grupo);
     arvore.appendChild(controle);
+
+    /* deuses com companheiro animal (Ferônia): o Guardião Feérico define a trilha, as dos outros animais ficam fechadas */
+    var etiquetaAnimal = function (nome) {
+      var m = String(nome).match(/\[(.+?)\]/);
+      return m ? m[1].toLowerCase() : "";
+    };
+    var animais = [];
+    ["passivas", "ativas"].forEach(function (m) {
+      d[m].forEach(function (tier) {
+        tier.forEach(function (h) {
+          var a = etiquetaAnimal(h.nome);
+          if (a && animais.indexOf(a) < 0) animais.push(a);
+        });
+      });
+    });
+    if (animais.indexOf(estado.animal) < 0) estado.animal = "";
+    var botoesAnimal = [];
+    if (animais.length) {
+      var ctlAnimal = criar("div", "arvore__controle arvore__controle--animal");
+      ctlAnimal.appendChild(criar("span", "arvore__rotulo", "Companheiro (Guardião Feérico)"));
+      var grupoAnimal = criar("div", "arvore__niveis");
+      grupoAnimal.setAttribute("role", "group");
+      animais.forEach(function (a) {
+        var b = criar("button", "arvore__nivel", a.charAt(0).toUpperCase() + a.slice(1));
+        b.type = "button";
+        b.dataset.animal = a;
+        b.addEventListener("click", function () {
+          estado.animal = estado.animal === a ? "" : a;
+          atualizar();
+        });
+        botoesAnimal.push(b);
+        grupoAnimal.appendChild(b);
+      });
+      ctlAnimal.appendChild(grupoAnimal);
+      arvore.appendChild(ctlAnimal);
+    }
 
     var abas = criar("div", "arvore__abas");
     ["passivas", "ativas"].forEach(function (v) {
@@ -564,6 +601,16 @@
         b.classList.toggle("arvore__aba--ativa", b.dataset.vista === estado.vista);
         b.setAttribute("aria-pressed", b.dataset.vista === estado.vista ? "true" : "false");
       });
+      botoesAnimal.forEach(function (b) {
+        b.classList.toggle("arvore__nivel--ativo", b.dataset.animal === estado.animal);
+        b.setAttribute("aria-pressed", b.dataset.animal === estado.animal ? "true" : "false");
+      });
+      Object.keys(nos).forEach(function (id) {
+        var tag = etiquetaAnimal(nos[id].dado.nome);
+        var fechado = !!(estado.animal && tag && tag !== estado.animal);
+        nos[id].botao.classList.toggle("no--fechado", fechado);
+        if (fechado) estado.marcadas["delete"](id);
+      });
       var acesos = calcularAcesos();
       Object.keys(nos).forEach(function (id) {
         var n = nos[id];
@@ -581,7 +628,7 @@
           d.servicos[n.servico];
       });
       desenharDetalhe();
-      guardar(CHAVE, { nivel: estado.nivel, marcadas: Array.from(estado.marcadas) });
+      guardar(CHAVE, { nivel: estado.nivel, marcadas: Array.from(estado.marcadas), animal: estado.animal });
       desenhar();
     }
 
