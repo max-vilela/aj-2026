@@ -141,7 +141,7 @@
     var botoesAnimal = [];
     if (animais.length) {
       var ctlAnimal = criar("div", "arvore__controle arvore__controle--animal");
-      ctlAnimal.appendChild(criar("span", "arvore__rotulo", "Companheiro (Guardião Feérico)"));
+      ctlAnimal.appendChild(criar("span", "arvore__rotulo", "Guardião Feérico"));
       var grupoAnimal = criar("div", "arvore__niveis");
       grupoAnimal.setAttribute("role", "group");
       animais.forEach(function (a) {
