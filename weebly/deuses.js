@@ -309,7 +309,31 @@
       return l;
     }
 
+    /* o que está "aceso": a rota de cada ativa marcada, da raiz até ela (arestas "pai>filho" e nós) */
+    function calcularAcesos() {
+      var arestas = {};
+      var noscaminho = {};
+      function subir(id) {
+        var n = nos[id];
+        if (!n || noscaminho[id]) return;
+        noscaminho[id] = true;
+        var ps = pais("ativas", n.servico, n.dado, (d.ativas[n.servico] || []).indexOf(n.dado));
+        var marcados = ps.filter(function (p) {
+          return estado.marcadas.has(p.id);
+        });
+        (marcados.length ? marcados : ps).forEach(function (p) {
+          arestas[p.id + ">" + id] = true;
+          subir(p.id);
+        });
+      }
+      estado.marcadas.forEach(function (id) {
+        if (nos[id] && nos[id].tipo === "ativas") subir(id);
+      });
+      return { arestas: arestas, nos: noscaminho };
+    }
+
     function desenhar() {
+      var acesos = calcularAcesos();
       var caixa = grade.getBoundingClientRect();
       svg.setAttribute("width", caixa.width);
       svg.setAttribute("height", caixa.height);
@@ -329,14 +353,33 @@
               if (!ea.offsetParent || !eb.offsetParent) continue;
               var ra = ea.getBoundingClientRect(),
                 rb = eb.getBoundingClientRect();
+              if (rb.left <= ra.right || Math.abs(ra.top - rb.top) > 4) continue;
               var ic = ea.querySelector(".no__icone");
               var meioY = ra.top - caixa.top + (ic ? ic.getBoundingClientRect().height / 2 : 28);
+              var xa = ra.right - caixa.left,
+                xb = rb.left - caixa.left;
               svg.appendChild(
                 linhaSvg(
-                  "M" + (ra.right - caixa.left) + " " + meioY + " H" + (rb.left - caixa.left),
-                  "arvore__linha arvore__linha--irmas" + apagada,
+                  "M" + xa + " " + meioY + " H" + xb,
+                  "arvore__linha arvore__linha--irmas" + apagada + (apagada ? "" : " arvore__linha--obtida"),
                 ),
               );
+              /* o "+" no meio da ligação: as duas passivas do serviço são obtidas */
+              var mx = (xa + xb) / 2;
+              var disco = document.createElementNS("http://www.w3.org/2000/svg", "g");
+              disco.setAttribute("class", "arvore__soma" + (apagada ? " arvore__soma--apagada" : ""));
+              var c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+              c.setAttribute("cx", mx);
+              c.setAttribute("cy", meioY);
+              c.setAttribute("r", 9);
+              var tx = document.createElementNS("http://www.w3.org/2000/svg", "text");
+              tx.setAttribute("x", mx);
+              tx.setAttribute("y", meioY + 4.5);
+              tx.setAttribute("text-anchor", "middle");
+              tx.textContent = "+";
+              disco.appendChild(c);
+              disco.appendChild(tx);
+              svg.appendChild(disco);
             }
           }
 
@@ -357,7 +400,19 @@
                 Math.abs(x1 - x2) < 2
                   ? "M" + x1 + " " + y1 + " V" + y2
                   : "M" + x1 + " " + y1 + " V" + (y1 + y2) / 2 + " H" + x2 + " V" + y2;
-              svg.appendChild(linhaSvg(caminho, "arvore__linha" + rota + apagada));
+              var acesa = tipo === "ativas" && acesos.arestas[p.id + ">" + h.id];
+              var obtida = tipo === "passivas" && !apagada;
+              svg.appendChild(
+                linhaSvg(
+                  caminho,
+                  "arvore__linha" +
+                    rota +
+                    apagada +
+                    (obtida ? " arvore__linha--obtida" : "") +
+                    (acesa ? " arvore__linha--acesa" : ""),
+                ),
+              );
+              if (acesa) svg.appendChild(linhaSvg(caminho, "arvore__linha arvore__linha--faisca"));
             });
           });
         });
@@ -420,10 +475,20 @@
         }
         b.addEventListener("click", function () {
           if (estado.marcadas.has(h.id)) estado.marcadas["delete"](h.id);
-          else estado.marcadas.add(h.id);
+          else {
+            /* só se adquire 1 ativa por serviço: marcar outra troca a anterior */
+            (d.ativas[n.servico] || []).forEach(function (o) {
+              estado.marcadas["delete"](o.id);
+            });
+            estado.marcadas.add(h.id);
+          }
           atualizar();
         });
         rodape.appendChild(b);
+        if (liberada && (d.ativas[n.servico] || []).length > 1)
+          rodape.appendChild(
+            criar("span", "detalhe__aviso", "Só 1 ativa por serviço: marcar esta troca a outra."),
+          );
         if (!liberada)
           rodape.appendChild(criar("span", "detalhe__aviso", "Libera em: " + d.servicos[n.servico]));
       } else {
@@ -431,12 +496,33 @@
           criar(
             "span",
             "detalhe__aviso",
-            liberada ? "Já liberada com esses anos de serviço." : "Libera em: " + d.servicos[n.servico],
+            (liberada ? "Já liberada com esses anos de serviço." : "Libera em: " + d.servicos[n.servico]) +
+              (irmasObtidas(h, n) ? " Obtida junto com " + irmasObtidas(h, n) + "." : ""),
           ),
         );
       }
       detalhe.appendChild(rodape);
       if (estavaFechada) abrirAnimado();
+    }
+
+    /* duas ou mais passivas no mesmo serviço (fora as trilhas alternativas e as de animal) são todas obtidas */
+    function irmasObtidas(h, n) {
+      var tier = d.passivas[n.servico] || [];
+      if (
+        tier.length < 2 ||
+        tier.some(function (x) {
+          return x.alternativa || /\[.+\]/.test(x.nome);
+        })
+      )
+        return "";
+      return tier
+        .filter(function (x) {
+          return x !== h;
+        })
+        .map(function (x) {
+          return x.nome;
+        })
+        .join(" e ");
     }
 
     function atualizar() {
@@ -450,6 +536,7 @@
         b.classList.toggle("arvore__aba--ativa", b.dataset.vista === estado.vista);
         b.setAttribute("aria-pressed", b.dataset.vista === estado.vista ? "true" : "false");
       });
+      var acesos = calcularAcesos();
       Object.keys(nos).forEach(function (id) {
         var n = nos[id];
         var liberada = n.servico <= estado.nivel;
@@ -457,6 +544,7 @@
         n.botao.classList.toggle("no--liberado", liberada && n.tipo === "passivas");
         n.botao.classList.toggle("no--marcado", estado.marcadas.has(id));
         n.botao.classList.toggle("no--selecionado", id === estado.selecionada);
+        n.botao.classList.toggle("no--no-caminho", !!acesos.nos[id] && !estado.marcadas.has(id));
         n.botao.setAttribute("aria-pressed", id === estado.selecionada ? "true" : "false");
         n.botao.title =
           n.dado.nome.replace(/\s*\[(.+?)\]/, " ($1)") +
