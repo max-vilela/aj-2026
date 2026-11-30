@@ -696,14 +696,18 @@
 .arvore__servico { font-size: 0.64rem; letter-spacing: 0.1em; }
 .arvore__servico::before, .arvore__servico::after { width: 0.32rem; height: 0.32rem; }
 
-/* ---------- Linha acesa: só a rota das ativas marcadas na árvore (acende de cima para baixo) ---------- */
+/* ---------- Ativas: fio pontilhado; a rota marcada vira linha reta (acende de cima para baixo) ---------- */
+.deus .arvore__ligacoes .arvore__linha.arvore__linha--pontos {
+  stroke: var(--ouro);
+  stroke-width: 2.4;
+  stroke-dasharray: 0.1 6.5;
+  stroke-linecap: round;
+  opacity: 0.8;
+}
 .deus .arvore__ligacoes .arvore__linha.arvore__linha--acesa {
-  stroke: var(--ouro-claro);
-  stroke-width: 3;
+  stroke: var(--purpura);
+  stroke-width: 2.6;
+  stroke-dasharray: none;
+  stroke-linecap: butt;
   opacity: 1;
 }
-.no--no-caminho .no__icone { box-shadow: 0 0 0 2px var(--ouro-claro); }
-
-/* moldura única das passivas do mesmo serviço (as duas são obtidas) */
-.arvore__moldura { fill: rgb(255 250 238 / 0.35); stroke: var(--ouro); stroke-width: 1.4; }
-.arvore__moldura--apagada { opacity: 0.3; }

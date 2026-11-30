@@ -142,6 +142,18 @@
       criar("span", "arvore__vazio"),
       criar("h4", "arvore__coluna arvore__coluna--ativas", "Habilidades ativas"),
     ];
+    var comPar = d.passivas.some(function (tier) {
+      return (
+        tier.length > 1 &&
+        !tier.some(function (h) {
+          return h.alternativa || /\[.+\]/.test(h.nome);
+        })
+      );
+    });
+    if (comPar)
+      topo[0].appendChild(
+        criar("span", "arvore__nota", d.notaPassivas || "todas as passivas do serviço são obtidas"),
+      );
     if (d.notaAtivas !== "")
       topo[2].appendChild(criar("span", "arvore__nota", d.notaAtivas || "1 por serviço, de qualquer trilha"));
     topo.forEach(function (e) {
@@ -342,65 +354,7 @@
       svg.setAttribute("viewBox", "0 0 " + caixa.width + " " + caixa.height);
       svg.textContent = "";
 
-      /* passivas do mesmo serviço (fora trilhas alternativas e de animal): as duas são obtidas, então ficam numa moldura única */
       var molduras = {};
-      d.passivas.forEach(function (tier, t) {
-        var porAnimal = tier.some(function (h) {
-          return h.alternativa || /\[.+\]/.test(h.nome);
-        });
-        if (tier.length < 2 || porAnimal) return;
-        var rs = tier.map(function (h) {
-          var b = nos[h.id].botao;
-          return b.offsetParent ? b.getBoundingClientRect() : null;
-        });
-        if (
-          rs.some(function (r) {
-            return !r || Math.abs(r.top - rs[0].top) > 4;
-          })
-        )
-          return;
-        var esq =
-          Math.min.apply(
-            null,
-            rs.map(function (r) {
-              return r.left;
-            }),
-          ) - 14;
-        var dir =
-          Math.max.apply(
-            null,
-            rs.map(function (r) {
-              return r.right;
-            }),
-          ) + 14;
-        var topo =
-          Math.min.apply(
-            null,
-            rs.map(function (r) {
-              return r.top;
-            }),
-          ) - 10;
-        var base =
-          Math.max.apply(
-            null,
-            rs.map(function (r) {
-              return r.bottom;
-            }),
-          ) + 8;
-        var m = { x: (esq + dir) / 2 - caixa.left, topo: topo - caixa.top, base: base - caixa.top };
-        molduras[t] = m;
-        tier.forEach(function (h) {
-          molduras[h.id] = m;
-        });
-        var r = document.createElementNS("http://www.w3.org/2000/svg", "rect");
-        r.setAttribute("x", esq - caixa.left);
-        r.setAttribute("y", m.topo);
-        r.setAttribute("width", dir - esq);
-        r.setAttribute("height", base - topo);
-        r.setAttribute("rx", 14);
-        r.setAttribute("class", "arvore__moldura" + (t > estado.nivel ? " arvore__moldura--apagada" : ""));
-        svg.appendChild(r);
-      });
 
       /* ponto de saída (embaixo) e de chegada (em cima) de uma habilidade: o centro da moldura, se ela estiver numa */
       function saida(id, a) {
@@ -421,7 +375,7 @@
             var filho = nos[h.id].botao;
             if (!filho.offsetParent) return;
             var f = filho.getBoundingClientRect();
-            var rota = tipo === "ativas" ? " arvore__linha--rota" : "";
+            var rota = tipo === "ativas" ? " arvore__linha--rota arvore__linha--pontos" : "";
             pais(tipo, t, h, i).forEach(function (p) {
               var pai = nos[p.id].botao;
               if (!pai.offsetParent) return;

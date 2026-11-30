@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelos de árvore</title>
+<style>
+  :root { --ouro:#b0873a; --ouro-claro:#dcc183; --purpura:#4a1a57; --papel:#f6efdf; --tinta:#3a2a2a; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--papel); color:var(--tinta); font-family: Georgia, serif; padding:1.5rem 1rem 4rem; }
+  h1 { text-align:center; color:var(--purpura); letter-spacing:.08em; font-weight:600; margin:.2rem 0 .3rem; }
+  .sub { text-align:center; font-style:italic; opacity:.75; margin:0 0 2rem; }
+  .modelos { display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap:1.5rem; max-width:1300px; margin:0 auto; }
+  .modelo { background:#fffaf0; border:1px solid var(--ouro-claro); border-radius:10px; padding:1rem 1rem 1.4rem; }
+  .modelo h2 { margin:0; color:var(--purpura); font-size:1.15rem; letter-spacing:.06em; }
+  .modelo p.d { margin:.3rem 0 1rem; font-size:.85rem; line-height:1.4; opacity:.85; min-height:3.6rem; }
+  .dica { font-size:.72rem; text-align:center; opacity:.6; margin:.2rem 0 .8rem; font-style:italic; }
+
+  .arv { position:relative; display:grid; grid-template-columns: minmax(0,1fr) 3.3rem minmax(0,1fr); align-items:center; row-gap:2.2rem; margin-top:1.6rem; }
+  .arv svg { position:absolute; inset:0; pointer-events:none; overflow:visible; }
+  .cel { position:relative; z-index:2; display:flex; justify-content:center; gap:.3rem; min-height:3.4rem; }
+  .serv { z-index:2; text-align:center; letter-spacing:.06em; text-transform:uppercase; color:var(--ouro); position:relative; }
+  .serv span { display:inline-block; padding:.15rem .3rem; font-size:.5rem; border-radius:99px; transition:.3s; }
+  .no { all:unset; cursor:pointer; text-align:center; width:4.1rem; font-size:.54rem; letter-spacing:.06em; text-transform:uppercase; font-weight:700; color:var(--purpura); position:relative; }
+  .no .ic { display:block; width:3.1rem; height:3.1rem; margin:0 auto .25rem; border-radius:50%; padding:2px; background:linear-gradient(60deg,#dcc183,#b0873a,#6e2a80,#4a1a57,#b0873a); transition:.3s; }
+  .no img { width:100%; height:100%; border-radius:50%; object-fit:cover; display:block; }
+  .no:hover .ic { transform:scale(1.06); }
+  .lin { fill:none; stroke-linejoin:round; }
+
+  /* ---------- A: selos ---------- */
+  .A .lin { stroke:var(--ouro); stroke-width:1.6; opacity:.55; transition:.3s; }
+  .A .lin.on { stroke:var(--purpura); stroke-width:3; opacity:1; }
+  .A .no.rota .ic { box-shadow:0 0 0 3px #fffaf0, 0 0 0 5px var(--ouro); }
+  .A .no.marcada .ic { box-shadow:0 0 0 3px #fffaf0, 0 0 0 5.5px var(--purpura); }
+  .A .no.marcada::after { content:"★"; position:absolute; top:-.4rem; right:.1rem; width:1.2rem; height:1.2rem; border-radius:50%; background:var(--ouro-claro); border:1px solid var(--ouro); color:var(--purpura); font-size:.7rem; display:grid; place-items:center; }
+  .A .par::after { content:"ambas obtidas"; position:absolute; left:50%; transform:translateX(-50%); bottom:-1.25rem; font-size:.58rem; font-style:italic; letter-spacing:.08em; color:var(--ouro); white-space:nowrap; }
+  .A .par { position:relative; }
+
+  /* ---------- B: fio de contas ---------- */
+  .B .lin { stroke:var(--ouro); stroke-width:2.4; stroke-dasharray:.1 6.5; stroke-linecap:round; opacity:.8; transition:.3s; }
+  .B .lin.on { stroke:var(--purpura); stroke-dasharray:none; stroke-width:2.6; opacity:1; }
+  .B .conta { fill:var(--purpura); stroke:var(--ouro-claro); stroke-width:1.5; }
+  .B .no.marcada .ic { box-shadow:0 0 0 3px #fffaf0, 0 0 0 5px var(--purpura); }
+  .B .losango { fill:var(--ouro-claro); stroke:var(--ouro); stroke-width:1.2; }
+
+  /* ---------- C: faixa do serviço ---------- */
+  .C .lin { stroke:var(--ouro); stroke-width:1.6; opacity:.5; }
+  .C .faixa { position:absolute; left:-.6rem; right:-.6rem; border-radius:99px; background:linear-gradient(90deg, transparent, rgba(110,42,128,.14) 18%, rgba(176,135,58,.2) 50%, rgba(110,42,128,.14) 82%, transparent); opacity:0; transition:opacity .35s; z-index:0; }
+  .C .faixa.on { opacity:1; }
+  .C .serv span.on { background:var(--purpura); color:var(--ouro-claro); }
+  .C .no.marcada .ic { box-shadow:0 0 0 3px #fffaf0, 0 0 0 5px var(--purpura); }
+  .C .par::before { content:"ambas"; position:absolute; left:50%; transform:translateX(-50%); top:-1.35rem; font-size:.56rem; letter-spacing:.2em; text-transform:uppercase; color:var(--ouro); white-space:nowrap; }
+  .C .par { position:relative; }
+  .C .no.rota .ic { box-shadow:0 0 0 3px #fffaf0, 0 0 0 4.5px var(--ouro-claro); }
+</style>
+</head>
+<body>
+<h1>Como mostrar a rota marcada?</h1>
+<p class="sub">Três modelos. Em cada um, clique numa habilidade ativa (coluna da direita) para marcá-la.</p>
+<div class="modelos">
+  <section class="modelo"><h2>A · Selos</h2><p class="d">Sem moldura. As linhas da rota marcada ficam mais grossas e escuras (só intensidade), os ícones do caminho ganham um anel dourado e as duas passivas em par levam a legenda “ambas obtidas”.</p><div class="dica">clique numa ativa</div><div class="arv A" data-m="A"></div></section>
+  <section class="modelo"><h2>B · Fio de contas</h2><p class="d">As linhas viram um fio pontilhado (apagado). Ao marcar, a rota vira fio contínuo roxo com contas nos cantos. As duas passivas descem juntas para uma só linha, com um losango no encontro.</p><div class="dica">clique numa ativa</div><div class="arv B" data-m="B"></div></section>
+  <section class="modelo"><h2>C · Faixa do serviço</h2><p class="d">As linhas não mudam. A rota marcada acende pelas faixas: cada serviço do caminho ganha uma faixa suave atrás da linha e a etiqueta do serviço fica cheia. Passivas em par recebem só o rótulo “ambas”.</p><div class="dica">clique numa ativa</div><div class="arv C" data-m="C"></div></section>
+</div>
+
+<script>
+var I = "deuses/icones/marte-";
+var passivas = [
+  [ {id:"p1", n:"Arsenal prático", i:"arsenal-pratico-p.png"}, {id:"p2", n:"Sentido de trincheira", i:"sentido-de-trincheira-p.jpg"} ],
+  [ {id:"p3", n:"Constituição de ferro", i:"constituicao-de-ferro-p.png"} ],
+  [ {id:"p4", n:"Presença de comando", i:"presenca-de-comando-p.jpg"} ],
+  []
+];
+var ativas = [
+  [],
+  [ {id:"a1", n:"Golpe de aríete", i:"golpe-de-ariete-a.jpg"}, {id:"a2", n:"Corte da falange", i:"corte-da-falange-a.png"} ],
+  [ {id:"a3", n:"Crava metal", i:"crava-metal-a.jpg"} ],
+  [ {id:"a4", n:"Duelo de linha", i:"duelo-de-linha-a.jpg"}, {id:"a5", n:"Telumcinese", i:"telumcinese-a.png"} ]
+];
+var SERV = ["Probatio","1º serviço","2º serviço","3º serviço"];
+/* ligações pai > filho */
+var ligas = [["p1","p3"],["p2","p3"],["p3","p4"],["a1","a3"],["a2","a3"],["a3","a4"],["a3","a5"]];
+
+function el(t,c,x){var e=document.createElement(t); if(c)e.className=c; if(x!=null)e.textContent=x; return e;}
+function sv(t,a){var e=document.createElementNS("http://www.w3.org/2000/svg",t); for(var k in a)e.setAttribute(k,a[k]); return e;}
+
+function montar(raiz){
+  var M = raiz.dataset.m, marcada = null, nos = {}, faixas = [], etiquetas = [];
+  var svg = sv("svg",{}); raiz.appendChild(svg);
+  SERV.forEach(function(s,t){
+    var cp = el("div","cel"), cs = el("div","serv"), ca = el("div","cel");
+    var rot = el("span",null,s); cs.appendChild(rot); etiquetas[t]=rot;
+    [[passivas[t],cp],[ativas[t],ca]].forEach(function(par){
+      par[0].forEach(function(h){
+        var b = el("button","no"); b.type="button";
+        var ic = el("span","ic"); var im = new Image(); im.src = I + h.i; ic.appendChild(im); b.appendChild(ic);
+        b.appendChild(document.createTextNode(h.n));
+        nos[h.id] = {h:h, b:b, t:t, ativa: par[1]===ca};
+        if (par[1]===ca) b.addEventListener("click", function(){ marcada = (marcada===h.id) ? null : h.id; atualizar(); });
+        par[1].appendChild(b);
+      });
+    });
+    if (passivas[t].length>1) cp.classList.add("par");
+    raiz.appendChild(cp); raiz.appendChild(cs); raiz.appendChild(ca);
+    if (M==="C"){ var f = el("div","faixa"); raiz.appendChild(f); faixas[t]=f; }
+  });
+
+  function rota(){ var r={n:{},l:{}}; if(!marcada) return r;
+    (function sobe(id){ r.n[id]=1; ligas.forEach(function(p){ if(p[1]===id){ r.l[p.join(">")]=1; sobe(p[0]); } }); })(marcada);
+    return r; }
+
+  function desenhar(){
+    var cx = raiz.getBoundingClientRect(), r = rota();
+    svg.setAttribute("width",cx.width); svg.setAttribute("height",cx.height); svg.textContent="";
+    var vistos={};
+    /* B: duas passivas do mesmo serviço descem juntas: ponto de encontro abaixo do par */
+    function saida(id){ var b=nos[id].b.getBoundingClientRect(); var ic=nos[id].b.firstChild.getBoundingClientRect();
+      return {x:b.left+b.width/2-cx.left, y:b.bottom-cx.top}; }
+    function chegada(id){ var ic=nos[id].b.firstChild.getBoundingClientRect(); return {x:ic.left+ic.width/2-cx.left, y:ic.top-cx.top}; }
+    ligas.forEach(function(p){
+      var a=saida(p[0]), b=chegada(p[1]), on=!!r.l[p.join(">")];
+      var irma = passivas[nos[p[0]].t].length>1 && nos[p[0]].t===0;
+      var caminho;
+      if (M==="B" && irma){
+        /* funil: cada passiva do par desce e encontra o eixo central */
+        var cel = nos[p[0]].b.parentNode.getBoundingClientRect(); var cxm = cel.left+cel.width/2-cx.left;
+        var ym = a.y + 14;
+        caminho = "M"+a.x+" "+a.y+" V"+ym+" H"+cxm+" V"+b.y;
+        if (vistos[caminho]) return; vistos[caminho]=1;
+        var tronco = "M"+cxm+" "+ym+" V"+b.y;
+        if (!vistos[tronco]){ vistos[tronco]=1; svg.appendChild(sv("path",{d:tronco,"class":"lin"+(on?" on":"")})); svg.appendChild(sv("path",{d:"M"+(a.x)+" "+ym+" H"+cxm,"class":"lin"})); }
+        svg.appendChild(sv("path",{d:"M"+a.x+" "+a.y+" V"+ym+" H"+cxm,"class":"lin"+(on?" on":"")}));
+        if (p[0]==="p1"){ var lo=sv("rect",{x:cxm-4.5,y:ym-4.5,width:9,height:9,transform:"rotate(45 "+cxm+" "+ym+")","class":"losango"}); svg.appendChild(lo); }
+        return;
+      }
+      caminho = Math.abs(a.x-b.x)<2 ? "M"+a.x+" "+a.y+" V"+b.y : "M"+a.x+" "+a.y+" V"+(a.y+b.y)/2+" H"+b.x+" V"+b.y;
+      svg.appendChild(sv("path",{d:caminho,"class":"lin"+(on?" on":"")}));
+      if (M==="B" && on){
+        [[a.x,a.y],[b.x,(a.y+b.y)/2>b.y?b.y:(a.y+b.y)/2]].forEach(function(c){});
+        svg.appendChild(sv("circle",{cx:b.x,cy:(a.y+b.y)/2,r:3.2,"class":"conta"}));
+      }
+    });
+    if (M==="C"){
+      var tiers={}; Object.keys(r.n).forEach(function(id){tiers[nos[id].t]=1;});
+      SERV.forEach(function(s,t){
+        var c = nos[(ativas[t][0]||passivas[t][0]).id].b.parentNode.getBoundingClientRect();
+        var f=faixas[t]; f.style.top=(c.top-cx.top-6)+"px"; f.style.height=(c.height+12)+"px";
+        f.classList.toggle("on",!!tiers[t]); etiquetas[t].classList.toggle("on",!!tiers[t]);
+      });
+    }
+  }
+  function atualizar(){
+    var r=rota();
+    Object.keys(nos).forEach(function(id){ nos[id].b.classList.toggle("marcada",id===marcada); nos[id].b.classList.toggle("rota",!!r.n[id]&&id!==marcada); });
+    desenhar();
+  }
+  window.addEventListener("resize",desenhar);
+  setTimeout(atualizar,200); setTimeout(atualizar,900);
+}
+Array.prototype.forEach.call(document.querySelectorAll(".arv"),montar);
+</script>
+</body>
+</html>
