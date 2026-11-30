@@ -315,6 +315,31 @@ const listaPlaceholder = (titulo, descricao) => `<ol class="anais">
 const olCronologia = entre(original, '<ol class="anais">', "</ol>");
 const listaCronologia = '<ol class="anais">' + olCronologia.miolo.split("\n").map((l) => (l.startsWith("      ") ? l.slice(6) : l)).join("\n") + "</ol>\n";
 
+/* páginas com mais de uma categoria ganham um índice de atalhos (igual ao do Mercado) logo abaixo do título */
+const INDICES = {
+  arsenal: ["Partes do Arsenal", [["Regras gerais", "regras-gerais"], ["Armas de uma mão", "armas-de-uma-mao"], ["Armas de duas mãos", "armas-de-duas-maos"], ["Equipamentos e armaduras", "equipamentos-e-armaduras"]]],
+  bestiario: ["Categorias do Bestiário", [["Lendárias", "criaturas-lendarias"], ["Perigosas", "criaturas-perigosas"], ["Experientes", "criaturas-experientes"], ["Comuns", "criaturas-comuns"]]],
+  coortes: ["As cinco coortes", [["Primeira", "primeira-coorte"], ["Segunda", "segunda-coorte"], ["Terceira", "terceira-coorte"], ["Quarta", "quarta-coorte"], ["Quinta", "quinta-coorte"]]],
+  senado: ["Partes do Senado", [["Senado", "senado"], ["Tribuna da Plebe", "tribuna-da-plebe"]]],
+};
+function comIndice(slug, html) {
+  const cfg = INDICES[slug];
+  if (!cfg || html.includes('class="indice"')) return html;
+  const nav = `<nav class="indice" aria-label="${cfg[0]}">${cfg[1].map(([t, id]) => `<a href="#${id}">${t}</a>`).join("")}</nav>`;
+  if (slug === "arsenal") {
+    html = html.replace(/<section class="pagina__secao">(\s*<h2 class="pagina__titulo">)([^<]*)/g, (m, a2, t) => {
+      const id = t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+      return `<section class="pagina__secao" id="${id}">${a2}${t}`;
+    });
+    return html.replace(/(<h2 class="pagina__titulo">[^<]*<\/h2>)/, `$1\n    ${nav}`);
+  }
+  const i = html.indexOf('<div class="ano__texto">');
+  const m = /<\/(p|blockquote)>/.exec(html.slice(i));
+  if (i < 0 || !m) throw new Error("sem onde pôr o índice de " + slug);
+  const fim = i + m.index + m[0].length;
+  return html.slice(0, fim) + "\n      " + nav + html.slice(fim);
+}
+
 const conteudos = {};
 for (const [slug, titulo, descricao] of PAGINAS) {
   const pronto = path.join(RAIZ, "weebly/conteudo/" + slug + ".html");
@@ -323,6 +348,7 @@ for (const [slug, titulo, descricao] of PAGINAS) {
     : slug === "cronologia" ? listaCronologia
     : fs.existsSync(pronto) ? `<div class="conteudo-texto">\n${ler("weebly/conteudo/" + slug + ".html")}</div>\n`
     : listaPlaceholder(titulo, descricao);
+  conteudos[slug] = comIndice(slug, conteudos[slug]);
   gravar("weebly/paginas/" + slug + ".html", conteudos[slug]);
 }
 const htmlHome = `${htmlCarregamento}
