@@ -16,6 +16,31 @@
     return e;
   }
 
+  /* Celular: o índice lateral vira um botão "Índice" que abre a lista por cima do texto (ver animacoes.css) */
+  if (leitor) {
+    var barra = leitor.querySelector(".reader-top");
+    var indice = leitor.querySelector("#bookmarks");
+    if (barra && indice) {
+      var botao = document.createElement("button");
+      botao.type = "button";
+      botao.className = "indice-botao";
+      botao.textContent = "Índice";
+      botao.setAttribute("aria-controls", "bookmarks");
+      botao.setAttribute("aria-expanded", "false");
+      barra.insertBefore(botao, barra.firstChild);
+      var definir = function (aberto) {
+        leitor.classList.toggle("indice-aberto", aberto);
+        botao.setAttribute("aria-expanded", aberto ? "true" : "false");
+      };
+      botao.addEventListener("click", function () { definir(!leitor.classList.contains("indice-aberto")); });
+      /* escolher um item do índice fecha a lista e mostra o texto */
+      indice.addEventListener("click", function (e) {
+        if (e.target.closest && e.target.closest("button")) definir(false);
+      });
+      leitor.addEventListener("close", function () { definir(false); });
+    }
+  }
+
   /* altura do cabeçalho, para o mapa caber inteiro na janela (ver animacoes.css) */
   var topo = document.querySelector(".guia-topo");
   function medirTopo() {

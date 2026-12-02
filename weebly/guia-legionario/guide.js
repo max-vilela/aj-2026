@@ -5,7 +5,7 @@ window.GUIDE = [
       {
         "id": "apresentacao",
         "title": "Apresentação",
-        "html": "<p>Seja bem-vindo à Décima Segunda Legião. Vou acompanhar você desde a Casa do Lobo até sua primeira cena em Nova Roma. Quando cheguei, eu sabia o nome dos deuses, mas precisei que alguém me explicasse uma coisa bem mais simples: a quem recorrer quando eu não soubesse o que fazer. É para isso que serve este guia.</p>\n<p>Comece pela sua chegada ao acampamento. Depois, veja como construir um personagem, interpretar com os outros jogadores, participar dos treinos e administrar seus denários. No índice ao lado você pode retomar qualquer um desses assuntos.</p>"
+        "html": "<p>Seja bem-vindo à Décima Segunda Legião. Vou acompanhar você desde a Casa do Lobo até sua primeira cena em Nova Roma. Quando cheguei, eu sabia o nome dos deuses, mas precisei que alguém me explicasse uma coisa bem mais simples: a quem recorrer quando eu não soubesse o que fazer. É para isso que serve este guia.</p>\n<p>Comece pela sua chegada ao acampamento. Depois, veja como construir um personagem, interpretar com os outros jogadores, participar dos treinos e administrar seus denários. No índice você pode retomar qualquer um desses assuntos.</p>"
       },
       {
         "id": "boas-vindas",

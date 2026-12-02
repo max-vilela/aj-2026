@@ -249,3 +249,128 @@
 #viewport { cursor: default; }
 #viewport.ampliado { cursor: grab; }
 #viewport.dragging.ampliado, #viewport.dragging.ampliado * { cursor: grabbing; }
+
+/* ---------- Celular ---------- */
+.indice-botao { display: none; }
+
+@media (max-width: 700px) {
+  /* a janela ocupa quase a tela inteira */
+  #reader.full-guide {
+    width: calc(100% - .75rem);
+    height: calc(100dvh - 1rem);
+    max-height: none;
+    border-left-width: .34rem;
+  }
+  #reader .reader-top {
+    position: relative;
+    z-index: 6;
+    gap: .5rem;
+    min-height: 3.1rem;
+    margin: 0 .8rem;
+    padding: .3rem 0;
+    font-size: .62rem;
+    letter-spacing: .08em;
+  }
+  #reader .reader-top #reader-kind { flex: 1 1 auto; min-width: 0; }
+  #reader .close { width: 2.75rem; height: 2.75rem; }
+
+  /* botão que abre o índice (alvo de toque de 44px) */
+  #reader .indice-botao {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    min-height: 2.75rem;
+    padding: 0 .8rem;
+    color: var(--purple);
+    background: #fbf3e5;
+    border: 1px solid #947a4b;
+    border-radius: 99px;
+    font: 600 .72rem/1 var(--heading);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    transition: background-color 160ms ease, color 160ms ease, scale 150ms var(--ease-out);
+  }
+  #reader .indice-botao:active { scale: 0.96; }
+  #reader .indice-botao[aria-expanded="true"] { background: var(--purple); color: #fff4d9; }
+
+  /* o índice some do lado e abre como lista por cima do texto */
+  #reader.full-guide #bookmarks {
+    display: none;
+    flex: none;
+    padding: .5rem .8rem .8rem;
+    border-right: 0;
+  }
+  #reader.full-guide.indice-aberto #bookmarks {
+    display: flex;
+    position: absolute;
+    z-index: 5;
+    top: 3.4rem;
+    left: 0;
+    right: 0;
+    max-height: min(68%, 26rem);
+    overflow-y: auto;
+    background: #f4ecda;
+    border-bottom: 1px solid #b9a47d;
+    box-shadow: 0 .6rem 1rem #2a1a1c33;
+    animation: indice-abre 220ms var(--ease-out) backwards;
+  }
+  #reader.full-guide #bookmarks strong { font-size: .75rem; padding: .25rem 0 .4rem; }
+  #reader.full-guide #bookmarks button {
+    min-height: 2.75rem;
+    font-size: .95rem;
+    padding: .55rem .6rem;
+  }
+  @keyframes indice-abre {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* o texto usa a largura toda */
+  #reader.full-guide .reader-scroll { padding: 1rem 1rem 1.6rem; }
+  #reader #reader-title { font-size: 1.35rem; }
+  #reader #reader-title::after { margin: .7rem auto 1.1rem; }
+  #reader .diary-entry { font-size: 1rem; line-height: 1.7; }
+  #reader .diary-entry > p:first-of-type::first-letter { font-size: 2.7em; }
+  #reader .guide-part h3 { font-size: 1.35rem; }
+  #reader .diary-entry h4 { font-size: 1.12rem; }
+  #reader .sketch { width: 100%; }
+  #reader .kit-arte { width: min(42%, 8.5rem); }
+
+  /* cabeçalho: título numa linha só, sem cobrir o botão "Abrir Guia" */
+  .guia-topo__cena { height: 6.3rem; }
+  .guia-topo__inscricao h1 { font-size: 1.05rem; letter-spacing: .04em; }
+  .guia-topo__inscricao p { font-size: .6rem; letter-spacing: .22em; margin: .15rem 0; }
+  .guia-voltar { top: .45rem; left: .5rem; padding: .22rem .6rem; font-size: .58rem; }
+
+  /* em pé, o mapa ocupa o espaço que sobra (arrastar o mapa continua habilitado) */
+  #atlas {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    align-self: stretch;
+    box-shadow: none;
+  }
+}
+@media (max-width: 700px) and (prefers-reduced-motion: reduce) {
+  #reader .indice-botao { transition: none; }
+  #reader.full-guide.indice-aberto #bookmarks { animation: none; }
+}
+
+@media (max-width: 700px) {
+  /* o título ganha um fundo claro para não se perder sobre os estandartes do cabeçalho */
+  .guia-topo__inscricao {
+    padding: .2rem .9rem .1rem;
+    background: rgb(246 239 223 / .84);
+    border-radius: .6rem;
+  }
+}
+
+@media (max-width: 700px) {
+  /* texto justificado no celular, sem hifenização (títulos continuam como estão) */
+  #reader .diary-entry :is(p, li) {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: none;
+    -webkit-hyphens: none;
+  }
+}
