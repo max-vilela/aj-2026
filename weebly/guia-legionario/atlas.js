@@ -64,7 +64,7 @@ const places = {
   ],
   "colina-dos-templos": [
     "Santuários do acampamento",
-    "A colina concentra os santuários. O mapa de referência assinala aqui os templos de Júpiter Ótimo Máximo, Plutão, Belona e Marte Ultor."
+    "A colina concentra os santuários. O mapa de referência assinala aqui os templos de Júpiter Optimus Maximus, Plutão, Belona e Marte Ultor."
   ],
   "lago": [
     "Águas de Nova Roma",
