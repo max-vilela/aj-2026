@@ -164,17 +164,25 @@ async function main() {
 
   for (const s of slugs) gravar(s + ".html", paginar(s, textos[s], false));
   gravar("index.html", paginar("home", textos.home, true));
-  /* Guias não tem página própria: quem clica no menu cai no Início */
+  /* Guias: o Guia do Legionário (mapa interativo + diário) vai inteiro para /guias/; /guias.html leva até lá */
+  const copiarPasta = (de, para) => {
+    for (const f of fs.readdirSync(de)) {
+      const origem = path.join(de, f);
+      if (fs.statSync(origem).isDirectory()) copiarPasta(origem, para + "/" + f);
+      else copiar(origem, para + "/" + f);
+    }
+  };
+  copiarPasta(W("guia-legionario"), "guias");
   gravar("guias.html", `<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <title>Início | Acampamento Júpiter</title>
-  <meta http-equiv="refresh" content="0; url=/inicio.html">
-  <link rel="canonical" href="${DOMINIO}/inicio.html">
-  <script>location.replace("/inicio.html");</script>
+  <title>Guia do Legionário | Acampamento Júpiter</title>
+  <meta http-equiv="refresh" content="0; url=/guias/">
+  <link rel="canonical" href="${DOMINIO}/guias/">
+  <script>location.replace("/guias/");</script>
 </head>
-<body><a href="/inicio.html">Ir para o Início</a></body>
+<body><a href="/guias/">Ir para o Guia do Legionário</a></body>
 </html>
 `);
 
@@ -224,8 +232,8 @@ async function main() {
     "</IfModule>",
     "",
     ...(ABERTO ? [] : ["# Enquanto o site não abre: nada de buscadores", "<IfModule mod_headers.c>", '  Header set X-Robots-Tag "noindex, nofollow"', "</IfModule>", ""]),
-    "# Guias leva ao Início",
-    "RedirectMatch 302 ^/guias(\\.html)?$ /inicio.html",
+    "# Guias leva ao Guia do Legionário",
+    "RedirectMatch 302 ^/guias(\\.html)?$ /guias/",
     "",
     "ErrorDocument 404 /404.html",
     "DirectoryIndex index.html",

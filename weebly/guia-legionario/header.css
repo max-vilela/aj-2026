@@ -1,0 +1,196 @@
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/8vIJ7ww63mVu7gt79mT7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Cinzel';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/8vIJ7ww63mVu7gt79mT7.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Libre Caslon Text';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/DdT678IGsGw1aF1JU10PUbTvNNaDMfq95-BDGg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Libre Caslon Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/DdT878IGsGw1aF1JU10PUbTvNNaDMfq41-I.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Libre Caslon Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/DdT578IGsGw1aF1JU10PUbTvNNaDMfID8vdkPx4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* As três camadas preservam o pergaminho, o céu e a avenida do cabeçalho original. */
+.guia-topo {
+  color: #4a1a57;
+  background: #f3e9d8 url("assets/pergaminho.webp") center / cover;
+  font-family: "Cinzel", Georgia, serif;
+}
+
+.guia-topo__cena {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: start center;
+  min-height: clamp(14.5rem, 20vw, 19rem);
+  padding: clamp(1.25rem, 2.25vw, 2.25rem) 1rem 2rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.guia-topo__ceu,
+.guia-topo__avenida {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.guia-topo__ceu {
+  background: url("assets/ceu.webp") center 38% / cover no-repeat;
+  opacity: .7;
+  mask-image: linear-gradient(to bottom, black 55%, transparent);
+}
+
+.guia-topo__avenida {
+  background: url("assets/topo.webp") center top / cover no-repeat;
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(to bottom, black 62%, transparent);
+}
+
+.guia-topo__inscricao { max-width: 100%; }
+
+.guia-topo__ornamento {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0 auto .65rem;
+}
+
+.guia-topo__ornamento::before,
+.guia-topo__ornamento::after {
+  content: "";
+  width: clamp(3rem, 12vw, 9rem);
+  height: 1px;
+  background: linear-gradient(to right, transparent, #b0873a);
+}
+
+.guia-topo__ornamento::after { transform: scaleX(-1); }
+.guia-topo__ornamento img { width: clamp(3.3rem, 5vw, 4.25rem); height: auto; }
+
+.guia-topo__inscricao h1 {
+  margin: 0;
+  font: 600 clamp(1.6rem, 3vw, 2.5rem)/1.15 "Cinzel", Georgia, serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #4a1a57;
+  text-shadow: 0 0 1.5rem #faf4e8;
+}
+
+.guia-topo__inscricao p {
+  margin: .75rem 0 0;
+  font: 600 clamp(.75rem, 1vw, .9rem)/1.5 "Cinzel", Georgia, serif;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: #564535;
+}
+
+.guia-topo__portal {
+  position: relative;
+  padding: .25rem max(1rem, 4vw) .75rem;
+}
+
+.guia-topo__portal::after {
+  position: absolute;
+  content: "";
+  bottom: 0;
+  inset-inline: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b0873a 20%, #dcc183, #b0873a 80%, transparent);
+}
+
+#chapters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .3rem clamp(.5rem, 1.7vw, 1.8rem);
+}
+
+#chapters :is(button, a) {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  padding: .55rem .18rem;
+  border: 0;
+  background: transparent;
+  color: #3d2e21;
+  cursor: pointer;
+  text-decoration: none;
+  font: 600 .88rem/1.25 "Cinzel", Georgia, serif;
+  letter-spacing: .04em;
+}
+
+#chapters :is(button, a)::after {
+  position: absolute;
+  content: "";
+  inset-inline: 0;
+  bottom: .17rem;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #b0873a 20%, #dcc183, #b0873a 80%, transparent);
+  transform: scaleX(0);
+}
+
+#chapters :is(button, a):is(:hover, :focus-visible, [aria-current], .active) { color: #4a1a57; }
+#chapters :is(button, a):is(:hover, :focus-visible, [aria-current], .active)::after { transform: scaleX(1); }
+#chapters :focus-visible { outline: 2px solid #4a1a57; outline-offset: 2px; }
+
+@media (max-width: 650px) {
+  .guia-topo__cena { min-height: 12.75rem; padding-top: 1.25rem; }
+  .guia-topo__avenida { background-size: auto 100%; }
+  .guia-topo__portal { padding: 0 .6rem .65rem; }
+  #chapters { gap: 0 .75rem; }
+  #chapters :is(button, a) { min-height: 2.75rem; display: inline-grid; place-items: center; font-size: .8rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #chapters :is(button, a)::after { transition: transform .22s ease-out; }
+}
+
+/* atalho para voltar ao site principal */
+.guia-voltar {
+  position: absolute;
+  top: .7rem;
+  left: .8rem;
+  z-index: 20;
+  padding: .3rem .75rem;
+  font: 600 .72rem/1.2 Georgia, serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #4a1a57;
+  background: rgb(255 250 238 / .92);
+  border: 1px solid #b0873a;
+  border-radius: 99px;
+}
+.guia-voltar:hover, .guia-voltar:focus-visible { background: #4a1a57; color: #f6ead0; }
