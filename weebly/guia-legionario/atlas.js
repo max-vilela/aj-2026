@@ -174,6 +174,8 @@ function buildGuide(){
 function jump(element){
   paper.scrollTop+=element.getBoundingClientRect().top-paper.getBoundingClientRect().top-12;
   syncMarks();
+  element.classList.remove("realce");void element.offsetWidth;element.classList.add("realce");
+  element.addEventListener("animationend",()=>element.classList.remove("realce"),{once:true});
 }
 function syncMarks(){
   if(!reader.open)return;
@@ -186,8 +188,13 @@ function syncMarks(){
   }
   if(current.mark.parentElement.id==="place-bookmarks")current.mark.parentElement.open=true;
 }
+function markRegion(id){
+  for(const region of regions)region.classList.toggle("selected",region.dataset.place===id);
+}
+reader.addEventListener("close",()=>{markRegion(null);for(const el of paper.querySelectorAll(".realce"))el.classList.remove("realce");});
 function openGuide(id){
   if(!markers.length)buildGuide();
+  markRegion(id||null);
   reader.showModal();
   if(id){
     document.querySelector("#place-bookmarks").open=true;
@@ -228,22 +235,35 @@ function paint(){
  document.querySelector("#zoom-out").disabled=factor<=1;
  document.querySelector("#zoom-in").disabled=factor>=5;
 }
-function zoom(amount,x=.5,y=.5){
+const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let glideFrame=0;
+// Leva a câmera até o novo enquadramento em ~300ms (ease-out); o zoom é interpolado em escala logarítmica para parecer uniforme.
+function glide(nextFactor,nextX,nextY,ms=300){
+ cancelAnimationFrame(glideFrame);
+ if(reduceMotion){factor=nextFactor;cx=nextX;cy=nextY;paint();return;}
+ const f0=factor,x0=cx,y0=cy,t0=performance.now();
+ const step=now=>{
+  const k=Math.min(1,(now-t0)/ms),e=1-Math.pow(1-k,3);
+  factor=f0*Math.pow(nextFactor/f0,e);cx=x0+(nextX-x0)*e;cy=y0+(nextY-y0)*e;paint();
+  if(k<1)glideFrame=requestAnimationFrame(step);
+ };
+ glideFrame=requestAnimationFrame(step);
+}
+function zoom(amount,x=.5,y=.5,animate=false){
  const next=Math.min(5,Math.max(1,factor*amount));
  if(next===factor)return;
- cx+=(x-.5)*vw*(1-factor/next);
- cy+=(y-.5)*vh*(1-factor/next);
- factor=next;paint();
+ const nx=cx+(x-.5)*vw*(1-factor/next);
+ const ny=cy+(y-.5)*vh*(1-factor/next);
+ if(animate){glide(next,nx,ny);return;}
+ cx=nx;cy=ny;factor=next;paint();
 }
-document.querySelector("#zoom-in").onclick=()=>zoom(1.35);
-document.querySelector("#zoom-out").onclick=()=>zoom(1/1.35);
-document.querySelector("#overview").onclick=()=>{
- factor=1;cx=left+W/2;cy=topEdge+H/2;paint();
-};
+document.querySelector("#zoom-in").onclick=()=>zoom(1.35,.5,.5,true);
+document.querySelector("#zoom-out").onclick=()=>zoom(1/1.35,.5,.5,true);
+document.querySelector("#overview").onclick=()=>glide(1,left+W/2,topEdge+H/2,380);
 new ResizeObserver(paint).observe(viewport);
 viewport.addEventListener("wheel",e=>{e.preventDefault();const r=viewport.getBoundingClientRect();zoom(e.deltaY<0?1.12:1/1.12,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);},{passive:false});
 let drag=null,blockClick=false;
-viewport.addEventListener("pointerdown",e=>{if(e.button!==0||drag)return;blockClick=false;drag={id:e.pointerId,x:e.clientX,y:e.clientY,cx,cy,active:false};});
+viewport.addEventListener("pointerdown",e=>{if(e.button!==0||drag)return;cancelAnimationFrame(glideFrame);blockClick=false;drag={id:e.pointerId,x:e.clientX,y:e.clientY,cx,cy,active:false};});
 viewport.addEventListener("pointermove",e=>{
  if(!drag||e.pointerId!==drag.id)return;
  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;

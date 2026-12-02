@@ -1,0 +1,251 @@
+/* Animações do Guia do Legionário.
+   Regras: só transform, opacity e filter; transições para estados que o usuário pode interromper
+   (hover, abrir/fechar) e keyframes só para sequências de uma vez; saída mais curta que a entrada;
+   tudo desligado em prefers-reduced-motion. */
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* ---------- Pop-up do guia: abrir e fechar ---------- */
+/* Estado fechado = estado de saída (sobe 10px e some em 180ms); a entrada parte de 14px abaixo. */
+#reader {
+  opacity: 0;
+  transform: translateY(-10px) scale(0.99);
+  transform-origin: var(--ox, 50%) var(--oy, 50%);
+  transition:
+    opacity 180ms var(--ease-in),
+    transform 180ms var(--ease-in),
+    display 180ms allow-discrete,
+    overlay 180ms allow-discrete;
+}
+#reader[open] {
+  opacity: 1;
+  transform: none;
+  transition-duration: 280ms;
+  transition-timing-function: var(--ease-out);
+}
+@starting-style {
+  #reader[open] {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+}
+
+/* o fundo escurece junto com a folha (mesmo tempo, mesma curva) */
+#reader::backdrop {
+  opacity: 0;
+  transition:
+    opacity 180ms var(--ease-in),
+    display 180ms allow-discrete,
+    overlay 180ms allow-discrete;
+}
+#reader[open]::backdrop {
+  opacity: 1;
+  transition-duration: 280ms;
+  transition-timing-function: var(--ease-out);
+}
+@starting-style {
+  #reader[open]::backdrop { opacity: 0; }
+}
+
+/* o conteúdo da folha entra em sequência (topo, índice, texto) */
+#reader[open] .reader-top,
+#reader[open] #bookmarks,
+#reader[open] .reader-scroll {
+  transition: opacity 340ms var(--ease-out), transform 340ms var(--ease-out);
+}
+#reader[open] #bookmarks { transition-delay: 70ms; }
+#reader[open] .reader-scroll { transition-delay: 130ms; }
+@starting-style {
+  #reader[open] .reader-top,
+  #reader[open] #bookmarks,
+  #reader[open] .reader-scroll {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* entradas do guia surgem ao entrar na tela (as classes são postas pelo animacoes.js) */
+#reader .diary-entry.revelar {
+  opacity: 0;
+  transform: translateY(10px);
+}
+#reader .diary-entry.revelar.revelado {
+  opacity: 1;
+  transform: none;
+  transition: opacity 420ms var(--ease-out), transform 420ms var(--ease-out);
+}
+
+/* a seção para onde o mapa levou recebe um realce que some devagar */
+#reader .diary-entry.realce { animation: realce-entrada 1500ms var(--ease-out) 1; }
+@keyframes realce-entrada {
+  0% { background-color: #dcc18366; box-shadow: 0 0 0 .6rem #dcc18366; }
+  100% { background-color: transparent; box-shadow: 0 0 0 .6rem transparent; }
+}
+
+/* índice lateral, botão de fechar e itens do kit */
+#bookmarks button {
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+#reader .close { transition: background-color 150ms ease, scale 150ms var(--ease-out); }
+#reader .close:active { scale: 0.96; }
+#reader .related-link { transition: color 160ms ease, border-color 160ms ease; }
+#reader .related-link:hover { border-color: var(--purple); }
+#reader .kit-arte { transition: scale 200ms var(--ease-out), box-shadow 200ms ease; }
+@media (hover: hover) and (pointer: fine) {
+  #reader .kit-arte:hover { scale: 1.03; box-shadow: 0 .25rem .6rem #4a2f1a33; }
+}
+#reader .kit-arte:active { scale: 0.97; }
+
+/* ---------- Cabeçalho: entrada ---------- */
+.guia-topo__ornamento img { animation: subir 520ms var(--ease-out) 60ms backwards; }
+.guia-topo__inscricao h1 { animation: subir 520ms var(--ease-out) 160ms backwards; }
+.guia-topo__inscricao p { animation: subir 520ms var(--ease-out) 260ms backwards; }
+#open-guide { animation: subir 520ms var(--ease-out) 360ms backwards; }
+.guia-topo__ornamento::before,
+.guia-topo__ornamento::after { animation: abrir-fio 700ms var(--ease-out) 200ms backwards; }
+@keyframes subir {
+  from { opacity: 0; transform: translateY(12px); filter: blur(4px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+@keyframes abrir-fio {
+  from { opacity: 0; transform: scaleX(0.2); }
+  to { opacity: 1; transform: scaleX(1); }
+}
+/* o fio da direita já nasce espelhado: preserva o espelhamento */
+.guia-topo__ornamento::after { animation-name: abrir-fio-espelhado; }
+@keyframes abrir-fio-espelhado {
+  from { opacity: 0; transform: scaleX(-0.2); }
+  to { opacity: 1; transform: scaleX(-1); }
+}
+/* o céu respira devagar (só transform, 40s) */
+.guia-topo__ceu { animation: ceu-deriva 40s ease-in-out infinite alternate; }
+@keyframes ceu-deriva {
+  from { transform: scale(1) translateX(0); }
+  to { transform: scale(1.06) translateX(-1.2%); }
+}
+
+/* botões de ação do mapa e botão "Abrir Guia": feedback de toque */
+.map-actions button,
+#index-toggle,
+#chapters #open-guide {
+  transition: background-color 160ms ease, color 160ms ease, scale 150ms var(--ease-out);
+}
+.map-actions button:active:not(:disabled),
+#chapters #open-guide:active { scale: 0.96; }
+
+/* moldura do mapa: os cantos entram com um leve atraso */
+.map-border i { animation: canto 700ms var(--ease-out) 500ms backwards; }
+@keyframes canto { from { opacity: 0; } to { opacity: 1; } }
+
+/* ---------- Mapa ---------- */
+/* hover/foco: a região brilha na própria cor e o nome dá um pequeno salto */
+#camp-atlas .region .area {
+  transition: fill-opacity 180ms ease, stroke-opacity 180ms ease, filter 220ms ease;
+}
+#camp-atlas .region:hover .area,
+#camp-atlas .region:focus-visible .area,
+#camp-atlas .region.selected .area {
+  filter: drop-shadow(0 0 5px var(--region-color, #75416e));
+}
+#camp-atlas .region .label,
+#camp-atlas .region .major {
+  transform-box: fill-box;
+  transform-origin: 50% 60%;
+  transition: transform 200ms var(--ease-out);
+}
+#camp-atlas .region:hover .label,
+#camp-atlas .region:focus-visible .label,
+#camp-atlas .region:hover .major,
+#camp-atlas .region:focus-visible .major { transform: scale(1.07); }
+
+/* região do guia aberto: pulsa devagar enquanto o pop-up estiver na tela */
+#camp-atlas .region.selected .area { animation: pulso-regiao 2000ms ease-in-out infinite; }
+@keyframes pulso-regiao {
+  0%, 100% { fill-opacity: 0.22; }
+  50% { fill-opacity: 0.42; }
+}
+
+/* ao carregar, as regiões piscam uma vez, em sequência, mostrando que são clicáveis */
+#camp-atlas.dica .region .area {
+  animation: dica-regiao 900ms ease-out backwards;
+  animation-delay: calc(700ms + var(--i, 0) * 110ms);
+}
+@keyframes dica-regiao {
+  0% { fill-opacity: 0; stroke-opacity: 0; }
+  35% { fill-opacity: 0.3; stroke-opacity: 0.9; }
+  100% { fill-opacity: 0; stroke-opacity: 0; }
+}
+
+/* o mapa se revela ao carregar */
+#viewport { animation: mapa-revela 700ms var(--ease-out) backwards; }
+@keyframes mapa-revela {
+  from { opacity: 0; transform: scale(1.015); }
+  to { opacity: 1; transform: none; }
+}
+
+/* sombras de nuvens que atravessam o mapa (decorativas, não recebem clique) */
+.map-nuvens {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+.map-nuvens i {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 55%;
+  height: 70%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #3d2a4a38, #3d2a4a14 60%, transparent);
+  filter: blur(22px);
+  will-change: transform;
+  animation: nuvem 90s linear infinite;
+}
+.map-nuvens i:nth-child(1) { top: 6%; animation-delay: -30s; }
+.map-nuvens i:nth-child(2) { top: 48%; width: 42%; height: 55%; animation-duration: 120s; animation-delay: -85s; opacity: 0.8; }
+.map-nuvens i:nth-child(3) { top: 22%; width: 34%; height: 40%; animation-duration: 150s; animation-delay: -10s; opacity: 0.6; }
+@keyframes nuvem {
+  from { transform: translateX(-70%); }
+  to { transform: translateX(210%); }
+}
+
+/* ---------- Movimento reduzido: tudo parado, estado final imediato ---------- */
+@media (prefers-reduced-motion: reduce) {
+  #reader,
+  #reader[open],
+  #reader::backdrop,
+  #reader[open]::backdrop,
+  #reader[open] .reader-top,
+  #reader[open] #bookmarks,
+  #reader[open] .reader-scroll,
+  #reader .diary-entry.revelar.revelado,
+  #bookmarks button,
+  #reader .close,
+  #reader .kit-arte,
+  .map-actions button,
+  #index-toggle,
+  #chapters #open-guide,
+  #camp-atlas .region .area,
+  #camp-atlas .region .label,
+  #camp-atlas .region .major { transition: none; }
+
+  #reader .diary-entry.revelar { opacity: 1; transform: none; }
+  #reader .diary-entry.realce,
+  .guia-topo__ornamento img,
+  .guia-topo__inscricao h1,
+  .guia-topo__inscricao p,
+  #open-guide,
+  .guia-topo__ornamento::before,
+  .guia-topo__ornamento::after,
+  .guia-topo__ceu,
+  .map-border i,
+  #viewport,
+  #camp-atlas.dica .region .area,
+  #camp-atlas .region.selected .area { animation: none; }
+  .map-nuvens { display: none; }
+}
