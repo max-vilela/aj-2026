@@ -64,6 +64,7 @@
     var ident = criar("div", "deus__ident");
     ident.appendChild(criar("h2", "deus__nome", d.nome));
     if (d.titulo) ident.appendChild(criar("p", "deus__titulo", d.titulo));
+    if (d.acesso) ident.appendChild(criar("p", "deus__acesso", d.acesso));
     if (d.dominios && d.dominios.length) {
       var dom = criar("ul", "deus__dominios");
       d.dominios.forEach(function (x) {

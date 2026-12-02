@@ -715,3 +715,14 @@
 /* trilha fechada: outro animal que não o escolhido no Guardião Feérico */
 .no--fechado { display: none; }
 .arvore__controle--animal { margin-top: 0.7rem; }
+
+/* como se obtém o deus: Livre, Por formulário ou Mercado (mesmo modelo do subtítulo dos Faunos) */
+.deus__acesso {
+  margin: 0.55rem 0 0;
+  font-family: var(--fonte-titulo);
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+#wsite-content .deus .deus__acesso { font-family: var(--fonte-titulo) !important; font-size: 0.8rem !important; }

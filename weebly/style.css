@@ -2609,6 +2609,19 @@ body {
   margin-top: 0.7rem;
 }
 
+.deus__acesso {
+  margin: 0.55rem 0 0;
+  font-family: var(--fonte-titulo);
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+#wsite-content .deus .deus__acesso {
+  font-family: var(--fonte-titulo) !important;
+  font-size: 0.8rem !important;
+}
+
 /* páginas de conteúdo */
 .conteudo-texto {
   width: min(var(--coluna, 36rem), 100%);

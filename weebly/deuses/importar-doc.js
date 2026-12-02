@@ -120,6 +120,7 @@ for (const b of blocos) {
     const antigo = JSON.parse(fs.readFileSync(alvo, "utf8"));
     if (antigo.imagem) d.imagem = antigo.imagem;
     if (antigo.titulo) d.titulo = antigo.titulo;
+    if (antigo.acesso) d.acesso = antigo.acesso;
     const icones = {};
     ["passivas", "ativas"].forEach((m) => (antigo[m] || []).forEach((t) => t.forEach((h) => { if (h.icone) icones[h.id] = h.icone; })));
     ["passivas", "ativas"].forEach((m) => d[m].forEach((t) => t.forEach((h) => { if (icones[h.id]) h.icone = icones[h.id]; })));
