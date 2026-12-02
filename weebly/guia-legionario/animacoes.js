@@ -16,6 +16,15 @@
     return e;
   }
 
+  /* altura do cabeçalho, para o mapa caber inteiro na janela (ver animacoes.css) */
+  var topo = document.querySelector(".guia-topo");
+  function medirTopo() {
+    if (topo) document.documentElement.style.setProperty("--topo", topo.offsetHeight + "px");
+  }
+  medirTopo();
+  window.addEventListener("resize", medirTopo);
+  if ("ResizeObserver" in window && topo) new ResizeObserver(medirTopo).observe(topo);
+
   /* Desempenho: a textura de "grão" cobre o mapa inteiro e é o que mais pesa a cada quadro.
      Enquanto o mapa se move (arrasto, roda, botões) ela fica oculta; volta 180ms depois de parar.
      Vale também para quem prefere movimento reduzido. */

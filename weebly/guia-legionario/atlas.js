@@ -232,6 +232,7 @@ function paint(){
  cx=Math.max(left+vw/2,Math.min(left+W-vw/2,cx));
  cy=Math.max(topEdge+vh/2,Math.min(topEdge+H-vh/2,cy));
  map.setAttribute("viewBox",[cx-vw/2,cy-vh/2,vw,vh].join(" "));
+ viewport.classList.toggle("ampliado",factor>1.001);
  document.querySelector("#zoom-out").disabled=factor<=1;
  document.querySelector("#zoom-in").disabled=factor>=5;
 }
@@ -263,7 +264,7 @@ document.querySelector("#overview").onclick=()=>glide(1,left+W/2,topEdge+H/2,380
 new ResizeObserver(paint).observe(viewport);
 viewport.addEventListener("wheel",e=>{e.preventDefault();const r=viewport.getBoundingClientRect();zoom(e.deltaY<0?1.12:1/1.12,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);},{passive:false});
 let drag=null,blockClick=false;
-viewport.addEventListener("pointerdown",e=>{if(e.button!==0||drag)return;cancelAnimationFrame(glideFrame);blockClick=false;drag={id:e.pointerId,x:e.clientX,y:e.clientY,cx,cy,active:false};});
+viewport.addEventListener("pointerdown",e=>{if(e.button!==0||drag||factor<=1.001)return;cancelAnimationFrame(glideFrame);blockClick=false;drag={id:e.pointerId,x:e.clientX,y:e.clientY,cx,cy,active:false};});
 viewport.addEventListener("pointermove",e=>{
  if(!drag||e.pointerId!==drag.id)return;
  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;

@@ -234,3 +234,18 @@
 
 /* o grão do mapa some enquanto ele se move (ver animacoes.js) */
 #camp-atlas.movendo [fill="url(#ajm-grain)"] { display: none; }
+
+/* ---------- Mapa inteiro na página ----------
+   O mapa tem a proporção do terreno (1162 x 672) e cabe na janela sem cortar nada;
+   a altura do cabeçalho vem do animacoes.js (--topo). Arrastar só faz sentido com zoom. */
+#atlas {
+  justify-self: center;
+  align-self: center;
+  width: min(100%, calc((100dvh - var(--topo, 11rem) - 1rem) * 1.7292));
+  height: auto;
+  aspect-ratio: 1162 / 672;
+  box-shadow: 0 .4rem 1.4rem #3d2a1a44;
+}
+#viewport { cursor: default; }
+#viewport.ampliado { cursor: grab; }
+#viewport.dragging.ampliado, #viewport.dragging.ampliado * { cursor: grabbing; }
