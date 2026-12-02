@@ -11,8 +11,7 @@
 /* Estado fechado = estado de saída (sobe 10px e some em 180ms); a entrada parte de 14px abaixo. */
 #reader {
   opacity: 0;
-  transform: translateY(-10px) scale(0.99);
-  transform-origin: var(--ox, 50%) var(--oy, 50%);
+  transform: translateY(-10px);
   transition:
     opacity 180ms var(--ease-in),
     transform 180ms var(--ease-in),
@@ -28,7 +27,7 @@
 @starting-style {
   #reader[open] {
     opacity: 0;
-    transform: translateY(14px) scale(0.985);
+    transform: translateY(14px);
   }
 }
 
@@ -119,12 +118,6 @@
   from { opacity: 0; transform: scaleX(-0.2); }
   to { opacity: 1; transform: scaleX(-1); }
 }
-/* o céu respira devagar (só transform, 40s) */
-.guia-topo__ceu { animation: ceu-deriva 40s ease-in-out infinite alternate; }
-@keyframes ceu-deriva {
-  from { transform: scale(1) translateX(0); }
-  to { transform: scale(1.06) translateX(-1.2%); }
-}
 
 /* botões de ação do mapa e botão "Abrir Guia": feedback de toque */
 .map-actions button,
@@ -142,12 +135,7 @@
 /* ---------- Mapa ---------- */
 /* hover/foco: a região brilha na própria cor e o nome dá um pequeno salto */
 #camp-atlas .region .area {
-  transition: fill-opacity 180ms ease, stroke-opacity 180ms ease, filter 220ms ease;
-}
-#camp-atlas .region:hover .area,
-#camp-atlas .region:focus-visible .area,
-#camp-atlas .region.selected .area {
-  filter: drop-shadow(0 0 5px var(--region-color, #75416e));
+  transition: fill-opacity 180ms ease, stroke-opacity 180ms ease;
 }
 #camp-atlas .region .label,
 #camp-atlas .region .major {
@@ -160,13 +148,6 @@
 #camp-atlas .region:hover .major,
 #camp-atlas .region:focus-visible .major { transform: scale(1.07); }
 
-/* região do guia aberto: pulsa devagar enquanto o pop-up estiver na tela */
-#camp-atlas .region.selected .area { animation: pulso-regiao 2000ms ease-in-out infinite; }
-@keyframes pulso-regiao {
-  0%, 100% { fill-opacity: 0.22; }
-  50% { fill-opacity: 0.42; }
-}
-
 /* ao carregar, as regiões piscam uma vez, em sequência, mostrando que são clicáveis */
 #camp-atlas.dica .region .area {
   animation: dica-regiao 900ms ease-out backwards;
@@ -178,11 +159,11 @@
   100% { fill-opacity: 0; stroke-opacity: 0; }
 }
 
-/* o mapa se revela ao carregar */
-#viewport { animation: mapa-revela 700ms var(--ease-out) backwards; }
+/* o mapa se revela ao carregar (só opacidade) */
+#viewport { animation: mapa-revela 600ms var(--ease-out) backwards; }
 @keyframes mapa-revela {
-  from { opacity: 0; transform: scale(1.015); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 /* sombras de nuvens que atravessam o mapa (decorativas, não recebem clique) */
@@ -192,7 +173,6 @@
   z-index: 1;
   overflow: hidden;
   pointer-events: none;
-  mix-blend-mode: multiply;
 }
 .map-nuvens i {
   position: absolute;
@@ -201,14 +181,15 @@
   width: 55%;
   height: 70%;
   border-radius: 50%;
-  background: radial-gradient(closest-side, #3d2a4a38, #3d2a4a14 60%, transparent);
-  filter: blur(22px);
+  background: radial-gradient(closest-side, #3d2a4a30, #3d2a4a12 55%, transparent);
   will-change: transform;
   animation: nuvem 90s linear infinite;
 }
 .map-nuvens i:nth-child(1) { top: 6%; animation-delay: -30s; }
 .map-nuvens i:nth-child(2) { top: 48%; width: 42%; height: 55%; animation-duration: 120s; animation-delay: -85s; opacity: 0.8; }
 .map-nuvens i:nth-child(3) { top: 22%; width: 34%; height: 40%; animation-duration: 150s; animation-delay: -10s; opacity: 0.6; }
+/* enquanto o mapa é arrastado, as nuvens ficam paradas (o arrasto tem prioridade total) */
+#viewport.dragging + .map-nuvens i { animation-play-state: paused; }
 @keyframes nuvem {
   from { transform: translateX(-70%); }
   to { transform: translateX(210%); }
@@ -242,10 +223,14 @@
   #open-guide,
   .guia-topo__ornamento::before,
   .guia-topo__ornamento::after,
-  .guia-topo__ceu,
   .map-border i,
   #viewport,
-  #camp-atlas.dica .region .area,
-  #camp-atlas .region.selected .area { animation: none; }
+  #camp-atlas.dica .region .area { animation: none; }
   .map-nuvens { display: none; }
 }
+
+/* durante o arrasto, o mapa troca precisão de borda por velocidade */
+#viewport.dragging #camp-atlas { shape-rendering: optimizeSpeed; }
+
+/* o grão do mapa some enquanto ele se move (ver animacoes.js) */
+#camp-atlas.movendo [fill="url(#ajm-grain)"] { display: none; }

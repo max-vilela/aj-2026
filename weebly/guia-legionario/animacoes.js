@@ -16,17 +16,17 @@
     return e;
   }
 
-  /* o pop-up cresce a partir do ponto clicado (transform-origin aproximado em % da janela) */
-  function lembrarOrigem(e) {
-    if (!leitor || !e || e.clientX == null) return;
-    var x = Math.max(10, Math.min(90, (e.clientX / window.innerWidth) * 100));
-    var y = Math.max(10, Math.min(90, (e.clientY / window.innerHeight) * 100));
-    leitor.style.setProperty("--ox", x + "%");
-    leitor.style.setProperty("--oy", y + "%");
+  /* Desempenho: a textura de "grão" cobre o mapa inteiro e é o que mais pesa a cada quadro.
+     Enquanto o mapa se move (arrasto, roda, botões) ela fica oculta; volta 180ms depois de parar.
+     Vale também para quem prefere movimento reduzido. */
+  if (mapa && "MutationObserver" in window) {
+    var parar = 0;
+    new MutationObserver(function () {
+      mapa.classList.add("movendo");
+      clearTimeout(parar);
+      parar = setTimeout(function () { mapa.classList.remove("movendo"); }, 180);
+    }).observe(mapa, { attributes: true, attributeFilter: ["viewBox"] });
   }
-  regioes.forEach(function (r) { r.addEventListener("pointerdown", lembrarOrigem, true); });
-  var abrir = document.getElementById("open-guide");
-  if (abrir) abrir.addEventListener("pointerdown", lembrarOrigem, true);
 
   if (reduzir) return;
 
@@ -37,7 +37,7 @@
     setTimeout(function () { mapa.classList.remove("dica"); }, 700 + regioes.length * 110 + 1100);
   }
 
-  /* reflexos que correm sobre a água do lago e do mar (SMIL, sem custo de layout) */
+  /* reflexos sobre a água do lago e do mar (estáticos: animar um fill do SVG repintaria o mapa inteiro a cada quadro) */
   if (mapa) {
     var defs = mapa.querySelector("defs");
     var agua = mapa.querySelectorAll('path[fill="url(#ajm-water)"], path[fill="url(#ajm-sea)"]');
@@ -46,7 +46,6 @@
       ["M6 7q6-5 12 0t12 0", "M40 20q5-4 10 0t10 0", "M22 14q4-3 8 0t8 0"].forEach(function (d, i) {
         padrao.appendChild(svg("path", { d: d, fill: "none", stroke: "#ffffff", "stroke-width": 1.3, "stroke-linecap": "round", "stroke-opacity": i === 2 ? 0.5 : 0.75 }));
       });
-      padrao.appendChild(svg("animateTransform", { attributeName: "patternTransform", type: "translate", from: "0 0", to: "72 0", dur: "11s", repeatCount: "indefinite", additive: "sum" }));
       defs.appendChild(padrao);
       Array.prototype.forEach.call(agua, function (p) {
         var brilho = svg("path", { d: p.getAttribute("d"), fill: "url(#ajm-brilho)", opacity: 0.38, "pointer-events": "none" });
