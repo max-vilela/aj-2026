@@ -74,11 +74,20 @@ for (let i = iFaunosIni + 1; i < linhas.length; i++) {
 const p = (t, ind) => ind + "<p>" + escapar(t) + "</p>";
 const niveisHtml = (niveis, ind) => niveis.map((n) => ind + '<p class="item__grau">' + escapar(n.titulo) + "</p>\n" + n.texto.map((t) => p(t, ind)).join("\n")).join("\n");
 const custoHtml = (c) => (c ? ' <span class="item__preco">' + escapar(c) + "</span>" : "");
+/* quem já possui o ser (só o nome do personagem) */
+const POSSUIDORES = { Nebulae: ["Aelia"] };
+const possuidoresHtml = (nome) => (POSSUIDORES[nome] ? `
+          <div class="possuidores">
+            <h4 class="possuidores__titulo">Possuidores</h4>
+            <ul class="possuidores__lista">
+${POSSUIDORES[nome].map((n) => "              <li>" + escapar(n) + "</li>").join("\n")}
+            </ul>
+          </div>` : "");
 const detalhes = (grupo, e) => `      <details class="faq__item" name="${grupo}">
         <summary>${escapar(e.nome)}${custoHtml(e.custo)}</summary>
         <div class="faq__resposta">
 ${e.descricao.map((t) => p(t, "          ")).join("\n")}
-${niveisHtml(e.niveis, "          ")}
+${niveisHtml(e.niveis, "          ")}${possuidoresHtml(e.nome)}
         </div>
       </details>`;
 const secao = (id, titulo, subtitulo, intro, corpo) => `  <li class="ano" id="${id}">

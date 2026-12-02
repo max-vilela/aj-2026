@@ -94,6 +94,18 @@
       raiz.appendChild(dest);
     }
 
+    /* quem já possui este deus (só o nome do personagem), centralizado abaixo do texto */
+    if (d.possuidores && d.possuidores.length) {
+      var poss = criar("div", "possuidores");
+      poss.appendChild(criar("h3", "possuidores__titulo", "Possuidores"));
+      var lista = criar("ul", "possuidores__lista");
+      d.possuidores.forEach(function (n) {
+        lista.appendChild(criar("li", null, n));
+      });
+      poss.appendChild(lista);
+      raiz.appendChild(poss);
+    }
+
     var arvore = criar("section", "arvore");
     arvore.setAttribute("aria-label", "Árvore de habilidades de " + d.nome);
     if (d.aviso) {

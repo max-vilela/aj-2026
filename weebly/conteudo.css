@@ -504,3 +504,25 @@ html { scroll-behavior: smooth; }
 
 /* Bestiário: ilustração da criatura no topo do bloco aberto */
 .criatura__imagem { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: 0.4rem 0 1.1rem; border: 1px solid var(--ouro); border-radius: 0.25rem; background: #2a1a22; }
+
+/* Possuidores: nomes dos personagens que já têm o deus, o legado ou o ser, centralizados abaixo do texto */
+.possuidores {
+  margin: 1.4rem auto 2rem;
+  text-align: center;
+}
+.possuidores__titulo {
+  margin: 0 0 0.4rem;
+  font-family: var(--fonte-titulo);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+.possuidores__lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.possuidores__lista li { margin: 0.15rem 0; font-style: italic; }
+#wsite-content .possuidores__titulo { font-family: var(--fonte-titulo) !important; font-size: 0.8rem !important; }

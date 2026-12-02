@@ -3337,6 +3337,33 @@ html {
   background: #2a1a22;
 }
 
+.possuidores {
+  margin: 1.4rem auto 2rem;
+  text-align: center;
+}
+.possuidores__titulo {
+  margin: 0 0 0.4rem;
+  font-family: var(--fonte-titulo);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+.possuidores__lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.possuidores__lista li {
+  margin: 0.15rem 0;
+  font-style: italic;
+}
+#wsite-content .possuidores__titulo {
+  font-family: var(--fonte-titulo) !important;
+  font-size: 0.8rem !important;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
