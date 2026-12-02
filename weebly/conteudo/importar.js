@@ -109,7 +109,7 @@ function legados() {
       '      <div class="gens__corpo">\n' + miolo.join("\n") + "\n      </div>\n    </details>";
   });
   blocos.push(secao("Gens patrícias", [
-    '    <p class="pagina__linhagem">As onze famílias de Nova Roma</p>',
+    '    <p class="pagina__linhagem">As treze famílias de Nova Roma</p>',
     ...sanfonas,
   ]));
   return { html: blocos.join("\n\n") + "\n", gentes };

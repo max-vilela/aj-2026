@@ -32,7 +32,7 @@ const DESCRICOES = {
   trama: "A história recente da Duodécima Legião e o ponto de partida da campanha: a nova geração de legionários e a promessa de uma nova era.",
   ambientacao: "Nova Roma e o Acampamento Júpiter em 2026: um período de prosperidade, abundância e ambições crescentes.",
   cronologia: "A linha do tempo da Duodécima Legião, ano a ano.",
-  legados: "Como funcionam os legados simples, compostos e especiais, e as onze famílias patrícias de Nova Roma com suas relíquias, dons e maldições.",
+  legados: "Como funcionam os legados simples, compostos e especiais, e as treze famílias patrícias de Nova Roma com suas relíquias, dons e maldições.",
   mercado: "Perícias, vantagens e utensílios à venda, e as relíquias guardadas no Relicário da Legião.",
   coortes: "As cinco coortes da Duodécima Legião: apelidos, símbolos, lemas, campanhas e oficiais.",
   senado: "Como o Senado de Nova Roma decide, quem vota e como funciona a Tribuna da Plebe.",
