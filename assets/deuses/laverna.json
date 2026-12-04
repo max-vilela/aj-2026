@@ -1,0 +1,144 @@
+{
+  "id": "laverna",
+  "nome": "Laverna",
+  "estandarte": "/assets/img/QPa2YbS.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Nas sombras das vielas estreitas e nos bosques fechados além das muralhas de Roma, sussurra-se o nome de Laverna, a divindade puramente romana dos ladrões, dos impostores e dos ganhos ocultos. Ligada às profundezas silenciosas do Submundo e aos caminhos escuros da noite, sua natureza escapa aos padrões brilhantes do Olimpo, tornando-se a patrona silenciosa de todos os que vivem à margem das leis e sobrevivem pela astúcia. Em tempos antigos, seus devotos reuniam-se em segredo no bosque sagrado próximo à Via Salária e junto à Porta Lavernalis, onde ofereciam preces mudas com os lábios cerrados para que seus furtos, fraudes e fugas jamais fossem descobertos pela luz do dia.",
+    "Representada por vezes como uma figura envolta em mantos escuros que ocultam sua verdadeira face, simboliza o engano perfeito, a oportunidade roubada no instante certo e o desaparecimento sem deixar rastros. Essa herança furtiva manifesta-se com intensidade em sua prole no Acampamento Júpiter, onde os descendentes de Laverna destacam-se pelo semblante desarmante, pelos passos silenciosos e por uma destreza impressionante para abrir fechaduras, plantar provas falsas e escapar de qualquer emboscada. Dentro das fileiras da Legião, seus filhos atuam como batedores, espiões e sabotadores implacáveis, sabendo exatamente como desviar o olhar dos inimigos e transformar a própria sombra em arma decisiva antes que os adversários percebam o golpe."
+  ],
+  "destaque": null,
+  "possuidores": [
+    "Kwam Kimballa",
+    "Sam Verhoeven",
+    "Yaotl Cendón"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Rosto de Inocente",
+        "texto": "O recruta carrega uma expressão naturalmente desarmante aliada à lábia persuasiva herdada de Laverna, fazendo com que mortais e semideuses hesitem antes de suspeitar de sua participação em qualquer incidente. Mesmo diante de situações comprometedoras, sua postura tranquila e suas explicações improvisadas desviam a atenção para outros presentes mais chamativos nas redondezas, dificultando acusações imediatas enquanto não houver provas materiais irrefutáveis contra ele.",
+        "grau": "",
+        "id": "rosto-de-inocente-p",
+        "servico": 0,
+        "icone": "laverna-rosto-de-inocente-p.webp"
+      },
+      {
+        "nome": "Farejar da Espreita",
+        "texto": "Ligado aos domínios sombrios da patrona dos ladrões, o filho de Laverna reconhece por instinto quando um cofre, passagem e tesouro estão protegidos por armadilhas mecânicas, selos mágicos e espíritos vigilantes, sentindo um arrepio súbito na nuca antes de acionar o perigo. Essa mesma sensibilidade tátil permite compreender a estrutura interna de trincos e cadeados comuns ao simples toque dos dedos, destrancando fechaduras mundanas sem precisar de chaves, enquanto mecanismos selados por magia divina exigem outros meios para ceder.",
+        "grau": "",
+        "id": "farejar-da-espreita-p",
+        "servico": 0,
+        "icone": "laverna-farejar-da-espreita-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Passos de Fumaça",
+        "texto": "Instruído nos segredos discretos de sua mãe divina, o legionário desloca-se sem produzir ruídos audíveis nos passos e funde sua silhueta com facilidade às sombras de corredores, becos e ambientes mal iluminados. Enquanto permanece fora de embates diretos e longe de fontes de luz intensa, a penumbra envolve seus movimentos como um manto natural, permitindo infiltrar-se em acampamentos inimigos e observar sentinelas sem deixar rastros perceptíveis.",
+        "grau": "",
+        "id": "passos-de-fumaca-p",
+        "servico": 2,
+        "icone": "laverna-passos-de-fumaca-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Mente Blindada",
+        "texto": "No auge de sua maestria como herdeiro da deusa das fraudes e das fugas impossíveis, o veterano desenvolve uma maleabilidade corporal impressionante para escapar de qualquer tipo de contenção física. Cordas comuns, redes, agarrões corpo a corpo e cercos apertados falham em manter o filho de Laverna preso por muito tempo, pois suas articulações e seus movimentos fluidos encontram brechas mínimas para deslizar para fora da captura antes que o oponente firme o aperto, cedendo apenas diante de grilhões forjados em metais divinos.\n\n________________",
+        "grau": "",
+        "id": "mente-blindada-p",
+        "servico": 4,
+        "icone": "laverna-mente-blindada-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Mãos Trocadas",
+        "texto": "Ao aproximar-se a até 3x3 quadrados de um alvo e executar um gesto veloz e quase imperceptível, o recruta permuta um pequeno objeto que carrega consigo por outro de porte semelhante que o oponente esteja portando, sem que a vítima perceba a substituição no instante em que ocorre. O engano só vem à tona quando o alvo examina o item com atenção, momento em que o filho de Laverna já se afastou com o verdadeiro objeto em mãos, funcionando apenas com itens soltos e acessórios comuns que não estejam presos por encantamentos divinos.",
+        "reposicao": "4 turnos",
+        "grau": "",
+        "id": "maos-trocadas-a",
+        "servico": 1,
+        "icone": "laverna-maos-trocadas-a.webp"
+      },
+      {
+        "nome": "Toque da Ferrugem",
+        "texto": "Canalizando o aspecto corrosivo e sabotador de Laverna sobre as posses alheias, o recruta toca rapidamente uma peça de equipamento mundano, trinco e mecanismo adjacente para acelerar seu desgaste. Em um único instante, o metal oxida e emperra, travando bainhas de espadas para impedir o saque imediato no turno seguinte, bloqueando fechaduras comuns contra chaves e fazendo fivelas de escudos comuns cederem ao primeiro impacto, sem afetar armas e armaduras forjadas em metais divinos.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "toque-da-ferrugem-a",
+        "servico": 1,
+        "icone": "laverna-toque-da-ferrugem-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Máscara da Encruzilhada",
+        "texto": "Honrando a astúcia de Laverna, que ocultava seus devotos nas sombras densas dos bosques sagrados de Roma, o legionário envolve a própria silhueta com um véu durante três turnos para assumir a aparência e a voz de outra pessoa comum já observada anteriormente. O disfarce altera traços faciais, estatura aparente e vestimentas mundanas com perfeição suficiente para enganar semideuses e infiltrar-se sem levantar suspeitas, dissipando-se de imediato caso o semideus desfira um golpe ofensivo e entre em contato físico brusco com alguém.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "mascara-da-encruzilhada-a",
+        "servico": 2,
+        "icone": "laverna-mascara-da-encruzilhada-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Farsa da Moeda",
+        "texto": "Explorando o domínio de Laverna sobre o embuste e a falsificação, o veterano toca um objeto comum sem valor, como uma pedra, graveto e frasco vazio, revestindo-o com um glamour ilusório durante três turnos. Para qualquer observador em um raio de 5x5 quadrados, a peça assume o brilho sedutor de uma relíquia preciosa, bolsa de denários e pergaminho secreto, despertando uma curiosidade imediata e difícil de ignorar.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "farsa-da-moeda-a",
+        "servico": 3,
+        "icone": "laverna-farsa-da-moeda-a.webp"
+      },
+      {
+        "nome": "Dívida Impagável",
+        "texto": "Ao ferir um adversário em combate próximo, o veterano grava uma marca invisível sobre o alvo como símbolo da lei implacável de Laverna, que jamais permite que uma dívida fique sem cobrança. Durante os três turnos seguintes, sempre que o inimigo marcado desferir um golpe contra um aliado do semideus, a mesma dor e recuo físico ecoam sobre o próprio agressor na forma de uma pontada aguda no peito, interrompendo sequências ofensivas enquanto o vínculo durar.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "divida-impagavel-a",
+        "servico": 3,
+        "icone": "laverna-divida-impagavel-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Cortina de Fumaça",
+        "texto": "Sabendo que o segredo de todo grande golpe está em fazer todos olharem para o lado errado, o veterano projeta uma ilusão sensorial estridente em um ponto a até 6x6 quadrados de distância durante um turno inteiro. A manifestação simula o estrondo de um desabamento, o rugido de uma fera surgindo na retaguarda e uma cortina densa de fumaça escura que obriga os adversários próximos a desviarem o olhar e a guarda para a falsa ameaça, abrindo passagem livre para a infiltração e o ataque surpresa da Legião.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "cortina-de-fumaca-a",
+        "servico": 4,
+        "icone": "laverna-cortina-de-fumaca-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Herança Roubada",
+        "texto": "No ápice de sua audácia como herdeiro da deusa dos ladrões, o veterano toca diretamente um adversário durante o embate para furtar temporariamente uma fração de seu domínio divino. Durante os três turnos seguintes, o filho de Laverna torna-se capaz de reproduzir em si mesmo uma habilidade ativa de até Terceiro Serviço pertencente ao alvo tocado, utilizando-a com a mesma destreza antes que o talento emprestado se dissipe e retorne intacto ao seu verdadeiro dono, falhando apenas contra poderes exclusivos de divindades maiores.",
+        "reposicao": "2 vez por dia",
+        "grau": "",
+        "id": "heranca-roubada-a",
+        "servico": 5,
+        "icone": "laverna-heranca-roubada-a.webp"
+      }
+    ]
+  ]
+}

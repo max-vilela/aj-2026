@@ -1,0 +1,143 @@
+{
+  "id": "jano",
+  "nome": "Jano",
+  "estandarte": "/assets/img/uLgehUu.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Diferente dos olímpicos que atravessaram o mar vindos da Grécia, Jano é uma divindade puramente romana, tão antiga quanto as primeiras colinas de Roma e reverenciada antes mesmo dos demais deuses nas preces solenes. Senhor absoluto dos começos, dos fins, das portas e de todas as transições, é retratado com duas faces opostas voltadas simultaneamente para o passado e para o futuro, contemplando ao mesmo tempo o que ficou para trás e o que ainda está por vir. Carrega nas mãos as chaves sagradas que abrem e selam os caminhos e o bastão dos viajantes, guardando o limiar entre a paz e o conflito, a partida e o retorno, a verdade e o engano.",
+    "No coração do Fórum Romano, seu templo de portas duplas funcionava como o termômetro vivo do destino do Império: permaneciam escancaradas enquanto as legiões marchavam em guerra pelo mundo e só eram cerradas nos raros tempos de paz absoluta. Essa autoridade sobre os ciclos também consagrou janeiro, o primeiro mês do ano, e as antigas moedas de bronze cunhadas com sua efígie bifronte. No Acampamento Júpiter, essa natureza dual molda o corpo e a mente de sua prole: seus descendentes demonstram ambidestria natural, percepção aguçada para emboscadas pelas costas e um senso realista e estratégico que os torna observadores difíceis de enganar. Na arena e nas missões da Legião, os filhos de Jano dominam o ritmo das transições, abrindo brechas onde parecia haver bloqueio e manipulando o tempo imediato dos combates para garantir que Roma sempre tenha a última palavra."
+  ],
+  "destaque": null,
+  "possuidores": [
+    "Anvika Sen",
+    "Nero Santoro Leone"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Rosto na Nuca",
+        "texto": "Em homenagem direta ao semblante bifronte de Jano, que observa simultaneamente o que ficou para trás e o que vem adiante, os descendentes do deus das transições jamais são pegos desprevenidos por ameaças vindas de suas costas. Sons sutis, deslocamentos de ar e alterações no terreno atrás de si são captados por instinto, permitindo reagir com movimentos rápidos para escapar de emboscadas na retaguarda como se um segundo par de olhos vigiasse cada passo dado às suas costas, falhando apenas contra habilidades divinas absolutas de ocultação.",
+        "grau": "",
+        "id": "rosto-na-nuca-p",
+        "servico": 0,
+        "icone": "jano-rosto-na-nuca-p.webp"
+      },
+      {
+        "nome": "Ambidestria",
+        "texto": "A mesma dualidade que governa o senhor das portas e dos começos manifesta-se na coordenação motora do recruta dentro da arena. Diferente da maioria dos guerreiros da Legião, o filho de Jano possui destreza e potência equivalentes em ambas as mãos, manejando o braço esquerdo e o direito sem qualquer perda de precisão. Essa simetria permite dominar uma segunda arma distinta de sua especialidade principal com a mesma maestria, alternando ângulos de ataque e defesa de forma imprevisível durante o duelo.",
+        "grau": "",
+        "id": "ambidestria-p",
+        "servico": 0,
+        "icone": "jano-ambidestria-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Instinto do Limiar",
+        "texto": "Herdeiro do guardião das passagens e das escolhas, o legionário desenvolve um faro apurado para identificar rotas ocultas, destravar fechaduras mecânicas comuns com um simples toque e distinguir verdades de mentiras durante interações diretas. Essa mesma lucidez bifronte ancora sua mente contra interferências externas, reduzindo em um turno a duração de ilusões leves, encantamentos emocionais e confusões sensoriais aplicados por outros semideuses.",
+        "grau": "",
+        "id": "instinto-do-limiar-p",
+        "servico": 2,
+        "icone": "jano-instinto-do-limiar-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Senhor dos Começos e dos Fins",
+        "texto": "No auge de sua maturidade divina, a autoridade de Jano sobre o início e o término de todas as coisas passa a governar os efeitos que recaem sobre o próprio corpo do veterano. Sempre que o semideus é atingido por venenos, maldições e condições debilitantes lançadas por adversários, essas energias dissipam-se na metade do tempo previsto, respeitando o mínimo de um turno de duração. Em contrapartida, qualquer bênção, estímulo físico e proteção mágica recebida de fontes aliadas prolonga-se pelo dobro do tempo original sobre ele, sustentando seu vigor nas batalhas mais longas.\n\n________________",
+        "grau": "",
+        "id": "senhor-dos-comecos-e-dos-fins-p",
+        "servico": 4,
+        "icone": "jano-senhor-dos-comecos-e-dos-fins-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Cara",
+        "texto": "Sendo Jano o primeiro deus a ser cunhado nas antigas moedas romanas, seus descendentes carregam uma peça de bronze encantada com o rosto bifronte gravado em uma das faces. Ao lançar a moeda ao alto e fazê-la cair voltada para a efígie do deus dos começos, uma energia dourada envolve o corpo do recruta, renovando seu fôlego muscular para apagar o cansaço acumulado, fechando cortes superficiais e dissipando efeitos leves de tontura e lentidão que comprometam seus movimentos.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "cara-a",
+        "servico": 1,
+        "icone": "jano-cara-a.webp"
+      },
+      {
+        "nome": "Coroa",
+        "texto": "Gravada no reverso da mesma moeda de bronze, a figura enigmática da esfinge simboliza o julgamento severo e as provações de Jano. Quando o legionário invoca o poder dessa face contra um adversário posicionado a até 4x4 quadrados de distância, uma onda de desorientação mental atinge a vítima por um turno inteiro, fazendo o oponente perder o equilíbrio sobre os próprios pés, hesitar na guarda e ficar vulnerável à investida seguinte.",
+        "reposicao": "6 turnos",
+        "grau": "I",
+        "id": "coroa-i-a",
+        "servico": 1,
+        "icone": "jano-coroa-i-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Passo Entre Mundos",
+        "texto": "Como herdeiro do guardião das portas e das passagens, o legionário abre fendas espaciais para cruzar o campo de batalha sem percorrer o solo. Exigindo um turno inteiro de concentração sem sofrer golpes que interrompam o foco e limitado a um alcance máximo de 8x8 quadrados dentro de um local já conhecido e desobstruído, o semideus conjura um portal luminoso que o transporta instantaneamente para o ponto escolhido. A fenda permite apenas a passagem do próprio conjurador, dissipa-se no instante em que ele atravessa e impede qualquer alteração de rota durante o trajeto.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "passo-entre-mundos-a",
+        "servico": 2,
+        "icone": "jano-passo-entre-mundos-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Cara II",
+        "texto": "No ápice de sua sintonia com a face bifronte de Jano, o veterano canaliza a energia dos recomeços para dobrar uma fração do tempo a seu favor. Ao ativar o poder da moeda, o semideus revigora sua postura física pelos dois turnos seguintes e reproduz imediatamente, no mesmo instante, a exata última ação física básica que tenha executado com sucesso no turno anterior. Na prática, caso tenha acabado de acertar um corte de espada, disparar uma flecha certeira e aparar um golpe com o escudo, o tempo retrocede uma fração de segundo para repetir exatamente aquele movimento, sem conseguir duplicar habilidades ativas divinas e efeitos de relíquias.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "cara-ii-a",
+        "servico": 3,
+        "icone": "jano-cara-ii-a.webp"
+      },
+      {
+        "nome": "Coroa",
+        "texto": "A esfinge gravada no reverso da moeda manifesta o lado mais implacável da dualidade de Jano contra um adversário posicionado a até 7x7 quadrados de distância. Atingido pelo pulso bifronte, o inimigo passa a enxergar duas imagens perfeitamente sobrepostas de tudo ao seu redor durante dois turnos, perdendo a noção real de profundidade e distância. Incapaz de distinguir qual silhueta é verdadeira, o oponente erra obrigatoriamente o primeiro golpe físico que tentar desferir e falha ao tentar bloquear investidas diretas enquanto a visão dupla persistir.",
+        "reposicao": "10 turnos",
+        "grau": "II",
+        "id": "coroa-ii-a",
+        "servico": 3,
+        "icone": "jano-coroa-ii-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Ecos do Tempo",
+        "texto": "Como descendente da divindade que contempla simultaneamente o passado e o porvir, o veterano desvenda a história oculta de objetos, armas e seres vivos através de um toque contínuo. Ao repousar a mão sobre um artefato e uma criatura, sua mente percorre o fluxo temporal daquele alvo, revelando sua origem, os eventos marcantes que presenciou e as memórias recentes até o instante presente. Essa mesma sensibilidade faz o semideus ouvir dois murmúrios distintos momentos antes de grandes emboscadas, alertando-o sobre perigos iminentes sem revelar todos os detalhes do futuro.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "ecos-do-tempo-a",
+        "servico": 4,
+        "icone": "jano-ecos-do-tempo-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Status Quo",
+        "texto": "Entoando um cântico ancestral preservado nos rituais mais antigos de Roma, o veterano exerce a autoridade suprema de Jano para retroceder o estado vital de si mesmo e de um aliado próximo no tempo sem alterar suas posições físicas. Envolvido por uma luz esbranquiçada intensa, o corpo do alvo retorna a um instante anterior de saúde plena, fechando ferimentos graves e dissipando maldições recentes. Por desafiar a ordem natural do tempo, a invocação exige um sacrifício real no momento da prece, obrigando o filho de Jano a consumir permanentemente uma relíquia pessoal, um troféu de grande valor e abdicar do uso de uma de suas próprias habilidades ativas pelo restante do combate, além de cair exausto sem poder lançar poderes durante os três turnos seguintes.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "status-quo-a",
+        "servico": 5,
+        "icone": "jano-status-quo-a.webp"
+      }
+    ]
+  ]
+}

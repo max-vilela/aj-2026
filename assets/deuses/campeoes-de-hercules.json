@@ -1,0 +1,196 @@
+{
+  "id": "campeoes-de-hercules",
+  "nome": "Campeões de Hércules",
+  "estandarte": "/assets/estandartes/entidade_herois_de_hercules.webp",
+  "titulo": "",
+  "introducao": [
+    "Toda lenda, todo mito, nasce ou surge de algum lugar. Por trás de cada herói há uma história cujo propósito está intimamente ligado à salvação do mundo que conhecemos. De tempos em tempos, novas ameaças surgem, cada vez mais perigosas e mortais que as anteriores. Por isso, de tempos em tempos, homens e mulheres corajosos são escolhidos para serem os principais responsáveis pela derrota desses inimigos tão perigosos e cruéis. De tempos em tempos, surge uma nova lenda. E dessa vez, essa lenda é sua."
+  ],
+  "destaque": {
+    "titulo": "Marcos Heróicos",
+    "texto": "Os Marcos Heróicos são conquistas alcançadas pelos Campeões em determinados pontos de sua história, garantindo a eles uma evolução em seus poderes naturais através da absorção da essência de criaturas mitológicas. Quando um Marco é alcançado, o Campeão de Hércules se fortalece e, aos poucos, se aproxima da imagem do que é ser um verdadeiro herói.\n\nTouro de Creta: Concede um aumento estrondoso na força física do Campeão, tornando-se capaz de, por exemplo, derrubar uma parede com um soco, saltar cinco metros de altura e arremessar inimigos uns nos outros com a potência de seus golpes, se transformando em uma verdadeira ameaça a ser temida no campo de batalha.\n\nÉgua de Diomedes: Herda a força nas pernas das criaturas, conseguindo correr uma maratona sem se cansar, além de conseguir avançar seis quadrados por ação.\n\nLeão de Nemeia: Derrotá-lo garante ao Campeão um aumento em sua resistência física, conseguindo suportar cortes de espadas e lanças desde que sejam feitas de metais comuns, além de dificultar perfurações de flechas e dardos a uma distância de mais de seis quadrados.\n\nHidra de Lerna: O Campeão que derrotá-la adquire a capacidade regenerativa da besta lendária, conseguindo curar feridas profundas e estancar sangramento de membros amputados, embora não seja capaz de criar um novo no lugar ou se salvar de ataques fatais."
+  },
+  "possuidores": [
+    "Atalanta",
+    "Jace Calloway",
+    "Luís Aguilar"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Força Hercúlea",
+        "texto": "Escolhidos pela divindade que mais representa a força, os Campeões de Hércules encabeçam o topo da hierarquia física do Acampamento Júpiter, superando filhos de Marte, Vulcano, Belona e dos Maiores. Conseguem amassar escudos com duas pancadas bem centralizadas, erguer uma pessoa normal sem esforço e manusear qualquer arma de duas mãos com apenas uma. A compleição corporal  também aumenta sua resistência e vigor, permitindo ao semideus continuar lutando por mais tempo até que alcance a exaustão.",
+        "grau": "",
+        "id": "forca-herculea-p",
+        "servico": 0,
+        "icone": "campeoes-de-hercules-forca-herculea-p.webp"
+      },
+      {
+        "nome": "Heroísmo",
+        "texto": "Atuando como a manifestação física e crível do que é ser um herói, os Campeões de Hércules são os primeiros a encarar os monstros e oponentes mais fortes do campo de batalha, dispostos a se sacrificarem pelos fracos e indefesos mesmo que a ameaça seja muito maior do que eles são capazes de enfrentar. Essa característica influencia aliados presentes no momento do embate, inspirando-os e garantindo a coragem necessária para continuar a batalha. Aqueles que portam ferimentos não mortais ou incapacitantes conseguem se manter no confronto por mais quatro turnos além do seu limite, restabelecendo vigor e moral.",
+        "grau": "",
+        "id": "heroismo-p",
+        "servico": 0,
+        "icone": "campeoes-de-hercules-heroismo-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Caminho Bélico",
+        "texto": "Torna-se especialista no manuseio de um armamento a escolha, transformando-se em um dos melhores combatentes da sua geração, sendo capaz de, por exemplo, arremessar uma espada em um alvo até quatro quadrados de distância, desde que estabeleça uma mira prévia, e aumentando em três para arremessos de lança. Com um arco e flechas, por mais que não chegue perto das Amazonas em perícia, é capaz de abastecer, armar o cordel e mirar na mesma ação.",
+        "grau": "",
+        "id": "caminho-belico-p",
+        "servico": 1,
+        "alternativa": true,
+        "icone": "campeoes-de-hercules-caminho-belico-p.webp"
+      },
+      {
+        "nome": "Caminho do Punho",
+        "texto": "Caso o Campeão abdique da escolha de manusear armas, ele se torna perito no combate com os punhos. Sua consciência corporal garante reflexos apurados que acompanham naturalmente os comandos do corpo, podendo desferir socos capazes de romper estruturas mais leves. Uma velocidade sobre humana é aderida aos golpes, que se tornam tão ágeis que permitem desvios e ataques extremamente coordenados na mesma ação.",
+        "grau": "",
+        "id": "caminho-do-punho-p",
+        "servico": 1,
+        "alternativa": true,
+        "icone": "campeoes-de-hercules-caminho-do-punho-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Caçador de Bestas",
+        "texto": "Os Campeões de Hércules, por serem acostumados a lidar com feras extremamente poderosas, desenvolveram um instinto natural para detectar e identificar criaturas com mais facilidade que um semideus convencional. Uma vez dentro do radar, nenhuma criatura consegue escapar de suas garras por meios naturais, sendo possível rastrear através do cheiro, pegadas ou mesmo de resquícios menores de presença deixados no ambiente. Conseguem, também, armazenar informações a respeito dos poderes e fraquezas de determinados monstros, nunca sendo pegos desprevenidos por um mesmo inimigo.",
+        "grau": "",
+        "id": "cacador-de-bestas-p",
+        "servico": 2,
+        "icone": "campeoes-de-hercules-cacador-de-bestas-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Determinação Irredutível",
+        "texto": "Símbolos de qualidades como perseverança, altruísmo e resiliência, os Campeões de Hércules desenvolvem uma mente blindada a investidas que tentem violar suas virtudes, resistentes a qualquer tipo de manipulação mental ou emocional que busque fazê-los irem contra os seus próprios princípios. Isso não os torna imunes às ações de indivíduos mais poderosos que ele, como semideuses com maior experiência, deuses, entidades e afins, só diminui o estrago que seria feito.",
+        "grau": "",
+        "id": "determinacao-irredutivel-p",
+        "servico": 3,
+        "icone": "campeoes-de-hercules-determinacao-irredutivel-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Último Fôlego",
+        "texto": "A perseverança impele os heróis a continuarem lutando mesmo quando a situação parece impossível, obrigando-os a permanecerem de pé até nas horas em que a exaustão e a morte parecem inevitáveis. Ossos quebrados, membros amputados; desde que não receba um golpe fatal, o Campeão de Hércules sempre poderá seguir lutando até o fim. Essa condição, porém, não concede uma regeneração absurda capaz de curar feridas profundas, apenas fornece as condições necessárias para que resista e mantenha a vontade de continuar atuando em prol dos fracos e indefesos.",
+        "grau": "",
+        "id": "ultimo-folego-p",
+        "servico": 4,
+        "icone": "campeoes-de-hercules-ultimo-folego-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Longevidade",
+        "texto": "Poucos são os Campeões escolhidos por Hércules que alcançam esse nível ainda com vida, pois todos eles são destinados a terem uma morte honrosa no campo de batalha ao fim de suas jornadas. Como recompensa pelos feitos conquistados e pela capacidade de superar o destino, Juventas, esposa de Hércules, abençoa o Campeão com o dom da juventude eterna, tornando-o imune ao efeito do tempo e o impedindo de perecer perante causas naturais.",
+        "grau": "",
+        "id": "longevidade-p",
+        "servico": 5,
+        "icone": "campeoes-de-hercules-longevidade-p.webp"
+      }
+    ]
+  ],
+  "ativas": [
+    [
+      {
+        "nome": "Rugido de Batalha",
+        "texto": "Amedronta inimigos e criaturas de menor porte com um potente grito, colocando-os em uma situação desfavorável perante a primeira investida do Campeão de Hércules e atrasando o tempo de reação destes. Aliados não são afetados pelo grito, ancorados pelo Heroísmo e pela certeza de que o Campeão certamente os protegerá no campo de batalha.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "rugido-de-batalha-a",
+        "servico": 0,
+        "icone": "campeoes-de-hercules-rugido-de-batalha-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Lâmina do Herói",
+        "texto": "O Campeão de Hércules torna-se apto a envolver sua lâmina ou a ponta de suas flechas, a depender do instrumento escolhido na passiva Mestre em Combate, com uma aura dourada, aumentando a capacidade de corte e de perfuração da arma pelos três turnos de permanência da habilidade. Objetos leves, como escudos de madeira, são facilmente violados e transpassados. Em uma colisão de espadas, lanças ou proteções mais resistentes, a energia rebate o armamento opositor, abrindo uma brecha de um turno em sua guarda e o deixando momentaneamente vulnerável.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "lamina-do-heroi-a",
+        "servico": 1,
+        "icone": "campeoes-de-hercules-lamina-do-heroi-a.webp"
+      },
+      {
+        "nome": "Onda Sísmica",
+        "texto": "O Campeão de Hércules que escolheu seguir pelo caminho do punho na passiva Mestre em Combate é capaz de acumular poder nas palmas de suas mãos e, através da força sem igual que possuí, gerar uma onda de impacto devastadora com o bater das mãos, derrubando e desarmando oponentes despreparados em um raio de quatro quadrados e desestabilizando investidas de criaturas de médio porte. A potência da palmada acompanha a evolução física do Campeão, chegando a alcançar seis quadrados a partir do terceiro nível e afetar criaturas de grande porte a partir do quarto.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "onda-sismica-a",
+        "servico": 1,
+        "icone": "campeoes-de-hercules-onda-sismica-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Proteção Divina",
+        "texto": "Para proteger seus companheiros, o Campeão de Hércules consegue, através da habilidade, criar um laço com até dois aliados e por até dois turnos, permitindo que parte do dano causado a eles seja transferido para o próprio Campeão, que aproveita de sua alta resistência corporal para tomar para si mazelas que seriam grandes demais para eles aguentarem sozinhos.",
+        "reposicao": "duas vezes por combate",
+        "grau": "",
+        "id": "protecao-divina-a",
+        "servico": 2,
+        "icone": "campeoes-de-hercules-protecao-divina-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Instinto de Cerineia",
+        "texto": "O Campeão entra em um estado de calmaria total e encurta seu tempo de reação, conseguindo se esquivar duas vezes seguidas de ataques a cada dois turnos de intervalo enquanto a habilidade perdurar. Adquire a chance de executar um desvio perfeito nesse mesmo intervalo de dois turnos, evitando uma investida que normalmente não seria possível. Além disso, é possível lidar com até dois oponentes em simultâneo, reagindo aos seus ataques como se estivesse enfrentando apenas um. A condição permanece ativa por no máximo cinco turnos, e no final da duração, o Campeão é tomado pelo cansaço extremo.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "instinto-de-cerineia-a",
+        "servico": 3,
+        "icone": "campeoes-de-hercules-instinto-de-cerineia-a.webp"
+      },
+      {
+        "nome": "Cólera de Erimanto",
+        "texto": "O Campeão é tomado por um ímpeto bestial que transforma seus ataques físicos em golpes devastadores. Nesse estado, um impacto bem sucedido na cabeça é o suficiente para nocautear oponentes mais fracos e atordoar severamente mesmo aqueles que possuem a resistência como maior arma. Inspira temor nas mentes mais frágeis, instigando-os a não terem o Campeão de Hércules como alvo prioritário. Adquire a chance de executar um ataque perfeito a cada dois turnos, impossível de ser defendido, que condena o alvo a desviar ou tomar o golpe. A condição permanece ativa por no máximo cinco turnos, e no final da duração, o Campeão é tomado pelo cansaço extremo.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "colera-de-erimanto-a",
+        "servico": 3,
+        "icone": "campeoes-de-hercules-colera-de-erimanto-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Grilhões do Cérbero",
+        "texto": "O feito de Hércules ao descer para o Mundo Inferior e capturar Cérbero tornou-se um dos maiores feitos do herói enquanto vivo. Numa expressão dessa força, os campeões manifestam correntes douradas de origem divina, as quais o comprimento é totalmente adaptado ao tamanho da vítima. Os grilhões restringem os movimentos de até dois adversários simultaneamente numa distância de 4x4, contando com uma resistência sobrenatural. Elas se tornam progressivamente mais rígidas quanto maior for a força empregada para escapar, comprometendo o movimento do alvo com base na força aplicada. A habilidade perdura por até quatro turnos.",
+        "reposicao": "uma vez por combate",
+        "grau": "",
+        "id": "grilhoes-do-cerbero-a",
+        "servico": 4,
+        "icone": "campeoes-de-hercules-grilhoes-do-cerbero-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Fardo do Herói",
+        "texto": "Hércules se tornou o guardião do mundo conhecido, recebendo a tarefa de resguardar os pilares de Cálpe e Ábila por toda a eternidade. Mas o mundo ainda precisa de heróis capazes de protegê-lo quando a situação exigir. Em troca de um sacrifício, o Campeão é tomado por uma energia divina capaz de romper barreiras e elevá-lo a um nível de poder extremo, aumentando em trinta vezes todos os seus atributos físicos e preenchendo-o com um vigor inesgotável, colocando-o de igual com deuses e entidades e o transformando em uma figura imbatível no campo de batalha. O ímpeto permanece ativo por até oito turnos, e no final da duração, além de deixar o Campeão exausto e incapaz de seguir lutando, tira dele um de seus sentidos por alguns dias.",
+        "reposicao": "uma vez por dia",
+        "grau": "",
+        "id": "fardo-do-heroi-a",
+        "servico": 5,
+        "icone": "campeoes-de-hercules-fardo-do-heroi-a.webp"
+      }
+    ]
+  ],
+  "aviso": {
+    "titulo": "Dois caminhos no Primeiro Serviço",
+    "texto": "No Primeiro Serviço o Campeão escolhe um caminho: o Caminho Bélico, com um armamento à escolha, ou o Caminho do Punho, para quem abre mão das armas. Cada caminho define a habilidade ativa desse serviço: Lâmina do Herói para quem empunha uma arma, Onda Sísmica para quem luta com os punhos."
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "esculapio",
+  "nome": "Esculápio",
+  "estandarte": "/assets/img/pouwOqL.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Antes mesmo de ascender ao Olimpo como o senhor supremo da medicina e da cura, Esculápio desafiou a fronteira mais sagrada do universo ao arrancar almas das garras da morte. Nascido da união entre Apolo e a mortal Corônis, cresceu nas encostas arborizadas sob a tutela do centauro Quíron, absorvendo os segredos ocultos das ervas, das cirurgias e dos venenos. Seu talento ultrapassou qualquer limite mortal quando passou a utilizar o sangue prodigioso da górgona Medusa não apenas para salvar moribundos, mas para devolver o sopro de vida aos mortos. A ousadia abalou o equilíbrio do cosmos e enfureceu Plutão, levando Júpiter a fulminar o curandeiro com um raio celeste para restaurar a lei natural, apenas para ressuscitá-lo depois como uma divindade imortal diante da grandiosidade de seu legado.",
+    "Nas margens do Rio Tibre, sua chegada salvou a própria República Romana de uma peste devastadora quando uma serpente sagrada vinda de Epidauro escolheu a Ilha Tiberina como morada, erguendo ali o maior santuário de cura do Império. Nos templos de Esculápio, enfermos de todas as províncias buscavam o sono sagrado na esperança de receber diagnósticos e milagres enviados diretamente pelo deus. No Acampamento Júpiter, essa herança antiga pulsa de forma visceral nos legionários que carregam seu sangue: são guerreiros de pulso firme, olhar analítico e mente serena diante das piores atrocidades do campo de batalha, capazes de ler cada fratura na guarda inimiga com precisão cirúrgica enquanto mantêm seus companheiros vivos contra todas as probabilidades."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Triagem de Campanha",
+        "texto": "Os filhos de Esculápio carregam no sangue o saber prático dos médicos das legiões romanas e um organismo blindado contra enfermidades comuns. Seu corpo neutraliza naturalmente infecções causadas por lâminas enferrujadas, fungos e venenos convencionais de animais peçonhentos. Em emergências de campo, o recruta reconhece de imediato a ordem de prioridade para estancar sangramentos, imobilizar fraturas e identificar ervas e musgos capazes de higienizar feridas abertas ou aliviar febres agudas durante uma marcha.",
+        "grau": "",
+        "id": "triagem-de-campanha-p",
+        "servico": 0,
+        "icone": "esculapio-triagem-de-campanha-p.webp"
+      },
+      {
+        "nome": "Herança Ofídica",
+        "texto": "Ligados ao animal sagrado de seu pai, a serpente, os descendentes de Esculápio possuem uma sensibilidade térmica apurada na pele e postura firme em combate. Essa percepção permite notar variações sutis de calor no ambiente para rastrear seres vivos ocultos na escuridão total e atrás de cortinas de fumaça. Ao mesmo tempo, a precisão exigida nos procedimentos cirúrgicos garante mãos livres de tremores, assegurando firmeza absoluta na empunhadura de suas armas mesmo sob pressão.",
+        "grau": "",
+        "id": "heranca-ofidica-p",
+        "servico": 0,
+        "icone": "esculapio-heranca-ofidica-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Anatomia Militar",
+        "texto": "O olhar treinado do legionário funciona como um diagnóstico imediato ao observar qualquer pessoa em um raio de até quatro quadrados. Ele identifica de prontidão fraturas antigas, distensões musculares, pontos de sangramento e articulações comprometidas pelo cansaço. Em duelo, essa leitura precisa orienta seus golpes diretamente para as regiões já fragilizadas do adversário para forçar o recuo ou a queda, enquanto fora da ofensiva permite erguer e carregar aliados feridos sem perder o equilíbrio ou a cadência dos passos.",
+        "grau": "",
+        "id": "anatomia-militar-p",
+        "servico": 2,
+        "icone": "esculapio-anatomia-militar-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Sangue da Serpente",
+        "texto": "No auge de sua maturidade divina, o organismo do veterano domina as próprias funções vitais com a resiliência das serpentes sagradas de Esculápio. O semideus suprime automaticamente o choque traumático diante de dores agudas para evitar desmaios e mantém a respiração controlada pelo triplo do tempo normal em ambientes tomados por fumaça ou gases. Além disso, sua pele acelera a cicatrização natural para fechar cortes superficiais e estancar sangramentos leves em poucos instantes, bloqueando apenas o uso de habilidades ativas por dois turnos caso precise conter lacerações médias mais exigentes.\n\n________________",
+        "grau": "",
+        "id": "sangue-da-serpente-p",
+        "servico": 4,
+        "icone": "esculapio-sangue-da-serpente-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Ecdise",
+        "texto": "Inspirado na troca de pele das serpentes sagradas, o legionário inicia um processo de metamorfose externa que exige dois turnos de preparação em concentração absoluta. Ao final do período, a camada superficial de sua epiderme se descama, moldando os tecidos para replicar com exatidão a aparência, a altura, os traços faciais e a estrutura física externa de outro semideus escolhido. O disfarce biológico é puramente visual e se desfaz espontaneamente após alguns minutos (quatro turnos) ou se o legionário sofrer um impacto físico direto.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "ecdise-a",
+        "servico": 1,
+        "icone": "esculapio-ecdise-a.webp"
+      },
+      {
+        "nome": "Grilhões de Linho",
+        "texto": "O legionário foca sua energia mística nas próprias vestes, fazendo com que tiras de tecido de sua túnica se desprendam e se estiquem rapidamente pelo ar como serpentes de pano. Essas faixas avançam em linha reta e se enrolam com força extrema ao redor dos braços e das pernas de uma vítima posicionada a até três quadrados de distância. O aperto prende os membros do alvo contra o próprio corpo, interrompendo imediatamente qualquer movimento de ataque e travando o deslocamento do inimigo por um turno.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "grilhoes-de-linho-a",
+        "servico": 1,
+        "icone": "esculapio-grilhoes-de-linho-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Resfolego Premium",
+        "texto": "O legionário gera nas palmas das mãos uma energia térmica amarelada que se propaga e se intensifica de acordo com o tempo de concentração. A liberação imediata dessa energia permite direcioná-la para fechar arranhões e cortes de raspão de aliados instantaneamente, coagulando o sangue de grandes perfurações para estancar a hemorragia, embora mantenha a dor latente e o risco de reabrir o ferimento com movimentos bruscos, limitando-se a ajustar dedos torcidos sem soldar ossos fraturados. Quando usado em si mesmo essa energia, no seu próprio peito durante 3 turnos seguidos faz com que o calor se acumule internamente, expandindo-se até atingir o ápice celular para restaurar sua própria vitalidade e energia a 100%, eliminando completamente o esgotamento físico pessoal.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "resfolego-premium-a",
+        "servico": 2,
+        "icone": "esculapio-resfolego-premium-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Fiador Biológico",
+        "texto": "O legionário aponta as palmas das mãos para um aliado situado a até seis quadrados de distância e sela um vínculo vital durante dois turnos. Enquanto a ligação permanece ativa, todo ferimento físico direcionado ao companheiro protegido é completamente desviado do corpo dele e transferido de forma integral para o filho de Esculápio. Cortes profundos, perfurações e impactos contundentes manifestam-se exatamente com a mesma gravidade e intensidade na pele e nos ossos do semideus, exigindo que ele suporte o castigo em lugar do parceiro.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "fiador-biologico-a",
+        "servico": 3,
+        "icone": "esculapio-fiador-biologico-a.webp"
+      },
+      {
+        "nome": "Área Restrita",
+        "texto": "O legionário finca a base de sua arma no solo e expande uma aura esmeralda translúcida que cobre um perímetro de 3x3 quadrados ao seu redor durante dois turnos. Essa cúpula sagrada atua como um santuário de purificação biológica dentro da arena, desintegrando instantaneamente nuvens de gás tóxico, poeiras ácidas, miasmas pestilentos e esporos fúngicos nocivos no momento em que tocam a borda da barreira, mantendo o ar completamente limpo e seguro para quem luta ao seu lado.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "area-restrita-a",
+        "servico": 3,
+        "icone": "esculapio-area-restrita-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Peçonha da Górgona",
+        "texto": "Honrando o segredo antigo do sangue venenoso da Górgona confiado a Esculápio, o semideus desliza os dedos sobre o próprio armamento e reveste o metal com uma camada densa de peçonha esmeralda durante cinco turnos. Sempre que um impacto perfura a guarda de um adversário enquanto a substância permanece ativa, a toxina penetra na corrente sanguínea para deixar a vítima anestesiada por um turno inteiro, turvando sua visão, retardando seus reflexos e fazendo seus passos vacilarem sobre o terreno. Caso o mesmo oponente sofra três golpes consecutivos sob essa exposição contínua antes que o efeito cesse, o acúmulo do veneno sobrecarrega seus sentidos e induz um desmaio profundo.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "peconha-da-gorgona-a",
+        "servico": 4,
+        "icone": "esculapio-peconha-da-gorgona-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Não no Meu Plantão",
+        "texto": "Inspirado no milagre histórico em que a serpente de Esculápio tocou o solo da Ilha Tiberina para conter a peste em Roma, o veterano realiza uma intervenção extrema para impedir a morte iminente de um aliado. Aplicável exclusivamente em companheiros que estejam inconscientes e à beira da morte há no máximo dois turnos, falhando completamente caso o alvo já tenha sofrido óbito definitivo e decapitação, o semideus inicia uma prece ritualística em latim durante três turnos sem sofrer interrupções. Ao concluir o ritual, a energia do santuário estabiliza os sinais vitais do ferido e o traz de volta à consciência em estado debilitado, incapaz de lutar e usar poderes ativos pelo restante do combate e exigindo repouso imediato fora da arena.",
+        "reposicao": "2 vezes por dia",
+        "grau": "",
+        "id": "nao-no-meu-plantao-a",
+        "servico": 5,
+        "icone": "esculapio-nao-no-meu-plantao-a.webp"
+      }
+    ]
+  ]
+}

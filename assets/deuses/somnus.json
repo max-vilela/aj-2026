@@ -1,0 +1,139 @@
+{
+  "id": "somnus",
+  "nome": "Somnus",
+  "estandarte": "/assets/img/qkXNxFA.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Nas cavernas silenciosas do Submundo onde nem o brilho do sol nem o clamor da guerra ousam penetrar, habita Somnus, a personificação antiga e serena do sono. Filho primordial de Nox, a Noite, e irmão gêmeo de Mors, a Morte, governa o repouso que abraça mortais e imortais ao cair das estrelas. Em seu palácio sombrio banhado pelas águas murmurejantes do Rio Lete, cercado por campos infindáveis de papoulas negras e ervas soníferas, Somnus tece o silêncio da noite com suas asas escuras e seu ramo embebido no orvalho do esquecimento, ostentando um poder tão sutil e absoluto que chegou a adormecer o próprio Júpiter sob o peso irresistível de seu toque.",
+    "Embora pareça indolente e tranquilo diante das disputas sangrentas do Olimpo, sua autoridade sobre a mente inconsciente e o mundo dos sonhos o torna uma força temida em silêncio. No Acampamento Júpiter, essa natureza plácida e enigmática reflete-se de modo marcante em sua prole: seus descendentes costumam exibir feições serenas, passos completamente silenciosos e um hábito curioso de cochilar nos momentos mais improváveis, mantendo ainda assim reflexos instintivos sempre alertas. Dentro das fileiras da Legião, os filhos de Somnus destacam-se como infiltradores silenciosos e estrategistas pacientes, espalhando letargia pesada sobre as formações inimigas, invadindo segredos ocultos nos sonhos alheios e derrubando adversários vigorosos sem precisar erguer a voz."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Que Sono!",
+        "texto": "Acostumado a adormecer em qualquer lugar e horário sob a bênção de Somnus, o recruta aproveita cada cochilo breve como uma noite inteira de repouso. Ao dormir durante dois turnos seguidos, seu organismo dissipa a fadiga acumulada e fecha cortes superficiais leves, enquanto seus reflexos corporais permanecem alertas em estado de sonambulismo. Mesmo de olhos semicerrados, o semideus reage por instinto para despertar e bloquear o primeiro ataque iminente caso alguém tente surpreendê-lo enquanto descansa.",
+        "grau": "",
+        "id": "que-sono-p",
+        "servico": 0,
+        "icone": "somnus-que-sono-p.webp"
+      },
+      {
+        "nome": "Silêncio Noturno",
+        "texto": "Como herdeiro do senhor da quietude noturna, o filho de Somnus desloca-se sem produzir o menor ruído no ambiente. Seus passos não rangem em tábuas velhas, não estalam em folhas secas e não ecoam em corredores de pedra, impedindo até mesmo o tilintar metálico de sua armadura. Fora de confrontos diretos, sua presença discreta mistura-se à tranquilidade da noite e permite atravessar sentinelas distraídas sem despertar suspeitas.",
+        "grau": "",
+        "id": "silencio-noturno-p",
+        "servico": 0,
+        "icone": "somnus-silencio-noturno-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Demos Oneiroi",
+        "texto": "Quando o legionário relaxa a mente em profundo repouso próximo a alguém que esteja dormindo, sua consciência cruza as fronteiras do Reino dos Sonhos para caminhar dentro da mente adormecida do alvo. No interior do sonho, o filho de Somnus observa fragmentos de memórias recentes e descobre acontecimentos marcantes dos últimos três meses da vida daquela pessoa, embora sua própria silhueta ainda seja reconhecível pelo sonhador até que ele alcance maior domínio espiritual. Enquanto permanece imerso no sono, sua mente torna-se uma fortaleza trancada contra invasões psíquicas e ilusões externas.",
+        "grau": "",
+        "id": "demos-oneiroi-p",
+        "servico": 2,
+        "icone": "somnus-demos-oneiroi-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Maré de Letargia",
+        "texto": "No ápice de sua afinidade com o deus do sono, a simples presença do veterano irradia uma aura pesada de sonolência em um perímetro de três quadrados ao seu redor. Os adversários que permanecem dentro desse alcance sentem as pálpebras pesarem e o fôlego encurtar gradualmente, perdendo a disposição para executar investidas em corrida e sequências rápidas de ataques enquanto lutam contra o cansaço súbito. Somada a essa aura entorpecente, sua vivência no Reino dos Sonhos permite pressentir instintivamente o maior medo oculto no coração de quem o encara.\n\n________________",
+        "grau": "",
+        "id": "mare-de-letargia-p",
+        "servico": 4,
+        "icone": "somnus-mare-de-letargia-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Fôlego do Sono",
+        "texto": "Onde o filho de Somnus caminha, o sono e a indolência acompanham seus passos como uma névoa silenciosa. Direcionando sua presença sonolenta a um adversário posicionado a até 5x5 quadrados de distância, o recruta solta um bocejo lento que contagia imediatamente a vítima sem exigir turnos prévios de concentração. O alvo sente uma onda repentina de cansaço abater-se sobre seus sentidos, começando a bocejar, piscando devagar e perdendo o foco ofensivo durante dois turnos, falhando apenas contra adversários que já estejam em meio a uma investida frenética.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "folego-do-sono-a",
+        "servico": 1,
+        "icone": "somnus-folego-do-sono-a.webp"
+      },
+      {
+        "nome": "Lâmina Adormecida",
+        "texto": "O recruta profere uma prece rápida ao senhor do sono e envolve sua arma em uma energia violácea tranquilizante. O primeiro golpe bem-sucedido desferido com a lâmina infunde uma dormência profunda diretamente na região atingida, entorpecendo os músculos e retardando os movimentos daquele membro ao longo de dois turnos. No auge do efeito, a parte golpeada perde completamente a resposta aos comandos cerebrais durante um turno inteiro, forçando o oponente a soltar armas empunhadas e mancar sobre o terreno.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "lamina-adormecida-a",
+        "servico": 1,
+        "icone": "somnus-lamina-adormecida-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Bolha Letárgica",
+        "texto": "O legionário ergue uma cúpula invisível de quietude sobre uma área de 3x3 quadrados a até 5x5 quadrados de distância, mantendo-a ativa durante três turnos. Qualquer criatura e semideus que atravesse o perímetro cede imediatamente a um sono súbito e profundo, tombando. O efeito dissipa-se de imediato caso o adormecido seja atingido por qualquer golpe, sacolejado por aliados e despertado por um estrondo próximo, funcionando como uma armadilha tática para dividir formações inimigas.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "bolha-letargica-a",
+        "servico": 2,
+        "icone": "somnus-bolha-letargica-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Paralisia do Sono",
+        "texto": "Replicando em pessoas despertas o distúrbio noturno criado por seu pai divino, o veterano toca um adversário adjacente para travar seu corpo em um estado de paralisia consciente durante dois turnos. Enquanto o efeito dura, a vítima permanece totalmente lúcida e consegue mover apenas os olhos, sentindo um peso esmagador sobre o peito como se o ar não chegasse aos pulmões. Para agravar o tormento psicológico, a mente do alvo projeta uma silhueta escura e demoníaca ao seu lado que não pode feri-lo fisicamente, mas instila um pavor real e paralisa suas reações até que o encanto se quebre.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "paralisia-do-sono-a",
+        "servico": 3,
+        "icone": "somnus-paralisia-do-sono-a.webp"
+      },
+      {
+        "nome": "Insônia Forçada",
+        "texto": "Entoando uma súplica sombria a Somnus contra um adversário dentro de seu campo de visão a até 6x6 quadrados de distância, o veterano amaldiçoa a mente da vítima com uma vigília torturante durante dois turnos. O oponente é tomado por uma exaustão perturbadora ao mesmo tempo em que perde qualquer capacidade de descansar, sofrendo alucinações visuais e auditivas nas bordas da visão que comprometem sua pontaria e equilíbrio, dissipando-se apenas caso o alvo consiga sair completamente do campo de visão do semideus.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "insonia-forcada-a",
+        "servico": 3,
+        "icone": "somnus-insonia-forcada-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Apneia do Sono",
+        "texto": "Transformando o relaxamento involuntário das vias respiratórias durante o sono em uma arma silenciosa, o veterano concentra energia sombria em sua arma e na palma da mão durante um turno antes de tocar um adversário. No instante em que a lâmina e os dedos encostam na pele da vítima, os músculos da garganta do oponente relaxam por completo e bloqueiam a passagem de ar durante dois turnos agonizantes. Sufocado e incapaz de gritar por socorro e reagir com firmeza, o inimigo desaba desmaiado por um turno ao final do sufocamento, cobrando um preço severo ao filho de Somnus, que emerge da técnica exausto e sem forças para usar poderes ativos pelos dois turnos seguintes.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "apneia-do-sono-a",
+        "servico": 4,
+        "icone": "somnus-apneia-do-sono-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Projeção Astral",
+        "texto": "No auge absoluto de seu domínio espiritual, o veterano desprende sua consciência do corpo físico durante até quatro turnos para vagar livremente pelo plano etéreo como um espectro invisível. Nesse estado incorpóreo, o filho de Somnus atravessa paredes sólidas, invade sonhos próximos, alterar memórias ocultas e absorve pequenas parcelas de vigor de inimigos desatentos para restaurar suas próprias energias. Enquanto sua alma viaja, seu corpo físico permanece imóvel como se estivesse morto, exigindo que o semideus retorne antes do término do quarto turno para não sofrer exaustão extrema e risco fatal.",
+        "reposicao": "1 vez ao dia",
+        "grau": "",
+        "id": "projecao-astral-a",
+        "servico": 5,
+        "icone": "somnus-projecao-astral-a.webp"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "baco",
+  "nome": "Baco",
+  "estandarte": "/assets/img/u6x80XH.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Para os gregos, Dionísio. Para os romanos, Baco, também reverenciado na Antiguidade como Liber Pater, o Pai Livre. Deus do vinho, das videiras, do êxtase ritualístico e da loucura divina, é a força indomável que dissolve as barreiras impostas pela razão e pela rígida disciplina civil. Filho de Júpiter com a princesa mortal Sêmele, ocupa uma posição singular entre os grandes olímpicos por carregar sangue humano em sua origem, o que explica sua proximidade visceral com os mortais e seus impulsos mais profundos. Segundo o mito antigo, Sêmele pereceu incinerada ao exigir contemplar Júpiter em sua verdadeira glória divina, levando o soberano dos céus a salvar o filho ainda em gestação e abrigá-lo na própria coxa até o nascimento, consagrando Baco para a eternidade como o \"duas vezes nascido\".",
+    "Entre todos os cultos do Império, nenhum despertou tanto temor nas autoridades quanto o seu. As Bacanais, festivais noturnos marcados por música frenética, dança, vinho e transe coletivo, chegaram a ser brutalmente reprimidas pelo Senado Romano, que enxergava nelas uma ameaça direta à hierarquia social por apagarem temporariamente as fronteiras entre patrícios e plebeus, livres e escravos. Ainda assim, o culto sobreviveu nas sombras e floresceu por todo o Mediterrâneo, sustentado por um deus que não apenas preside os banquetes, mas também marchou vitorioso até o Oriente em carros puxados por leopardos e panteras, provando que o delírio pode ser tão letal quanto uma espada. Essa mesma natureza dual manifesta-se intensamente em sua prole no Acampamento Júpiter, que equilibra uma descontração aparente com uma tempestade mental oculta sob a superfície. Seus descendentes demonstram aptidão natural para as artes, o cultivo de vinhas e revelando-se combatentes imprevisíveis na linha de frente que manipulam parreiras com ferocidade, induzem vertigens debilitantes e semeiam o pânico nas formações adversárias mais disciplinadas."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Fisiologia Purificada",
+        "texto": "O organismo do filho de Baco funciona como um filtro biológico contra impurezas. O semideus possui resistência elevada a qualquer tipo de veneno, toxina ou infecção, garantindo que seus efeitos tenham a duração cortada pela metade. Além disso, por mais que o machuquem, nenhuma dessas substâncias é realmente capaz de matá-lo.",
+        "grau": "",
+        "id": "fisiologia-purificada-p",
+        "servico": 0,
+        "icone": "baco-fisiologia-purificada-p.webp"
+      },
+      {
+        "nome": "Banquete Contagioso",
+        "texto": "Sempre que se alimenta ou bebe, desperta nos observadores próximos uma sensação involuntária de fome e sede, acompanhada por um desconforto crescente e uma leve fixação no ato de consumir. Aqueles que presenciam o banquete tornam-se momentaneamente absortos nos alimentos e nas bebidas, como se fossem incapazes de ignorar a própria vontade de saciar seus apetites. A intensidade do efeito diminui com a distância e não obriga ninguém a agir contra a própria vontade.",
+        "grau": "",
+        "id": "banquete-contagioso-p",
+        "servico": 0,
+        "icone": "baco-banquete-contagioso-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Efeito Sommelier",
+        "texto": "O semideus possui uma característica biológica marcante. Seu corpo exala de forma constante e natural um perfume sutil e sofisticado que remete a uvas finas e vinho envelhecido em barris de carvalho. Em banquetes, esse aroma atua em um raio de 3x3 quadrados, deixando as pessoas ao redor mais relaxadas e propensas a confiar em sua presença. Em combate, quando o calor corporal do semideus aumenta, o perfume se intensifica drasticamente na área. Ele passa a agir como um anestésico olfativo leve, reduzindo a percepção de dor dos aliados que estiverem lutando ao seu lado. Se o semideus for ferido, o efeito na área se propaga instantaneamente.",
+        "grau": "",
+        "id": "efeito-sommelier-p",
+        "servico": 2,
+        "icone": "baco-efeito-sommelier-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Paladar Divino",
+        "texto": "Seus sentidos possuem uma afinidade sobrenatural com as propriedades das bebidas e substâncias consumíveis, herança dos antigos rituais de Baco. Com um simples olhar ou um breve contato com a língua, é capaz de identificar a composição de qualquer bebida, reconhecendo venenos, adulterantes, impurezas e encantamentos ocultos. Sua percepção também permite desvendar a natureza e os efeitos de cada componente, distinguindo bebidas comuns de poções.\n\n________________",
+        "grau": "",
+        "id": "paladar-divino-p",
+        "servico": 4,
+        "icone": "baco-paladar-divino-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Bagaço Compacto",
+        "texto": "O semideus canaliza a pressão de esmagamento mecânico das grandes prensas de uva romanas, fazendo com que o solo em uma área de 1x3 quadrados à sua frente sofra uma compactação instantânea e violenta. Os restos de vegetação, pedras e terra batida na grade sofrem uma aglutinação química imediata, transformando-se em blocos sólidos e pesados de bagaço mineralizado. Inimigos que estiverem nessa linha de impacto são prensados contra o chão pela densidade do terreno modificado, sofrendo um forte impacto físico e ficando presos no local por 1 turno.",
+        "reposicao": "5 turnos",
+        "grau": "",
+        "id": "bagaco-compacto-a",
+        "servico": 1,
+        "icone": "baco-bagaco-compacto-a.webp"
+      },
+      {
+        "nome": "Muralha de Ramos",
+        "texto": "O legionário golpeia horizontalmente o ar com seu escudo, projetando uma força botânica que faz brotar do solo uma barreira compacta de galhos retorcidos de videira. A estrutura surge instantaneamente preenchendo uma área linear de 1x3 quadrados à sua escolha dentro de um raio de 3 quadrados. Essa barreira de madeira maciça possui a altura de um escudo romano e funciona como cobertura física total, bloqueando a trajetória de projéteis físicos e flechas por 2 turnos antes de secar e desabar.",
+        "reposicao": "5 turnos",
+        "grau": "",
+        "id": "muralha-de-ramos-a",
+        "servico": 1,
+        "icone": "baco-muralha-de-ramos-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Explosão de Sabor",
+        "texto": "O semideus agita um cantil preenchido com suco de uva, forçando uma fermentação sobrenatural que o transforma numa granada. Ao arremessá-lo a até seis quadrados de distância, causa uma detonação imediata que se propaga em uma área circular de 3x3 quadrados. A força do impacto atordoa e arremessa os oponentes atingidos, além de cobrir o perímetro com resíduos de bebida fervente.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "explosao-de-sabor-a",
+        "servico": 2,
+        "icone": "baco-explosao-de-sabor-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Defrutum",
+        "texto": "O semideus arremessa o sumo espesso de seu cantil diretamente sobre a grade de combate, cobrindo uma área de 3x3 quadrados por até 5 turnos. O líquido reage com o oxigênio e assume as propriedades do piche vinícola romano encorpado, tornando-se uma resina negra que endurece e corroi os metais de forma progressiva. Com 1 turno na área, a substância gruda nas juntas metálicas, gerando uma rigidez física que impede o oponente de realizar esquivas rápidas. Com 3 turnos de exposição na área, a acidez química concentrada começa a oxidar e enfraquecer os encaixes das armaduras inimigas, reduzindo drasticamente a resistência física dos alvos contra cortes. Com 5 turnos na área, o composto petrifica completamente sobre os equipamentos, travando o braço principal do adversário e impedindo-o de erguer escudos ou empunhar armas secundárias. São necessários 2 turnos de movimento contínuo para que uma criatura consiga raspar os resíduos das botas e abandonar o perímetro afetado.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "defrutum-a",
+        "servico": 3,
+        "icone": "baco-defrutum-a.webp"
+      },
+      {
+        "nome": "Prensa de Cevadeira",
+        "texto": "O semideus possui a capacidade de manipular a germinação rápida de videiras lenhosas em solos pouco propícios, controlando o crescimento dos ramos com os movimentos das mãos para destiná-los a funções de compressão física em campo. Com dois turnos de concentração contínua, o legionário força o surgimento de duas ramificações robustas que se entrelaçam diretamente nos calcanhares de um alvo a até 6 quadrados de distância, subindo rapidamente pelas pernas da criatura. Caso essas amarras vegetais não sejam rompidas por armas de corte, a vegetação aperta os membros inferiores com a força mecânica de uma prensa vinícola romana, esmagando a guarda do oponente e imobilizando-o completamente por 2 turnos. Paralelamente, o semideus consegue direcionar esse crescimento botânico de forma instantânea para revestir sua própria arma principal com ramos espessos, conferindo um impacto físico de esmagamento que quebra a estabilidade de escudos leves no próximo ataque físico.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "prensa-de-cevadeira-a",
+        "servico": 3,
+        "icone": "baco-prensa-de-cevadeira-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Delírio de Tirreno",
+        "texto": "Inspirado no castigo aplicado por Baco aos marinheiros do mar Tirreno, os quais enlouqueceram ao verem os cabos e remos de seu navio ganharem vida, o semideus estabelece contato visual com a vítima, em um raio de sete quadrados, para penetrar em sua psique. O processo dura dois turnos de concentração. Ao concretizá-lo, a habilidade funde o mito dos piratas tirrenos com os ocultos temores do adversário, fazendo-o enxergar a própria arma transmutar-se em uma serpente peçonhenta agressiva. A ilusão gera uma cegueira temporária de um turno, pois o semideus ainda estará raciocinando se aquilo realmente se trata de uma realidade. O transe dura no máximo três turnos, porém qualquer golpe desferido contra o alvo faz com que ele acorde do transe imediatamente.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "delirio-de-tirreno-a",
+        "servico": 4,
+        "icone": "baco-delirio-de-tirreno-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Open Bar",
+        "texto": "Inspirado no transe em que Baco transmutava rios inimigos em vinho fervente, o semideus bate sua arma no chão, gerando uma ebulição química instantânea em um raio de 5x5 quadrados por cinco turnos. Todo o suor e umidade nos equipamentos dos oponentes na área sofrem uma fermentação violenta imediata. O choque térmico derrete fivelas de couro, estoura os encaixes e quebra as armaduras de metal dos alvos, arremessando-os dois quadrados para trás. O torpor concentrado penetra na pele das criaturas atingidas, causando paralisia motora por 2 turnos. O ar saturado pelo vapor alcoólico desencadeia alucinações caóticas imediatas nos adversários, estilhaçando sua concentração.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "open-bar-a",
+        "servico": 5,
+        "icone": "baco-open-bar-a.webp"
+      },
+      {
+        "nome": "Ervas Daninhas",
+        "texto": "O semideus manifesta uma infestação sobrenatural de videiras, herança do domínio de Baco sobre a vegetação e a natureza selvagem. As vinhas irrompem de superfícies próximas, serpenteando por paredes, pisos, telhados e até estruturas artificiais, como se ignorassem as leis naturais do crescimento. Dotadas de movimento próprio, rastejam e se contorcem em busca de seus alvos, podendo agarrar, imobilizar e atacar inimigos numa área de 7x7 quadrados. Sua natureza sobrenatural permite que floresçam mesmo em ambientes completamente estéreis.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "ervas-daninhas-a",
+        "servico": 5,
+        "icone": "baco-ervas-daninhas-a.webp"
+      }
+    ]
+  ]
+}

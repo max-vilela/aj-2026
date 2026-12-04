@@ -1,0 +1,146 @@
+{
+  "id": "cupido",
+  "nome": "Cupido",
+  "estandarte": "/assets/img/UU5Nvoi.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Concebido como fruto da união tempestuosa entre o amor e a guerra, Cupido herda os traços mais marcantes de cada um de seus pais: a sutileza sedutora de Vênus e a implacabilidade gladiadora de Marte. Reverenciado pelos gregos como Eros, é o senhor absoluto do desejo, da atração e das paixões mais intensas que movem mortais e imortais, administrando os impulsos do coração por meio de seu arco sagrado e de suas setas que quase nunca erram o alvo. Segundo a tradição antiga, carrega consigo dois tipos distintos de flechas: as de ponta dourada, capazes de despertar uma paixão avassaladora e incontrolável em quem atingem, e as de ponta de chumbo, responsáveis por semear repulsa, desgosto e aversão instantâneos. Essa dualidade reflete a própria natureza ambígua e perigosa do deus, capaz de unir destinos com a mesma facilidade com que estilhaça lealdades.",
+    "Amplamente respeitado entre as divindades de Roma, especialmente por Júpiter, que lhe concedeu um par majestoso de asas brancas para cruzar os céus sem deixar rastros, Cupido é visto como uma força necessária por despertar o desejo que perpetua a vida, embora sua imparcialidade e crueldade tenham sido frequentemente temidas quando agia a mando de Vênus. Ainda assim, nem mesmo o senhor das paixões escapou do alcance de suas próprias flechas: após ferir a si mesmo acidentalmente ao cumprir uma ordem contra a princesa mortal Psiquê, Cupido entregou-se a um amor profundo e enfrentou provações, segredos e desconfianças até que ela fosse elevada à imortalidade, tornando-se sua esposa legítima no Olimpo. Essa mesma mistura de encanto magnético, precisão letal e intensidade emocional manifesta-se em sua prole no Acampamento Júpiter, onde seus descendentes demonstram pontaria prodigiosa com o arco, agilidade alada e uma leitura aguçada dos sentimentos alheios, revelando-se combatentes imprevisíveis que sabem exatamente onde atingir o coração e a guarda de seus adversários."
+  ],
+  "possuidores": [
+    "Aiden Lohengrin",
+    "Cornélia Rosanova",
+    "Jean-Yves Béraud",
+    "Matías Torres",
+    "Seraphine Bellamy"
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Presença Cativante",
+        "texto": "Como herdeiro do deus que conhece os segredos mais ocultos da alma mortal, o recruta possui um magnetismo natural aliado a uma percepção empática afiada desde o despertar de sua linhagem. Incapaz de dobrar a mente de adversários em batalha e limitado a alvos com quem mantenha contato visual e diálogo direto, o filho de Cupido sente as verdadeiras intenções que batem no peito alheio: ele percebe de imediato quando um aliado esconde medo sob uma fachada corajosa, identifica mentiras motivadas por afeto e inveja durante interrogatórios e utiliza seu carisma envolvente para conquistar confiança rápida.",
+        "grau": "",
+        "id": "presenca-cativante-p",
+        "servico": 0,
+        "icone": "cupido-presenca-cativante-p.webp"
+      },
+      {
+        "nome": "Instinto do Arqueiro",
+        "texto": "Carregando no sangue a memória muscular do caçador divino cujas flechas jamais desviam do destino, o recruta empunha arcos, bestas e dardos com uma naturalidade desconcertante. Sem conceder alcance sobre-humano e exigindo linha de visão para efetuar o disparo, sua percepção espacial calcula automaticamente a distância e a resistência do ar, permitindo disparar flechas certeiras enquanto corre pelo campo de batalha, acertar frestas estreitas entre os escudos da formação inimiga e manter a mira estável mesmo em terrenos irregulares e sob pressão corpo a corpo.",
+        "grau": "",
+        "id": "instinto-do-arqueiro-p",
+        "servico": 0,
+        "icone": "cupido-instinto-do-arqueiro-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Asas do Amor",
+        "texto": "Manifestando a herança majestosa do deus alado que cruza os céus sem deixar rastros, o legionário desdobra um par de asas brancas amplas e imponentes a partir das costas sempre que desejar. Capazes de sustentar voo verdadeiro com agilidade desde o primeiro bater de plumas, exigindo apenas pouso após seis turnos seguidos de combate aéreo para recuperar o fôlego, essas asas permitem que o filho de Cupido ganhe altitude rapidamente, atravesse muros e formações terrestres e dispare flechas de ângulos elevados fora do alcance das lâminas inimigas.",
+        "grau": "",
+        "id": "asas-do-amor-p",
+        "servico": 2,
+        "icone": "cupido-asas-do-amor-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Asas do Amor II",
+        "texto": "Carregando a centelha indomável de um deus tão antigo quanto a própria criação, a mente e o coração do veterano tornam-se uma fortaleza impenetrável contra interferências externas. Enquanto divindades maiores ainda consigam exercer autoridade divina absoluta sobre ele, o filho de Cupido torna-se completamente imune a encantamentos emocionais, ilusões mentais e auras de medo geradas por monstros e outros semideuses — exceto os filhos dos Três Grandes.\n\n________________",
+        "grau": "",
+        "id": "asas-do-amor-ii-p",
+        "servico": 4,
+        "icone": "cupido-asas-do-amor-ii-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Ponta Dourada",
+        "texto": "Herdando a mais célebre das duas setas sagradas de Cupido, o legionário conjura uma flecha de ponta dourada e a dispara contra um adversário a até 6 quadrados de distância. O impacto desperta uma afeição súbita e desarmante no coração da vítima, direcionada a um aliado escolhido pelo arqueiro no momento do disparo durante dois turnos. Sob esse encanto passional, o inimigo enxerga o aliado apontado como alguém precioso demais para ser ferido, baixando sua arma diante dele e ficando impedido de atacá-lo, enquanto seres desprovidos de emoções complexas e divindades menores atravessam o brilho da flecha sem sentir qualquer efeito.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "ponta-dourada-a",
+        "servico": 1,
+        "icone": "cupido-ponta-dourada-a.webp"
+      },
+      {
+        "nome": "Ponta de Chumbo",
+        "texto": "Na face oposta do dom herdado de Cupido, o legionário conjura uma flecha de ponta de chumbo capaz de semear repulsa e aversão visceral no coração de quem atinge. Ao acertar um adversário a até 6 quadrados de distância, a energia sombria da seta nubla o julgamento da vítima por um turno inteiro, fazendo-a enxergar um aliado próximo escolhido pelo arqueiro como uma ameaça detestável que precisa ser afastada. Tomado por essa repulsa súbita, o oponente volta-se imediatamente contra o próprio companheiro, por dois turnos, e desfere ataques físicos contra ele antes de recobrar a lucidez.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "ponta-de-chumbo-a",
+        "servico": 1,
+        "icone": "cupido-ponta-de-chumbo-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Favor de Favônio",
+        "texto": "Invocando o auxílio de Favônio, o vento oeste que servia como mensageiro fiel de Cupido no mito de Psiquê, o legionário convoca uma corrente aérea veloz ao redor do seu arco durante dois turnos em ambientes abertos. Essa ventania obediente envolve suas flechas e altera suas trajetórias no meio do ar, permitindo que seus disparos contornem escudos erguidos frontalmente e atinjam inimigos escondidos atrás de barricadas. Caso algum adversário tente avançar para o corpo a corpo enquanto o vento sopra, o filho de Cupido libera o restante da rajada em um sopro frontal que arremessa o oponente três quadrados para trás e abre distância segura para continuar atirando, perdendo a força apenas em locais subterrâneos fechados ou diante de tempestades maiores.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "favor-de-favonio-a",
+        "servico": 2,
+        "icone": "cupido-favor-de-favonio-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Véu do Cupido",
+        "texto": "Inspirado na natureza implacável de Cupido, que oculta sua presença dos olhos mortais e divinos enquanto observa e caça suas presas sem deixar rastros, o veterano envolve o próprio corpo na energia invisível do desejo durante três turnos. Enquanto o véu permanece ativo, sua silhueta, sombra e passos desaparecem por completo do campo de visão, permitindo atravessar linhas inimigas, escapar de cercos e reposicionar-se livremente sem ser detectado. O efeito dissipa-se instantaneamente no momento em que o semideus desfere um ataque físico ou dispara uma flecha, revelando sua nova posição no instante seguinte ao golpe.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "veu-do-cupido-a",
+        "servico": 3,
+        "icone": "cupido-veu-do-cupido-a.webp"
+      },
+      {
+        "nome": "Servo da Psiquê",
+        "texto": "Como no palácio secreto onde Cupido abrigou Psiquê, cercado por presenças invisíveis que cumpriam suas ordens sem jamais mostrarem a face, o veterano estala os dedos e projeta uma força etérea imperceptível que o acata apenas durante os dois turnos. Essa presença invisível obedece à vontade silenciosa do filho de Cupido para executar manobras físicas precisas no combate, puxando o pé de um adversário que tente avançar para fazê-lo tropeçar, deslocando a borda de um escudo para abrir brechas na guarda inimiga ou arremessando um objeto solto do cenário.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "servo-da-psique-a",
+        "servico": 3,
+        "icone": "cupido-servo-da-psique-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Rédea de Anteros",
+        "texto": "Invocando a lei implacável de Anteros, a contraparte divina de Cupido que pune a hostilidade e devolve cada agressão na mesma medida, o veterano envolve o próprio corpo em um brilho dourado durante dois turnos. Sempre que um adversário acerta um golpe físico direto ou disparo à distância contra o semideus enquanto o efeito dura, o laço invisível da reciprocidade volta-se instantaneamente contra o agressor com a mesma violência do ataque desferido. Na prática, um guerreiro que golpeie o filho de Cupido com uma espada é empurrado dois quadrados para trás e sofre a mesma dor da região atingida, enquanto um arqueiro que dispare uma flecha sente um tranco brusco e a dor que faz sua arma escapar das mãos interrompe qualquer sequência ofensiva.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "redea-de-anteros-a",
+        "servico": 4,
+        "icone": "cupido-redea-de-anteros-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Tempestade de Cupido",
+        "texto": "No ápice absoluto de sua herança divina, o veterano ergue-se com suas asas abertas e canaliza o poder implacável do filho mais temido de Vênus e Marte, fazendo surgir centenas de setas etéreas de ouro e chumbo suspensas no céu em uma área de 12x12 quadrados ao seu redor. Ao fechar o punho, o semideus ordena que a chuva divina desabe simultaneamente sobre todos os inimigos no perímetro durante um turno. As setas de ouro atravessam armaduras para queimar o peito dos alvos com um calor febril insuportável que os derruba de joelhos, enquanto os dardos de chumbo cravam-se nos membros e no solo ao redor, prendendo as pernas dos adversários e tornando seus braços pesados demais para erguerem armas, poupando apenas aliados escolhidos.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "tempestade-de-cupido-a",
+        "servico": 5,
+        "icone": "cupido-tempestade-de-cupido-a.webp"
+      }
+    ]
+  ]
+}

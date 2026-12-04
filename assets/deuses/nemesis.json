@@ -1,0 +1,144 @@
+{
+  "id": "nemesis",
+  "nome": "Nêmesis",
+  "estandarte": "/assets/img/9inuMzK.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Mesmo entre os imortais do Olimpo, poucos pronunciam o nome de Nêmesis sem certo temor reverente. Filha primordial de Nox, a Noite antiga, ela personifica a retribuição implacável, a justiça distributiva e a vingança sagrada contra a arrogância desmedida de mortais e divindades. Enquanto Fortuna distribui bens e favores de maneira cega ao sabor do acaso, Nêmesis observa com olhar frio e penetrante para restaurar o equilíbrio do mundo, erguendo aqueles que sofreram injustiças e derrubando sem piedade todos os que se deixam corromper pela soberba e pelo excesso de poder.",
+    "Em Roma, onde seu culto floresceu ao lado dos grandes templos do Capitólio e nos anfiteatros frequentados por gladiadores e generais, era reverenciada como a guardiã da medida justa antes de cada batalha decisiva. Suas insígnias traduzem a severidade de seu julgamento: a balança que pesa cada ato com exatidão matemática, o chicote e a espada que executam a sentença contra os culpados e a roda que gira para lembrar que nenhuma vitória permanece impune quando nasce da deslealdade. No Acampamento Júpiter, essa mesma austeridade molda o caráter e a presença de sua prole. Os legionários de Nêmesis possuem postura reta, olhar analítico capaz de desmascarar farsas em segundos e um senso inegociável de honra marcial. Na linha de frente da Legião, lutam com determinação fria e resistência surpreendente, devolvendo cada golpe desleal na mesma medida e cobrando, até o último instante do embate, o preço exato pela ousadia de seus adversários."
+  ],
+  "destaque": null,
+  "possuidores": [
+    "Carmen Monagham",
+    "Jasper Seul",
+    "Timothy Richardson Scales"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Olhar da Verdade",
+        "texto": "Dotado da percepção implacável da deusa que tudo enxerga e julga sem piedade, o recruta reconstrói cenas inteiras apenas observando pegadas, móveis deslocados, fios de cabelo e vestígios mínimos deixados no ambiente. Essa mesma lucidez absoluta alcança a fala alheia, revelando de imediato qualquer mentira e omissão durante um diálogo, enquanto sua presença severa provoca suor frio, gagueira e hesitação em quem tenta sustentar uma farsa diante de seus olhos, ainda que o próprio semideus sinta um desconforto mental agudo caso tente mentir.",
+        "grau": "",
+        "id": "olhar-da-verdade-p",
+        "servico": 0,
+        "icone": "nemesis-olhar-da-verdade-p.webp"
+      },
+      {
+        "nome": "Escudo da Equidade",
+        "texto": "Fiel ao princípio de justiça equilibrada governado por Nêmesis, o semideus luta de frente e jamais aceita vantagens desleais em um duelo. Essa mesma lei cósmica protege seu corpo contra covardias alheias: sempre que um adversário tenta atingi-lo pelas costas, a partir de uma emboscada oculta e em ataques coordenados de dois contra um, um reflexo instintivo acelera seus sentidos para aparar e esquivar-se perfeitamente da investida traiçoeira antes que o golpe alcance sua pele.",
+        "grau": "",
+        "id": "escudo-da-equidade-p",
+        "servico": 0,
+        "icone": "nemesis-escudo-da-equidade-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Balança Cega",
+        "texto": "Como contraparte severa da sorte cega de Fortuna, o legionário carrega a lei divina da retribuição imediata sobre qualquer perda imposta a ele em batalha. Sempre que o filho de Nêmesis é desarmado por um adversário, o acaso pesa contra o agressor e faz sua própria arma escapar dos dedos no mesmo instante; caso seja derrubado ao chão por uma investida, o oponente perde o equilíbrio e cai de joelhos diante dele; e se for atingido por maldições debilitantes, uma onda súbita de exaustão muscular recai imediatamente sobre quem lançou o efeito.",
+        "grau": "I",
+        "id": "balanca-cega-i-p",
+        "servico": 2,
+        "icone": "nemesis-balanca-cega-i-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Balança Cega",
+        "texto": "No auge de sua conexão com a deusa da vingança, o veterano transforma a soberba e os excessos de seus inimigos na própria ruína deles. Sempre que um adversário desfere um golpe poderoso contra o filho de Nêmesis e falha em acertá-lo, o peso cármico da arrogância volta-se contra o atacante no instante seguinte, entorpecendo seus braços e abrindo uma fenda completa em sua postura defensiva. Aproveitando essa falha inevitável decretada pelo destino, o próximo ataque básico e estocada executados pelo legionário contra aquele oponente acerta o alvo sem chance de bloqueio e esquiva, punindo a ousadia de quem tentou subjugá-lo.\n\n________________",
+        "grau": "II",
+        "id": "balanca-cega-ii-p",
+        "servico": 4,
+        "icone": "nemesis-balanca-cega-ii-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Veredito",
+        "texto": "Concentrando a autoridade severa da deusa da justiça em sua própria lâmina, o recruta desfere uma investida direta que ignora qualquer tentativa de bloqueio frontal, exigindo que o oponente execute uma esquiva completa para escapar do impacto. Caso o adversário tente aparar o golpe com escudos e armas mundanas, a força do veredito atravessa a defesa e joga o braço defensor para o lado sem quebrar o equipamento, enquanto bloqueios realizados com relíquias divinas apenas absorvem o corte ao custo de um recuo brusco na postura do inimigo.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "veredito-a",
+        "servico": 1,
+        "icone": "nemesis-veredito-a.webp"
+      },
+      {
+        "nome": "Adrasteia",
+        "texto": "Carregando o epíteto antigo de Nêmesis que significa a inescapável, o semideus fixa sua determinação em um único adversário para selar uma caçada inevitável. Fora de embates diretos, o filho da deusa sente continuamente a direção exata onde o alvo marcado se encontra até ficar frente a frente com ele, independentemente da distância. Quando ativada dentro da arena, a marca impõe o peso do destino sobre o oponente a até 6x6 quadrados de distância, tornando o próximo ataque do legionário impossível de ser evitado por esquivas e obrigando o inimigo a defender o golpe com sua arma e escudo.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "adrasteia-a",
+        "servico": 1,
+        "icone": "nemesis-adrasteia-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Lei de Talião",
+        "texto": "Invocando a máxima implacável que governa o domínio de sua mãe divina, o legionário envolve o próprio corpo em uma aura prateada de retribuição durante dois turnos. Enquanto o efeito permanece ativo, qualquer ferimento físico e impacto contundente sofrido pelo filho de Nêmesis é refletido instantaneamente com a exata mesma violência sobre o adversário que desferiu o golpe. Na prática, se o semideus recebe um corte profundo no ombro e uma estocada no abdômen, a mesma laceração e dor debilitante abrem-se no mesmo instante sobre o corpo do agressor, forçando o inimigo a pagar o preço integral de sua própria ofensiva.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "lei-de-taliao-a",
+        "servico": 2,
+        "icone": "nemesis-lei-de-taliao-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Equação da Justiça",
+        "texto": "No ápice de sua sintonia com a balança cósmica, o veterano estende a mão em direção a um adversário posicionado em um raio de até 8x8 quadrados para forçar um nivelamento absoluto entre ambos. Caso o filho de Nêmesis esteja exausto e ferido enquanto o oponente transborda vigor, a energia vital e a integridade física dos dois são equalizadas em um patamar intermediário imediato. O processo drena bruscamente o fôlego do inimigo, provoca tontura intensa, fecha cortes leves e médios no corpo do legionário e transfere fadiga muscular severa para os braços do rival, deixando-o lento e incapaz de desferir golpes pesados durante os dois turnos seguintes.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "equacao-da-justica-a",
+        "servico": 3,
+        "icone": "nemesis-equacao-da-justica-a.webp"
+      },
+      {
+        "nome": "Purgar",
+        "texto": "Recusando-se a sucumbir diante de artifícios desleais e magias debilitantes, o veterano libera um pulso silencioso de equilíbrio interno que expurga instantaneamente qualquer interferência negativa ativa sobre seu organismo. Venenos, maldições, encantamentos emocionais, controles mentais e pragas mágicas são completamente anulados no instante da ativação, devolvendo a clareza imediata aos seus sentidos, embora sangramentos físicos abertos continuem exigindo tratamento médico convencional.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "purgar-a",
+        "servico": 3,
+        "icone": "nemesis-purgar-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Corpo em Silêncio",
+        "texto": "Mergulhando em um estado de serenidade marcial absoluta, o veterano desconecta seus sentidos da dor e do choque traumático durante três turnos consecutivos. Enquanto permanece sob essa tranquilidade implacável, o filho de Nêmesis ignora completamente a agonia de cortes profundos, pancadas contundentes, queimaduras e espasmos musculares, mantendo pleno controle sobre seus movimentos, velocidade e precisão sem hesitar diante de nenhum ferimento. Embora seu corpo continue sofrendo os danos físicos normalmente para serem tratados após o duelo, nada consegue interromper sua ofensiva enquanto o silêncio interior durar.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "corpo-em-silencio-a",
+        "servico": 4,
+        "icone": "nemesis-corpo-em-silencio-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Justo Retorno",
+        "texto": "Dominando a forma mais temida da justiça de Nêmesis, o veterano aprende a converter o silêncio da própria dor em uma sentença letal. No instante em que o efeito de Corpo em Silêncio se encerra, toda a dor física, impacto e choque traumático ignorados durante aqueles turnos condensam-se em uma carga invisível que o semideus dispara contra um único adversário a até 6x6 quadrados de distância. A cobrança divina abate-se de uma só vez sobre os músculos da vítima escolhida, fazendo o oponente desabar de joelhos sob uma agonia avassaladora que paralisa seus movimentos e provoca espasmos violentos como se tivesse recebido todos aqueles golpes simultaneamente.",
+        "reposicao": "3 vezes por combate",
+        "grau": "",
+        "id": "justo-retorno-a",
+        "servico": 5,
+        "icone": "nemesis-justo-retorno-a.webp"
+      }
+    ]
+  ]
+}

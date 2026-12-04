@@ -1,0 +1,191 @@
+{
+  "id": "plutao",
+  "nome": "Plutão",
+  "estandarte": "/assets/img/Xl1xDLD.webp",
+  "titulo": "",
+  "acesso": "Formulário",
+  "introducao": [
+    "Na tradição romana, Plutão é reverenciado como o soberano implacável do Mundo Inferior e o guardião absoluto das riquezas ocultas sob a terra. Filho dos titãs Saturno e Ops e irmão de Júpiter e Netuno, recebeu o domínio das profundezas na partilha do cosmos, governando seu reino sombrio ao lado de sua esposa Proserpina. Venerado em Roma sob o título sagrado de Dis Pater, o Pai das Riquezas, era encarado pelos romanos como um juiz severo e guardião da ordem natural, despertando menos terror supersticioso que sua contraparte grega. Envolto em mantos negros, com pele pálida e olhos fundos que carregam o peso da eternidade, empunha o Elmo da Escuridão que oculta sua presença aos olhos mortais e divinos. Por não possuir trono permanente no Olimpo e recusar-se a abandonar seu domínio subterrâneo, comparece ao conselho dos deuses apenas durante o solstício de inverno.",
+    "Os filhos de Plutão carregam no sangue a serenidade fúnebre das profundezas e a aura intimidadora de um dos Três Grandes. Eles costumam apresentar pele clara, cabelos escuros e olhos negros e penetrantes que parecem enxergar através da alma de quem os encara. No cotidiano militar de Nova Roma, mantêm uma postura silenciosa, reservada e disciplinada, despertando o respeito cauteloso dos demais legionários pela ligação direta com o reino dos mortos. Nas fileiras da Legião, atuam com frieza calculista na linha de frente e em missões de reconhecimento sombrio, comandando as sombras, manipulando os metais preciosos do subsolo e convocando legiões espectrais para garantir a vitória do Império."
+  ],
+  "destaque": {
+    "titulo": "Os Três Grandes",
+    "texto": "Devido à rivalidade ancestral entre os filhos de Saturno, o descendente de Plutão evita adentrar os domínios de seus tios, fazendo isso apenas quando o dever de uma missão exige o sacrifício. Ele recusa permanecer por muito tempo nos céus abertos de Júpiter longe do contato com o solo e evita submergir nas águas profundas de Netuno além da própria altura, ciente de que a antiga trégua entre os deuses não garante sua segurança longe das profundezas. Nesses territórios hostis, a conexão com o subsolo e as sombras se rompe e sua herança divina sofre uma queda brusca: o semideus sente sua força física, resistência e controle sobre os elementos enfraquecerem visivelmente, como se a vastidão do céu e o peso do oceano sufocassem a soberania do senhor dos mortos fora de seu reino por direito."
+  },
+  "possuidores": [
+    "Stellan Westerlund"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Nobreza Infernal",
+        "texto": "Sendo Plutão o senhor do Mundo Inferior, seus herdeiros adquirem uma autoridade natural sobre as criaturas originadas de seus domínios. São, por esse motivo, respeitados por seres como cães infernais e fúrias, que jamais os atacam diretamente. Mesmo diante de criaturas de temperamento hostil devotas a outras divindades, os descendentes de Plutão raramente figuram como primeira escolha. Com o passar dos anos e o amadurecimento do semideus — a partir do segundo serviço —, essa mesma proteção se estende também a pessoas próximas a ele, reconhecidas como aliados genuínos, que passam a ser igualmente poupadas de ataques provenientes do submundo.",
+        "grau": "",
+        "id": "nobreza-infernal-p",
+        "servico": 0,
+        "icone": "plutao-nobreza-infernal-p.webp"
+      },
+      {
+        "nome": "Aura Fúnebre",
+        "texto": "Uma aura sombria acompanha o filho de Plutão e provoca mal-estar, ansiedade e inquietação em estranhos que se aproximam dele. Durante a noite, sua pele ganha um aspecto pálido e translúcido, semelhante ao de um espectro, e ele passa a se mover quase sem ser notado, como se fosse só mais uma sombra entre as outras. Quando está nervoso, irradia morte como se veneno escorresse das solas de seu sapato, matando grama e flores.",
+        "grau": "",
+        "id": "aura-funebre-p",
+        "servico": 0,
+        "icone": "plutao-aura-funebre-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Detector de Metais",
+        "texto": "Plutão reside sobre a riqueza mineral de Roma, o que dá acesso a um leque de habilidades para seus filhos e legados. Representantes do deus funcionam como uma espécie de sensor ambulante, sempre conseguindo localizar tudo o que estiver nos domínios de seu ascendente divino, seja tocando o solo ou minimamente enterrado nele. Desde objetos comuns como um colar ou um ursinho de pelúcia até minérios valiosos e divinos, como o Ouro Imperial.",
+        "grau": "",
+        "id": "detector-de-metais-p",
+        "servico": 1,
+        "icone": "plutao-detector-de-metais-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Sensor de Morte",
+        "texto": "O filho de Plutão percebe a morte no instante em que ela acontece e, muitas vezes, pouco antes de ela chegar. Quando alguém próximo a ele morre, um zumbido agudo toma seus ouvidos e não cede até que ele compreenda o que sentiu. Seu conhecimento do Mundo Inferior também lhe permite saber quando a vida de uma pessoa está sendo julgada diante dos Juízes dos Mortos, como se a sentença ecoasse em sua mente. Esse dom não indica quem morreu nem onde, apenas que a morte se aproxima ou acabou de ocorrer.",
+        "grau": "",
+        "id": "sensor-de-morte-p",
+        "servico": 2,
+        "icone": "plutao-sensor-de-morte-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Geolocalização",
+        "texto": "Plutão é o deus do Submundo, mas também deus da terra: é por isso que seus descendentes jamais se perdem no subterrâneo, tendo sempre noção dos quatro pontos cardeais. Entretanto, na superfície da terra também conseguem se guiar como ninguém e só de estarem situados nela já conseguem detectar previamente armadilhas, presenças vivas ou mortas, suas localizações e afins. O seu vínculo com a terra no geral é extremamente forte. Funciona como um tato aguçado, visto que permite pressentir a aproximação das pessoas, exceto se elas não estiverem tocando o chão.",
+        "grau": "",
+        "id": "geolocalizacao-p",
+        "servico": 3,
+        "icone": "plutao-geolocalizacao-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Soberania de Plutão",
+        "texto": "Como herdeiro direto do trono do Mundo Inferior, o veterano carrega a autoridade natural do cetro de duas pontas de seu pai sobre as almas dos mortos. Fantasmas, espectros errantes e espíritos penados reconhecem imediatamente a realeza subterrânea em seu sangue, curvando-se diante de sua presença sem ousar enganá-lo ou atacá-lo. Com uma simples ordem vocal, o filho de Plutão consegue dispersar aparições menores que assombram um local, forçar espíritos evasivos a revelarem segredos ocultos e silenciar lamentos fantasmagóricos ao seu redor.",
+        "grau": "",
+        "id": "soberania-de-plutao-p",
+        "servico": 4,
+        "icone": "plutao-soberania-de-plutao-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Corpo do Abismo",
+        "texto": "O organismo do filho de Plutão foi moldado para lugares onde outros morreriam. Seu corpo precisa de muito pouco ar e alimento, e ele aguenta dias em vácuos parciais, em câmaras tomadas por gases tóxicos ou soterrado sob escombros, sem sofrer danos fatais. Venenos transportados pelo ar e fumaças nocivas pouco o afetam, e a falta de oxigênio demora a derrubá-lo. O frio e o calor extremos também o incomodam pouco. Temperaturas negativas, tempestades de gelo e câmaras subterrâneas escaldantes raramente o desestabilizam, e ele atravessa ambientes que forçariam qualquer outro semideus a recuar. A pressão não o esmaga. Ele suporta profundezas, desabamentos e quedas de grande altura com muito menos dano que o normal, e seus ossos e órgãos resistem a impactos que quebrariam os de um legionário comum.\n\n________________",
+        "grau": "",
+        "id": "corpo-do-abismo-p",
+        "servico": 5,
+        "icone": "plutao-corpo-do-abismo-p.webp"
+      }
+    ]
+  ],
+  "ativas": [
+    [
+      {
+        "nome": "Domínio do Solo",
+        "texto": "Canalizando o aspecto ctônico do senhor das profundezas, o legionário promove alguma alteração direta sobre a terra, as rochas e o subsolo em um raio de cinco quadrados. Pode rasgar fendas lineares que engolem as pernas de alguém por uma rodada, cavar buracos sem necessidade de força braçal ou erguer pequenas barreiras para bloquear projéteis. Com a devida prática, levitar e propelir pequenas pedras violentamente contra alguém a sete quadrados de distância.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "dominio-do-solo-a",
+        "servico": 0,
+        "icone": "plutao-dominio-do-solo-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Osteocinese",
+        "texto": "O filho de Plutão possui uma relação sobrenatural com os mortos e, particularmente, com um dos únicos vestígios que eles deixam no mundo dos vivos: os esqueletos. Através de um encantamento simples, o Príncipe do Inferno é plenamente capaz de reanimá-los por oito turnos, seja uma caveira humana de desova ou um majestoso fóssil de tiranossauro no museu. Também é possível manipulá-los livremente pelo ar, atraí-los ou expulsá-los sem qualquer contato físico. Caso não haja nenhuma matéria prima disponível no momento, o legionário pode dedicar um pouco mais de energia para invocar até três guerreiros-esqueletos do Mundo Inferior, todos fadados ao ciclo de luta, morte e ressurreição enquanto seu mestre mantiver-se de pé — ou até se passarem quatro rodadas.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "osteocinese-a",
+        "servico": 1,
+        "icone": "plutao-osteocinese-a.webp"
+      },
+      {
+        "nome": "Viagem Nas Sombras",
+        "texto": "Abrindo um portal em um local pouco iluminado, consegue viajar, acompanhado de no máximo mais uma pessoa, pelas sombras, percorrendo cerca de 12 quadrados em questão de segundos. Fora de combate, a habilidade permite deslocamentos ainda maiores, atravessando cidades inteiras em segundos, embora exija um alto dispêndio de energia. A partir do Terceiro Serviço, o número de passageiros aumenta para três.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "viagem-nas-sombras-a",
+        "servico": 1,
+        "icone": "plutao-viagem-nas-sombras-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Vozes do Além",
+        "texto": "Utilizando algum item pessoal, flores de narciso e um punhado de sal, o filho de Plutão invoca um mane para ouvir seus conselhos. Dependendo da qualidade da oferenda, o espírito dos antepassados pode revelar a presença de inimigos, armadilhas, caminhos secretos e, em situações excepcionais, até assoprar eventos proféticos. De certa forma, também é possível consultá-los sem qualquer oferenda, mas pouco recomendável: os mortos são rancorosos e, quando irritados, podem enganar e até levar o perpetrador das ofensas à morte.",
+        "reposicao": "20 turnos",
+        "grau": "",
+        "id": "vozes-do-alem-a",
+        "servico": 2,
+        "icone": "plutao-vozes-do-alem-a.webp"
+      },
+      {
+        "nome": "Garimpo Ilegal",
+        "texto": "Extrai metais valiosos do solo, como ouro, prata e ferro, e pedras preciosas de todos os tipos após pelo menos duas rodadas de concentração absoluta. Quanto mais tempo de preparação, mais riquezas são ejetadas da terra. O filho de Plutão pode controlá-las remotamente, como se suas mãos fossem dois super-imãs, arremessando-as como projéteis concussivos ou unindo uma porção delas para construir barreiras mais caras do que um Porsche. A habilidade é particularmente poderosa em lugares como joalherias, bancos ou arsenais, já que o processo inicial de mineração não é necessário. No Quarto Serviço, o legionário aprende a mudar livremente a forma da matéria prima, criando lâminas de ouro, martelos de ferro, chaves de rubi ou seja lá o que for conveniente. Após três turnos de uso, os poderes magnéticos sobrecarregam e cessam.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "garimpo-ilegal-a",
+        "servico": 2,
+        "icone": "plutao-garimpo-ilegal-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Banquete dos Espíritos",
+        "texto": "Invoca, através de um pacto sacrificial, um bando de larvae, exemplares da classe mais nefasta e desleal de espíritos romanos. Esses demônios famintos já foram homens e mulheres, mas praticaram tanta crueldade em vida que ninguém se importou em lhes dar um denário para a travessia do rio Estige. É por isso que vagam sem rumo pelo mundo dos mortais, particularmente atraídos por palcos de grandes tragédias, e se alimentam da carne e da alma dos desavisados. São particularmente apavorantes: humanos com expressões sofridas e retorcidas, de orbes vazias, magrelos, com asas de corvo, pés de burro e vermes eclodindo das feridas. Seus dentes e unhas são podres; um toque de raspão basta para infeccionar. Além disso, podem fasear livremente entre o estado corpóreo e fantasmagórico, permitindo que atravessem obstáculos ou evitem ataques num turno, e no outro se materializem de novo para ferir suas vítimas. Uma porção pequena de sangue é o pagamento justo por um espírito. Já um objeto de grande valor sentimental paga três, e o corpo de um semideus que acabou de morrer satisfaz sete larvae. Elas auxiliam o filho de Plutão por cinco turnos. Caso sejam invocadas e não recebam um pagamento, tentarão devorá-lo.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "banquete-dos-espiritos-a",
+        "servico": 3,
+        "icone": "plutao-banquete-dos-espiritos-a.webp"
+      },
+      {
+        "nome": "Império Subterrâneo",
+        "texto": "O filho de Plutão deixa de pedir licença à terra e passa a comandá-la por inteiro, num raio de 12 quadrados, durante duas rodadas. Com simples gestos, túneis profundos se abrem ou são bloqueados, cavernas inteiras desmoronam e paredes mudam de lugar. Contanto que esteja abaixo da superfície, ninguém é páreo para suas proezas geológicas. Seus dons permitem também a modelação livre de estruturas complexas como escadas, pontes, poços e celas subterrâneas, embora o processo seja mais lento e demande um gasto maior de energia.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "imperio-subterraneo-a",
+        "servico": 3,
+        "icone": "plutao-imperio-subterraneo-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Umbracinese",
+        "texto": "O filho de Plutão dá forma à escuridão. Onde falta luz, ele reúne a sombra e a molda em um tecido negro que obedece ao seu pensamento, e a forma muda conforme a necessidade. Ela pode virar chicotes e correntes para açoitar e prender, laços para travar membros e armas, mãos que agarram objetos à distância, lâminas e lanças para ferir, escudos e muralhas para bloquear golpes, ou um manto que envolve o corpo dele e o esconde de olhos curiosos. Também pode cobrir o chão para fazer inimigos tropeçarem ou cegar quem estiver na área, escurecendo o ambiente ao redor. A luz enfraquece a sombra moldada, e quanto mais forte a iluminação, menos firmeza e alcance ela tem.",
+        "reposicao": "20 turnos",
+        "grau": "",
+        "id": "umbracinese-a",
+        "servico": 4,
+        "icone": "plutao-umbracinese-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Toque do Ceifador",
+        "texto": "Poucos filhos de Plutão chegam a dominar este poder, e os que o fazem costumam ser vistos com receio até pelos próprios aliados. A habilidade é rara, e a simples notícia de que alguém a possui basta para que legionários e criaturas mantenham distância. Em Roma, o medo da morte sem rosto sempre acompanhou o nome de Plutão, e o portador desse dom herda essa reputação. O semideus toca um indivíduo e arranca sua alma à força, lançando-a direto ao Mundo Inferior. Em um semideus ou mortal, a morte é instantânea, sem chance de reação depois que o contato se completa. Em um monstro, o corpo se desfaz em pó dourado no mesmo instante. Em seres imortais, como os deuses, a alma não pode ser destruída, mas o toque a rasga e a arrasta para as profundezas, e o alvo fica quase inteiramente sem poder, incapaz de agir com força plena por um longo período. O custo é enorme. Para realizar o toque, o semideus gasta quase toda a sua energia. Depois do uso, ele continua consciente, mas esgotado demais para lutar, usar outras habilidades ou fazer mais do que se manter de pé, e precisa de descanso prolongado para se recuperar. Como exige contato direto, falha se o alvo escapar do toque.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "toque-do-ceifador-a",
+        "servico": 5,
+        "icone": "plutao-toque-do-ceifador-a.webp"
+      }
+    ]
+  ]
+}

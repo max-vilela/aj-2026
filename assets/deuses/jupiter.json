@@ -1,0 +1,191 @@
+{
+  "id": "jupiter",
+  "nome": "Júpiter",
+  "estandarte": "/assets/img/ZLWBOzS.webp",
+  "titulo": "Juppiter Optimus Maximus",
+  "acesso": "Formulário",
+  "introducao": [
+    "Na tradição romana, Júpiter ocupa o trono supremo como o soberano absoluto dos céus, dos trovões, das leis sagradas e dos juramentos. Filho mais jovem dos titãs Saturno e Ops, liderou a revolta divina na Titanomaquia e conquistou o domínio do firmamento na partilha do cosmos, consolidando sua autoridade sobre todos os deuses e mortais. Em Roma, tornou-se o patrono eterno do próprio Estado, venerado no Monte Capitólio sob o título de Juppiter Optimus Maximus, tendo a águia imperial e o raio como símbolos máximos de sua soberania. Representado como uma figura severa e majestosa de barba cheia e olhar tempestuoso, ele governa a partir do Monte Olimpo suspenso sobre o Empire State Building, onde sua presença é sempre anunciada pelo ribombar distante das tempestades.",
+    "Os filhos de Júpiter carregam no sangue a aura inquestionável de liderança, severidade e honra exigida pelos grandes comandantes de Roma. Eles exibem portes atléticos e esculturais. No cotidiano militar, seguem o código da Legião com orgulho rígido, mantendo suas armaduras impecáveis, capas púrpuras alinhadas e uma postura altiva que impõe respeito imediato às demais coortes. Eles assumem naturalmente o comando nas assembleias do Senado, nas missões críticas e na vanguarda das batalhas de Nova Roma, guiando seus companheiros com determinação implacável e lealdade absoluta às leis que sustentam o Império."
+  ],
+  "destaque": {
+    "titulo": "Os Três Grandes",
+    "texto": "Devido à rivalidade ancestral entre os filhos de Saturno, o descendente de Júpiter evita adentrar os domínios de seus tios, fazendo isso apenas quando o dever de uma missão exige o sacrifício. Ele recusa afundar nas águas profundas de Netuno além da própria altura e evita descer mais de sete palmos abaixo da terra nos domínios sombrios de Plutão, ciente de que a antiga trégua entre os deuses não garante sua segurança longe do céu aberto. Nesses territórios hostis, a conexão com a atmosfera se rompe e sua herança divina sofre uma queda brusca: o semideus sente sua força física, resistência e controle sobre os elementos enfraquecerem visivelmente, como se o peso do oceano e da terra sufocassem a soberania do rei dos deuses fora de seu reino por direito."
+  },
+  "possuidores": [
+    "Charles Graham"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Herdeiro do Trono",
+        "texto": "Como descendente do soberano do Olimpo, o semideus nasce com uma presença autoritária e magnética que impõe respeito natural no acampamento e fora dele. Sua voz carrega um peso difícil de ignorar, fazendo com que os demais semideuses hesitem antes de questionar suas ordens. Apenas os filhos de Netuno e Plutão conseguem encarar sua postura de igual para igual, enquanto criaturas aladas e espíritos dos ventos reconhecem sua linhagem e compreendem sua fala com facilidade.",
+        "grau": "",
+        "id": "herdeiro-do-trono-p",
+        "servico": 0,
+        "icone": "jupiter-herdeiro-do-trono-p.webp"
+      },
+      {
+        "nome": "Reflexo das Nuvens",
+        "texto": "As emoções do legionário mantêm uma ligação direta com o comportamento da atmosfera ao seu redor. Sempre que o semideus sente fúria intensa e mágoa profunda, o céu reage de forma involuntária. As nuvens escurecem rapidamente, ventos frios sopram ao redor de sua silhueta e trovões ecoam à distância, denunciando o seu estado emocional através do clima.",
+        "grau": "",
+        "id": "reflexo-das-nuvens-p",
+        "servico": 0,
+        "icone": "jupiter-reflexo-das-nuvens-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Brisa Favorável",
+        "texto": "Em ambientes abertos, o contato constante com o ar fresco revigora o organismo do semideus de forma automática. Seu fôlego se prolonga muito além do limite comum, permitindo que ele recupere o ritmo respiratório com rapidez após grandes esforços físicos. Além disso, o legionário possui uma bússola interna infalível, sabendo exatamente onde estão os pontos cardeais em qualquer terreno que não esteja oculto pela Névoa.",
+        "grau": "",
+        "id": "brisa-favoravel-p",
+        "servico": 1,
+        "icone": "jupiter-brisa-favoravel-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Soberano dos Céus",
+        "texto": "A linhagem advinda do Rei do Olimpo concede ao legionário tanto força quanto orgulho incomparáveis. Assim, os únicos semideuses com potencial de superá-lo fisicamente são os Campeões de Hércules. Ninguém é capaz de intimidá-lo, seja por meios comuns ou mágicos, e provocar deliberadamente sua fúria pode ser um erro crasso.",
+        "grau": "",
+        "id": "soberano-dos-ceus-p",
+        "servico": 2,
+        "icone": "jupiter-soberano-dos-ceus-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Carga Viva",
+        "texto": "O corpo do legionário reaproveita o calor gerado por seus movimentos e o converte em eletricidade estática. Após corridas intensas e esforços prolongados em combate, pequenas faíscas azuis saltam involuntariamente por sua pele e seus cabelos sem lhe causar ferimentos. Esse acúmulo energético faz com que ele emita um leve brilho estático no escuro e queime aparelhos eletrônicos mortais ao simples toque.",
+        "grau": "",
+        "id": "carga-viva-p",
+        "servico": 3,
+        "icone": "jupiter-carga-viva-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Visão de Águia",
+        "texto": "Assim como a ave sagrada que simboliza a Legião Romana, o veterano possui os olhos adaptados de um predador em plena caça. O semideus enxerga a longas distâncias com nitidez absoluta e capta detalhes sutis, percebendo movimentos mínimos e alterações no horizonte que passariam completamente despercebidos por olhos comuns.",
+        "grau": "",
+        "id": "visao-de-aguia-p",
+        "servico": 4,
+        "icone": "jupiter-visao-de-aguia-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Presença Celestial",
+        "texto": "Ao atingir o nível mais alto da Legião, a própria atmosfera reconhece o veterano como um representante direto do trono de Júpiter. Sempre que o semideus entra em um cenário aberto, a pressão do ar ao seu redor muda de imediato: nuvens dispersas começam a se agrupar silenciosamente acima de sua cabeça e uma estática sutil eriça os pelos dos braços de quem se aproxima demais. Aves, pégasos e espíritos dos ventos abaixam a guarda em sua presença, recusando-se a obedecer ordens hostis contra ele por puro temor reverente. Até mesmo monstros ligados às tempestades hesitam antes de avançar sobre o seu quadrado, intimidados pela aura pesada de tempestade contida que emana de sua postura militar.\n\n________________",
+        "grau": "",
+        "id": "presenca-celestial-p",
+        "servico": 5,
+        "icone": "jupiter-presenca-celestial-p.webp"
+      }
+    ]
+  ],
+  "ativas": [
+    [
+      {
+        "nome": "Voo",
+        "texto": "O recruta sustenta o próprio corpo no ar, contrariando a força da gravidade ao controlar as massas de ar diretamente sob seus pés. Essa habilidade permite manter um voo estável e veloz pelo cenário, ignorando obstáculos terrenos. A duração inicial do voo começa em seis turnos e aumenta progressivamente em três turnos a cada novo serviço conquistado na Legião.",
+        "reposicao": "20 turnos",
+        "grau": "",
+        "id": "voo-a",
+        "servico": 0,
+        "icone": "jupiter-voo-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Descarga de Vanguarda",
+        "texto": "O legionário conjura descargas elétricas de intensidade moderada em suas mãos, disparando um raio em linha reta por até 5 quadrados de distância. O impacto provoca um choque estático forte que queima a pele do alvo e causa espasmos musculares involuntários, fazendo a vítima recuar três quadrados para trás. O semideus também pode liberar essa carga através do toque físico direto, forçando quem estiver agarrado a ele a soltá-lo imediatamente.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "descarga-de-vanguarda-a",
+        "servico": 1,
+        "icone": "jupiter-descarga-de-vanguarda-a.webp"
+      },
+      {
+        "nome": "Ventania de Tormenta",
+        "texto": "O legionário ergue a mão e agita a atmosfera ao seu redor, fazendo a força dos ventos aumentar drasticamente em uma área de 4x4 quadrados por dois turnos. A ventania furiosa sopra em todas as direções dentro do perímetro. Qualquer inimigo que tente atravessar os quadrados afetados sofre com o arrasto violento do ar, perdendo o equilíbrio e tendo sua movimentação reduzida à metade, enquanto flechas e disparos lançados contra a área são desviados para longe pela força do vendaval.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "ventania-de-tormenta-a",
+        "servico": 1,
+        "icone": "jupiter-ventania-de-tormenta-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Condutor Imperial",
+        "texto": "O legionário concentra uma carga elétrica de alta potência e dispara um relâmpago preciso a até oito quadrados de distância. A descarga atinge a vítima com força severa, chamuscando suas vestes e provocando espasmos musculares involuntários. Devido à rigidez temporária causada nos braços e nas mãos pelo choque, o oponente fica fisicamente impossibilitado de empunhar armas e desferir ataques por dois turnos consecutivos. Além disso, o semideus consegue estender a mão para interceptar raios naturais e descargas elétricas lançadas por terceiros, redirecionando a energia para longe de seu quadrado.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "condutor-imperial-a",
+        "servico": 2,
+        "icone": "jupiter-condutor-imperial-a.webp"
+      },
+      {
+        "nome": "Tornado de Investida",
+        "texto": "O legionário concentra as correntes de ar acima de um quadrado livre a até seis quadrados de distância, induzindo a formação de um tornado violento de pequeno porte que permanece ativo por dois turnos. A coluna de vento gira com força brutal, puxando objetos soltos. O semideus pode guiar o redemoinho pelo cenário durante seu turno, permanecendo completamente livre de ser succionado caso mantenha uma distância mínima de dois quadrados do centro da ventania. Qualquer inimigo atingido pela coluna de ar é erguido do solo e arremessado cinco quadrados para longe.",
+        "reposicao": "14 turnos",
+        "grau": "",
+        "id": "tornado-de-investida-a",
+        "servico": 2,
+        "icone": "jupiter-tornado-de-investida-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Chamado de Júpiter",
+        "texto": "O legionário ergue o braço para o alto e convoca um relâmpago diretamente das nuvens contra um quadrado específico a até dez quadrados de distância. O raio desaba verticalmente com um estrondo ensurdecedor, atingindo a vítima em cheio com queimaduras elétricas graves e pulverizando monstros menores em pó dourado. A forte descarga provoca uma rigidez muscular imediata nas pernas do alvo principal, deixando-o fisicamente impossibilitado de se movimentar pelos quadrados por dois turnos consecutivos. A onda de choque provocada pelo impacto no solo também empurra os inimigos nos quadrados vizinhos três quadrados para trás.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "chamado-de-jupiter-a",
+        "servico": 3,
+        "icone": "jupiter-chamado-de-jupiter-a.webp"
+      },
+      {
+        "nome": "Tormenta de Júpiter",
+        "texto": "O legionário ergue os braços e escurece os céus acima de uma área de 7x7 quadrados, invocando uma tempestade severa que dura três turnos. Durante o fenômeno, ventos cortantes sopram com brutalidade e pedras de granizo desabam continuamente sobre a área em que o semideus utiliza a ativa. Os inimigos dentro do perímetro sofrem os ferimentos constantes pelo o impacto do gelo, têm a visão completamente bloqueada pela chuva densa. Ataques para atingi-lo a distância não surtem efeitos por conta da velocidade dos ventos e os legionários são retardados pela força contrária desses ventos.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "tormenta-de-jupiter-a",
+        "servico": 3,
+        "icone": "jupiter-tormenta-de-jupiter-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Cavalaria dos Venti",
+        "texto": "Como um veterano respeitado pelos espíritos dos céus, o legionário emite um assobio estridente que convoca quatro Venti para o campo de batalha durante três turnos. As criaturas surgem com a forma de cavalos selvagens feitos de nuvens de tempestade negras e faíscas elétricas, galopando em formação sobre uma área de 6x6 quadrados à escolha do semideus. Enquanto permanecem ativos, os espíritos investem contra qualquer inimigo dentro do perímetro, atropelando os alvos com potentes descargas elétricas e arremessando-os cinco quadrados para longe da área protegida antes de se dissiparem nos céus.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "cavalaria-dos-venti-a",
+        "servico": 4,
+        "icone": "jupiter-cavalaria-dos-venti-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Atmocinese",
+        "texto": "No ápice de seu poder divino, o legionário ergue os braços e assume o controle absoluto da atmosfera em todo o quarto durante cinco turnos. O céu se escurece instantaneamente, dando origem a uma tempestade cataclísmica onde ventos de furacão giram sem parar e raios colossais desabam sobre os alvos. Qualquer semideus dentro da área sofre queimaduras elétricas severas, tem sua movimentação reduzida mais que a metade devido à pressão esmagadora dos ventos e fica impossibilitado de mirar ataques à distância em meio ao caos visual e sonoro dos trovões. Enquanto o fenômeno durar, o filho de Júpiter é envolto por faíscas douradas no centro da tormenta, completamente imune aos efeitos climáticos.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "atmocinese-a",
+        "servico": 5,
+        "icone": "jupiter-atmocinese-a.webp"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "victoria",
+  "nome": "Victória",
+  "estandarte": "/assets/img/orDH3NG.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Gloriosa. Soberana. Inalcançável. Não existem palavras suficientes para descrever a grandeza de Victória, a personificação alada do triunfo absoluto. Reverenciada pelos gregos como Niké e amplamente cultuada em toda a extensão de Roma devido ao anseio insaciável do Império pela conquista, é a divindade responsável por coroar tanto os homens quanto os imortais nos campos de batalha e nos jogos atléticos. Guardiã fiel da ordem celeste, marcha sempre na vanguarda do Olimpo e assume o papel de lanceira e auriga de Júpiter e Minerva, desdobrando suas asas cintilantes para descer dos céus com a coroa de louros e o ramo de palmeira destinados exclusivamente aos invictos.",
+    "Em Roma, seu altar na Cúria do Senado e seu antigo templo no Monte Palatino simbolizavam a própria invencibilidade das legiões, fazendo com que nenhum general celebrasse um triunfo sem antes prestar oferendas à sua glória. Como consequência de seu título quase invicto e da grandeza absoluta que lhe é atribuída por deuses e mortais, Victória incorpora uma natureza implacável, competitiva e extremamente exigente que não tolera a mediocridade. Essa mesma intensidade define o caráter e o corpo de sua prole no Acampamento Júpiter, onde seus descendentes ostentam porte atlético esculpido pelo treino contínuo e carregam duas cicatrizes discretas nas costas como marca silenciosa de sua herança alada. Incapazes de lidar passivamente com o fracasso e sentindo-se desafiados a cada disputa, os legionários de Victória transformam a obsessão pela perfeição e a velocidade impetuosa em armas letais na linha de frente, avançando com determinação inabalável para garantir que a águia da Legião jamais conheça o sabor da derrota."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Sejamos Justos!",
+        "texto": "A mera presença de um filho de Victória em um ambiente competitivo já é suficiente para gerar apreensão nos adversários, abalando sua confiança e dificultando qualquer tentativa de cooperação tática contra ele. Aplicada estritamente em confrontos grupais onde dois ou mais inimigos tentem cercá-lo no corpo a corpo, mantendo-se inativa em duelos individuais e sem interferir em flechas e poderes lançados à distância, a aura soberana da deusa do triunfo provoca um descompasso instintivo entre os atacantes. Sob essa influência competitiva, os oponentes hesitam na sincronia dos movimentos e acabam obstruindo as linhas de golpe uns dos outros ao tentarem executar investidas simultâneas contra o recruta.",
+        "grau": "",
+        "id": "sejamos-justos-p",
+        "servico": 0,
+        "icone": "victoria-sejamos-justos-p.webp"
+      },
+      {
+        "nome": "Escultural",
+        "texto": "O condicionamento físico de um descendente de Victória ultrapassa os limites comuns de um recruta da Legião, moldado para suportar o rigor das marchas forçadas e dos jogos atléticos romanos. Embora não o torne imune a ferimentos profundos e efeitos de venenos debilitantes, seu organismo favorecido pela herança divina tolera longos períodos de esforço muscular intenso sem perder o fôlego, permitindo que mantenha o ritmo firme de combate quando outros guerreiros já começam a sucumbir à exaustão. Quanto maior a duração e a exigência física de uma prova e batalha, mais evidente torna-se sua vantagem atlética, consagrando-o como um dos legionários mais incansáveis da coorte.",
+        "grau": "",
+        "id": "escultural-p",
+        "servico": 0,
+        "icone": "victoria-escultural-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Alífero",
+        "texto": "Desde o nascimento, o semideus carrega duas cicatrizes discretas nas costas que se estendem das escápulas até o cóccix, marcas silenciosas de uma herança alada que se revela por completo quando ele deseja. Ao serem invocadas, um par de asas rompe a pele exatamente sobre essas cicatrizes para manifestar fisicamente a natureza divina de sua mãe, provocando um desconforto breve no instante da transformação. Uma vez abertas, embora exijam esforço muscular contínuo durante o combate prolongado que limita o voo sustentado a 6 turnos seguidos antes de exigir pouso para recuperar o fôlego, voar torna-se um gesto tão natural quanto caminhar.",
+        "grau": "",
+        "id": "alifero-p",
+        "servico": 2,
+        "icone": "victoria-alifero-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Alífero II",
+        "texto": "Com o amadurecimento da herança divina de Victória na Legião, o domínio sobre o par de asas atinge um patamar superior: a envergadura alcança três metros de extensão quando abertas e suas penas adquirem uma rigidez semelhante à do bronze temperado. Embora ainda cedam diante de ataques elementais massivos e lâminas forjadas em ouro imperial, essa estrutura endurecida torna as asas extremamente difíceis de quebrar, permitindo que o legionário as utilize como escudos móveis para aparar golpes físicos e sustente o voo em combate por até 12 turnos seguidos. Em ofensivas corpo a corpo, o bater violento dessa envergadura amplia a potência de impacto do semideus, gerando rajadas cortantes de vento, lançando penas e golpes contundentes capazes de arremessar adversários adjacentes para longe de sua guarda.\n\n________________",
+        "grau": "",
+        "id": "alifero-ii-p",
+        "servico": 4,
+        "icone": "victoria-alifero-ii-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Coroa de Louros",
+        "texto": "Impulsionado pelo espírito competitivo indomável de Victória, o legionário invoca uma aura dourada semelhante a uma coroa de louros sobre a própria cabeça para canalizar o vigor do triunfo diretamente em seu organismo. Embora não restaure membros decepados, reverta maldições profundas e cure perfurações letais, essa energia triunfal fecha cortes leves, dissipa a fadiga muscular acumulada e purifica o corpo contra ilusões fracas e envenenamentos brandos. Além de acelerar a recuperação física, o esplendor da coroa renova a determinação do semideus durante dois turnos, fortalecendo sua postura defensiva e impedindo que o cansaço comprometa seus reflexos enquanto busca a supremacia na batalha.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "coroa-de-louros-a",
+        "servico": 1,
+        "icone": "victoria-coroa-de-louros-a.webp"
+      },
+      {
+        "nome": "Impulso do Triunfo",
+        "texto": "Canalizando a velocidade impetuosa de Victória, que cruza os campos de batalha para coroar os vencedores, o legionário concentra energia divina nas pernas e nas escápulas para executar uma investida explosiva. Restrito a avanços em linha reta de até 4x4 quadrados e incapacitado de atravessar obstáculos sólidos e barreiras mágicas, o semideus projeta-se contra um adversário com velocidade impressionante, ganhando embalo suficiente para desferir um golpe pesado. Essa arrancada súbita permite encurtar distâncias e surpreender inimigos que tentam recuar do duelo, exigindo apenas que o filho de Victória tenha espaço livre no caminho para completar o avanço.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "impulso-do-triunfo-a",
+        "servico": 1,
+        "icone": "victoria-impulso-do-triunfo-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Ventaval do Triunfo",
+        "texto": "Batendo suas asas com potência e velocidade súbita, o legionário desloca uma massa densa de ar para projetar uma rajada frontal de vento em uma área de até quatro quadrados à sua frente. Incapaz de mover criaturas colossais e sem atravessar barreiras sólidas fechadas, o vendaval empurra adversários dois quadrados para trás, desvia a trajetória de flechas e dardos disparados naquela direção. Essa manobra aérea permite que o filho de Victória quebre cercos corpo a corpo e controle o espaço do campo de batalha usando apenas a força aerodinâmica de suas asas naturais.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "ventaval-do-triunfo-a",
+        "servico": 2,
+        "icone": "victoria-ventaval-do-triunfo-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Sentença de Vencido",
+        "texto": "Manifestando a lei implacável de Victória que separa os conquistadores dos derrotados, o legionário infunde energia triunfal em seu golpe para gravar um estigma dourado sobre o corpo de um adversário no instante em que seu ataque acerta o alvo. Essa marca divina permanece incandescente na exata região atingida durante dois turnos, irradiando um calor solar abrasador que queima a pele continuamente. Na prática, caso a marca seja gravada no braço armado do inimigo, o calor e os espasmos forçam o oponente a soltar sua arma no chão; caso atinja as pernas, a queimadura trava a articulação e o impede de correr e saltar enquanto o estigma durar.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "sentenca-de-vencido-a",
+        "servico": 3,
+        "icone": "victoria-sentenca-de-vencido-a.webp"
+      },
+      {
+        "nome": "Sentença do Fracasso",
+        "texto": "Manifestando o orgulho implacável de Victória que jamais aceita a submissão de seus escolhidos, o legionário ativa uma postura reativa durante dois turnos para punir qualquer adversário que ouse feri-lo. O poder grava automaticamente o símbolo invertido da derrota sobre o atacante no exato instante em que o filho de Victória sofre um golpe físico direto. Sob o peso inevitável da reviravolta decretada pela deusa, a marca distorce o equilíbrio e a coordenação motora do oponente no momento seguinte da luta, fazendo-o errar obrigatoriamente o próximo ataque que tentar desferir contra o semideus antes que o estigma se dissipe.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "sentenca-do-fracasso-a",
+        "servico": 3,
+        "icone": "victoria-sentenca-do-fracasso-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Legião de Victória",
+        "texto": "Convoca uma de suas servas celestiais, que surge em meio a um clarão dourado, acompanhada pelo som de asas metálicas. As Nicéias são guerreiras aladas de metal, capazes de combater tanto à distância, com bestas de repetição, quanto no corpo a corpo, empunhando espadas. A serva permanece em campo até ser derrotada ou por dez turnos, mas, enquanto estiver presente, o semideus deve manter sua mente voltada para ela, ficando incapaz de utilizar outros poderes. Sua vontade é transmitida à Nicéia por pensamentos e palavras, tornando-a uma extensão direta de seu comando.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "legiao-de-victoria-a",
+        "servico": 4,
+        "icone": "victoria-legiao-de-victoria-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Égide do Invicto",
+        "texto": "O filho de Victória envolve a si mesmo ou um aliado em uma aura dourada de penas e faíscas, transformando o escolhido em uma força impossível de deter por até seis turnos. Durante esse período, lâminas, projéteis e habilidades, sejam ativas ou passivas, são incapazes de feri-lo, permitindo que avance sem ser interrompido. O esforço necessário para sustentar a bênção é extremo e deixa o filho de Victória praticamente exausto após seu término.",
+        "reposicao": "2 vezes por dia",
+        "grau": "",
+        "id": "egide-do-invicto-a",
+        "servico": 5,
+        "icone": "victoria-egide-do-invicto-a.webp"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "hecate",
+  "nome": "Hécate",
+  "estandarte": "/assets/img/470NHpH.webp",
+  "titulo": "",
+  "acesso": "Formulário",
+  "introducao": [
+    "Divindade pré-olímpica, filha dos titãs Perses e Astéria, Hécate conservou seu prestígio após a Titanomaquia graças à sua natureza neutra entre a terra, o mar e o céu. Senhora da lua, da feitiçaria, da Névoa e das encruzilhadas, é representada com duas tochas e três rostos voltados para o passado, o presente e o futuro, iluminando os caminhos sem jamais ditar as escolhas dos viajantes. Em Nova Roma, contudo, sua imagem foi manchada pela conspiração de Stanwyck, um filho da deusa que realizou um ritual de sangue no Templo de Júpiter para depor o pretor e restaurar o governo dos Titãs. Após o crime, o Senado proibiu por unanimidade o uso de magia no acampamento inteiro, passando a tratar toda a linhagem de Hécate como uma ameaça institucional marcada pela deslealdade.",
+    "Os filhos de Hécate carregam no sangue o mistério noturno, cabelos escuros e olhos hipnóticos em tons intensos de violeta e âmbar. Na Legião, mantêm uma postura silenciosa e observadora sob a constante vigilância dos senadores, respeitando rigorosamente a proibição da feitiçaria dentro das muralhas de Nova Roma. Apenas no campo de batalha e nas missões externas revelam seu verdadeiro valor, manipulando a Névoa, dissipando maldições e guiando suas coortes nas emboscadas mais sombrias para provar sua honra ao Império."
+  ],
+  "destaque": {
+    "titulo": "Sangue Primordial",
+    "texto": "Diferente dos descendentes da geração olímpica, o filho de Hécate carrega nas veias a herança antiga dos Titãs, transmitida diretamente por sua linhagem ligada a Perses e Astéria. Essa origem pré-olímpica confere à sua feitiçaria uma assinatura visual única e inconfundível: toda vez que o legionário canaliza a Névoa, conjura encantamentos e libera seu poder arcano, a magia manifesta-se em tonalidades intensas de vermelho-sangue. Enquanto as bênçãos dos deuses do Olimpo irradiam luz dourada e clarões celestiais, o poder bruto que emana do sangue titânico carrega o peso denso e sombrio da era anterior aos deuses, denunciando imediatamente a natureza primordial de sua magia aos olhos de qualquer ser místico e despertando a cautela imediata dos senadores de Nova Roma."
+  },
+  "possuidores": [
+    "Bixby Boondoggle",
+    "Cora Marlowe",
+    "Fushimo Itsuki"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Filho da Noite",
+        "texto": "O filho de Hécate, assim como sua mãe, sente-se mais à vontade em ambientes escuros e sob a luz da lua, a ponto de emanar uma presença bruxuleante que, dependendo de seu estado emocional, desperta arrepio e temor em quem estiver por perto. Resiste mais tempo ao cansaço e desenvolve uma resistência considerável à feitiçaria alheia — sobretudo aquela proveniente de níveis iguais ou inferiores ao seu —, dificilmente se deixando enganar pelos próprios sentidos.",
+        "grau": "",
+        "id": "filho-da-noite-p",
+        "servico": 0,
+        "icone": "hecate-filho-da-noite-p.webp"
+      },
+      {
+        "nome": "Herança Titânica",
+        "texto": "Diferente da geração mais jovem dos olimpianos, Hécate descende diretamente dos titãs primordiais Perses e Astéria, transmitindo aos seus filhos um sangue arcano mais antigo, denso e indomável. Mesmo no início de sua jornada na Legião, essa linhagem titânica impõe um peso espiritual único ao recruta, fazendo com que ele não se deixe intimidar facilmente por auras opressoras de monstros e semideuses mais jovens. Sua essência primordial também conecta a mente do legionário às raízes mais antigas do conhecimento místico, concedendo uma compreensão instintiva sobre qualquer forma de linguagem. Por carregar a ressonância da era dos Titãs no sangue, o filho de Hécate decifra idiomas vivos, línguas mortas, runas esquecidas e cifras mágicas com total naturalidade, não havendo pergaminho selado e enigma escrito que resista à sua leitura.",
+        "grau": "",
+        "id": "heranca-titanica-p",
+        "servico": 0,
+        "icone": "hecate-heranca-titanica-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Passe Livre do Submundo",
+        "texto": "Os filhos de Hécate desenvolvem uma resistência natural contra as criaturas do Mundo Inferior, que os reconhecem como afins à deusa e, por isso, nunca os escolhem como alvos prioritários em combate. Empousai — criaturas forjadas pela própria deusa — jamais os atacarão. Fantasmas e espectros tratam o semideus como aliado.",
+        "grau": "",
+        "id": "passe-livre-do-submundo-p",
+        "servico": 1,
+        "icone": "hecate-passe-livre-do-submundo-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Três Rostos",
+        "texto": "A natureza triforme de Hécate manifesta-se de forma puramente mística no espírito do legionário, conectando sua percepção arcana aos três tempos das encruzilhadas: passado, presente e presságio. O primeiro aspecto permite que o semideus sinta os ecos residuais de magias conjuradas recentemente em um local, identificando a natureza do feitiço utilizado. O segundo aguça sua visão espiritual no momento atual, fazendo com que disfarces, encantamentos e ilusões da Névoa pareçam translúcidos diante de seus olhos. Por fim, o terceiro aspecto manifesta-se como uma intuição mística sutil que o alerta sempre que está prestes a cruzar uma barreira mágica, maldição oculta e armadilha arcana.",
+        "grau": "",
+        "id": "tres-rostos-p",
+        "servico": 2,
+        "icone": "hecate-tres-rostos-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Influência do Nevoeiro",
+        "texto": "Reflexo da imparcialidade ancestral de Hécate, que permanece neutra nas encruzilhadas sem se submeter inteiramente aos domínios do céu, do mar e do submundo, a Névoa envolve naturalmente a silhueta do legionário quando ele não está em combate direto. Enquanto caminhar discretamente sem empunhar armas, o semideus assume uma aura de neutralidade absoluta que faz mortais e monstros ignorarem sua passagem, enxergando-o apenas como uma sombra inofensiva. Esse véu místico permite que ele atravesse territórios hostis e escute conversas reservadas a poucos quadrados de distância. Além disso, a magia embaralha seus rastros físicos, cheiros e assinatura arcana, impedindo que caçadores e criaturas rastreadoras sigam seus passos.",
+        "grau": "",
+        "id": "influencia-do-nevoeiro-p",
+        "servico": 3,
+        "icone": "hecate-influencia-do-nevoeiro-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Artífice Arcana",
+        "texto": "Inspirado nos feitos de mestres da magia que unem feitiçaria e engenharia prática, o veterano desenvolve uma aptidão natural para infundir energia arcana em objetos físicos, armadilhas e construtos mecânicos. Ao trabalhar em acampamentos, oficinas e preparações antes da batalha, o filho de Hécate anima engrenagens, estátuas de pedra, fechaduras e pequenos autômatos de metal sem depender de baterias, vapor e fontes externas de energia. Na prática, o legionário pode encantar cordas para que amarrem invasores sozinhas ao menor contato, programar armadilhas de chão que permanecem invisíveis até o inimigo pisar no local e consertar mecanismos quebrados apenas selando as peças com sua magia. Todos os construtos e armadilhas criados por ele são mais resistentes, operam em silêncio absoluto e obedecem exclusivamente aos comandos e senhas mágicas gravados pelo próprio semideus.",
+        "grau": "",
+        "id": "artifice-arcana-p",
+        "servico": 4,
+        "icone": "hecate-artifice-arcana-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Poder Irrestrito",
+        "texto": "Depois de anos treinando sua magia, os feiticeiros que descendem de Hécate não necessitam mais de um vigor anormal para executar seus feitiços. Manipulação da Névoa e Mistiocinese perdem completamente o tempo de reposição, enquanto as demais habilidades ativas têm esse tempo reduzido pela metade, permitindo ao legionário sustentar uma batalha inteira através de sua magia e de suas ilusões forjadas pelo Véu.\n\n________________",
+        "grau": "",
+        "id": "poder-irrestrito-p",
+        "servico": 5,
+        "icone": "hecate-poder-irrestrito-p.webp"
+      }
+    ]
+  ],
+  "ativas": [
+    [
+      {
+        "nome": "Manipulação da Névoa",
+        "texto": "O recruta dobra o Véu místico com energia titânica em uma área de 5x5 quadrados durante quatro turnos, assumindo o controle sobre os sentidos e a percepção da realidade de mortais e semideuses. O potencial da Névoa permite moldar ilusões complexas que enganam a visão, a audição, o olfato e até a sensação térmica dos adversários. Na prática, o legionário pode disfarçar a aparência de aliados para confundir os alvos inimigos, transformar espadas em objetos inofensivos aos olhos dos oponentes, abrir abismos e paredes de fogo ilusórios para bloquear passagens e projetar cópias fantasmagóricas de soldados e monstros que avançam pelo terreno. Sob o domínio dessa distorção sensorial, os inimigos atacam posições vazias, recuam diante de ameaças inexistentes e perdem completamente o senso de direção no perímetro. Por exigir concentração contínua para sustentar a realidade alterada, o feiticeiro fica impossibilitado de conjurar outras habilidades ativas enquanto mantiver a ilusão.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "manipulacao-da-nevoa-a",
+        "servico": 0,
+        "icone": "hecate-manipulacao-da-nevoa-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Viagem Nas Sombras",
+        "texto": "Honrando a natureza ctônica de Hécate como habitante do Mundo Inferior, o legionário abre uma passagem através de qualquer área pouco iluminada para mergulhar na escuridão. Ele percorre os caminhos sombrios em questão de segundos, desaparecendo de seu quadrado atual e reaparecendo em qualquer sombra livre a até oito quadrados de distância, ignorando paredes e bloqueios físicos no trajeto. A travessia exige um alto dispêndio de energia e vigor físico do feiticeiro, deixando-o levemente desorientado caso tente realizar deslocamentos sucessivos sem repouso. Fora de combate, a habilidade permite deslocamentos ainda maiores, atravessando cidades inteiras em segundos, embora exija um alto dispêndio de energia.",
+        "reposicao": "2 vezes por combate",
+        "grau": "",
+        "id": "viagem-nas-sombras-a",
+        "servico": 1,
+        "icone": "hecate-viagem-nas-sombras-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Mistiocinese",
+        "texto": "Por meio de gestos precisos e comandos verbais em latim, o legionário canaliza a magia titânica de sua linhagem para alterar a realidade em um raio de sete quadrados durante três turnos. O potencial de sua feitiçaria permite conjurar chamas escarlates para iluminar a escuridão e incendiar obstáculos secos, gerar rajadas súbitas de ar frio para congelar superfícies lisas, destrancar portas seladas e encantar armas próximas para que voem das mãos dos inimigos e ataquem sozinhas. Inspirado nas grandes feiticeiras da mitologia, o semideus também consegue transmutar objetos simples do cenário em outras ferramentas úteis pelo tempo do feitiço, além de lançar azarações e pragas de combate. Ao envolver um adversário em um brilho arcano vermelho-sangue, impõe uma compulsão severa durante um turno que força a vítima a dançar sem controle, falar palavras desconexas e tropeçar nos próprios passos, quebrando completamente sua postura ofensiva.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "mistiocinese-a",
+        "servico": 2,
+        "icone": "hecate-mistiocinese-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Transmutação",
+        "texto": "Canalizando a bruxaria ancestral de Hécate através de palavras em grego antigo, o legionário concentra energia escarlate na ponta dos dedos e dispara um feixe místico veloz em linha reta por até seis quadrados de distância. Caso atinja um alvo no trajeto, o brilho carmesim distorce temporariamente a forma física do inimigo durante um turno inteiro, transformando-o em um pequeno animal inofensivo, como uma doninha, um sapo e um corvo. Enquanto permanecer transmutado, o adversário fica impossibilitado de empunhar armas e conjurar habilidades, conseguindo apenas correr pelos quadrados até retornar à sua forma original.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "transmutacao-a",
+        "servico": 3,
+        "icone": "hecate-transmutacao-a.webp"
+      },
+      {
+        "nome": "Telecinese",
+        "texto": "Canalizando sua energia mágica através de um gesto preciso, o filho de Hécate é capaz de mover objetos à distância apenas com o poder da mente, envolvendo o alvo num leve brilho arcano enquanto o manipula no ar. Consegue erguer, arremessar ou sustentar objetos de porte médio — como móveis, escombros ou armas — a até cinco quadrados de distância.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "telecinese-a",
+        "servico": 3,
+        "icone": "hecate-telecinese-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Quatro Elementos",
+        "texto": "O filho de Hécate passa a controlar, com razoável precisão, os quatro elementos naturais da teoria clássica — fogo, água, terra e ar — em um alcance de seis quadrados. Contudo, por se tratar de uma manipulação puramente mística e derivada da bruxaria, esses elementos carecem da conexão viva e da magnitude física que os filhos dos deuses regentes possuem; a água manifestada não responderá com a mesma fluidez e escala de um herdeiro de Netuno, assim como as chamas não terão o calor ou o vigor destrutivo da linhagem de Vulcano, atuando como recursos inferiores em potência bruta.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "quatro-elementos-a",
+        "servico": 4,
+        "icone": "hecate-quatro-elementos-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Deusa Menor",
+        "texto": "Hécate, deusa da magia, é uma das entidades mais poderosas do panteão romano — temida e, posteriormente, esnobada justamente por isso. Os filhos da deusa carregam consigo um eco dessa magia bruta que a torna respeitada e temida até pelo rei dos deuses. Após concentrar-se por três turnos ininterruptos, a prole de Hécate cobre uma área de sete quadrados a partir de si, clonando os poderes de todos os semideuses presentes nesse raio, que podem ser utilizados pelo usuário durante os sete turnos seguintes. Ao fim da habilidade, porém, o filho da deusa tríplice encontra-se tão exaurido que é levado a uma síncope imediata, necessitando de repouso.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "deusa-menor-a",
+        "servico": 5,
+        "icone": "hecate-deusa-menor-a.webp"
+      }
+    ]
+  ]
+}

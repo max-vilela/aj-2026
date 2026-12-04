@@ -1,0 +1,143 @@
+{
+  "id": "salacia",
+  "nome": "Salácia",
+  "estandarte": "/assets/img/1Fdx1lP.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Nas profundezas cristalinas e nas correntes espumantes que abraçam as costas do Império, reina Salácia, a soberana das águas salgadas, da calmaria oceânica e consorte legítima de Netuno. Seu próprio nome ecoa a essência viva do sal marinho e das marés tranquilas que sucedem as grandes tormentas. Reza a tradição romana que, quando Netuno desejou desposá-la, a deusa fugiu para os abismos mais ocultos do Atlântico, escondendo-se entre as sombras do fundo do mar até que um golfinho mensageiro a encontrou e a convenceu a retornar, assumindo enfim o trono submerso como Rainha dos Mares e mãe de Tritão.",
+    "Enquanto seu esposo governa os terremotos e a fúria indomável das tempestades marítimas, Salácia personifica o equilíbrio sereno, a pureza curativa das águas e a majestade silenciosa das profundezas que tudo sustentam. No Acampamento Júpiter, essa nobreza oceânica reflete-se de maneira marcante em sua prole: seus descendentes demonstram postura elegante, resistência natural contra toxinas e temperaturas abissais, além de uma afinidade instintiva com a vida marinha e com o fluxo das águas. Nas missões e batalhas da Legião, os filhos de Salácia atuam com serenidade implacável, moldando correntes líquidas para proteger os companheiros, dissipando perturbações violentas ao seu redor e impondo o respeito real dos oceanos sobre qualquer criatura que ouse desafiá-los."
+  ],
+  "destaque": null,
+  "possuidores": [
+    "Anjali Desai",
+    "Idrissa Sankara"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Hidratação",
+        "texto": "Carregando o sangue da Rainha dos Mares, o recruta respira debaixo d'água com total naturalidade, suporta a pressão esmagadora das profundezas e comunica-se instintivamente com qualquer criatura marinha para negociar passagens seguras e obter informações nos oceanos. Mesmo em ambientes áridos e sob calor intenso, sua pele absorve a umidade presente no ar ao redor para impedir a desidratação, enquanto o contato direto com a água limpa renova seu fôlego muscular e fecha cortes superficiais leves ao longo de dois turnos.",
+        "grau": "",
+        "id": "hidratacao-p",
+        "servico": 0,
+        "icone": "salacia-hidratacao-p.webp"
+      },
+      {
+        "nome": "Pele de Pérola",
+        "texto": "A epiderme do filho de Salácia apresenta uma textura lisa e firme semelhante a uma pérola polida, fazendo com que golpes de raspão e estocadas mal anguladas deslizem pela superfície sem abrir ferimentos profundos. Somada a essa defesa natural, seu organismo purifica automaticamente venenos líquidos e toxinas ingeridas antes que se espalhem pela corrente sanguínea e comprometam seus sentidos.",
+        "grau": "",
+        "id": "pele-de-perola-p",
+        "servico": 0,
+        "icone": "salacia-pele-de-perola-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Soberania das Correntes",
+        "texto": "Reconhecido pelas águas como herdeiro legítimo do trono marinho, o legionário recebe o dobro da movimentação normal em quadrados sempre que nada, deslocando-se submerso com agilidade superior e sem enfrentar o arrasto comum das ondas. Além de antecipar qualquer mudança de maré e formação de redemoinhos próximos, sua presença impõe respeito natural sobre monstros marinhos e feras aquáticas comuns, fazendo-os recuar instintivamente e evitar atacá-lo a menos que sejam provocados primeiro e comandados diretamente por divindades maiores.",
+        "grau": "",
+        "id": "soberania-das-correntes-p",
+        "servico": 2,
+        "icone": "salacia-soberania-das-correntes-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Soberania Salina",
+        "texto": "Manifestando a serenidade soberana da deusa que apazigua a fúria dos oceanos, o veterano irradia uma aura oceânica tranquila. Essa presença marinha suprime instintivamente perturbações elementais violentas dentro do alcance, extinguindo chamas mundanas, dissipando redemoinhos de vento menores e reduzindo a intensidade de relâmpagos e rajadas de calor que cruzem a área antes que atinjam sua pele, cedendo apenas diante da vontade direta de Netuno, cuja soberania suprema sobre os mares e tempestades maiores sempre prevalece.\n\n________________",
+        "grau": "",
+        "id": "soberania-salina-p",
+        "servico": 4,
+        "icone": "salacia-soberania-salina-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Eco Submerso",
+        "texto": "Inspirado na ecolocalização e no domínio real de Salácia sobre as criaturas dos oceanos, o recruta toca qualquer superfície úmida e emite um pulso acústico que se propaga pela água e pela umidade do ar em um raio de seis quadrados. As vibrações retornam à sua mente como um mapa nítido dos arredores durante dois turnos, revelando a posição de inimigos escondidos atrás de obstáculos e atraindo animais marinhos próximos para obedecerem a comandos simples.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "eco-submerso-a",
+        "servico": 1,
+        "icone": "salacia-eco-submerso-a.webp"
+      },
+      {
+        "nome": "Visão das Águas",
+        "texto": "Ao concentrar sua vontade sobre uma superfície de água parada, como uma poça, bacia e pequeno recipiente derramado, o semideus abre uma janela de percepção até outro ponto conectado pela mesma rede líquida, alcançando rios adiante, poços distantes e tubulações de uma construção. As imagens surgem tremulantes como reflexos sobre ondas em movimento, revelando a presença de aliados e o deslocamento de inimigos fora de alcance visual durante dois turnos.",
+        "reposicao": "4 turnos",
+        "grau": "",
+        "id": "visao-das-aguas-a",
+        "servico": 1,
+        "icone": "salacia-visao-das-aguas-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Fluxo Controlado",
+        "texto": "Utilizando uma fonte líquida disponível nas proximidades, como um cantil cheio, fonte, rio e poça ampla, o legionário molda e direciona a água em até 6x6 quadrados de distância durante um turno inteiro. A partir desse volume, o filho de Salácia pode disparar um jato pressurizado que empurra um adversário dois quadrados para trás, criar uma correnteza rasa que derruba os pés de um oponente em corrida e erguer uma cortina líquida momentânea capaz de aparar flechas comuns antes que a água caia novamente no solo.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "fluxo-controlado-a",
+        "servico": 2,
+        "icone": "salacia-fluxo-controlado-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Canto de Sereia",
+        "texto": "O veterano projeta uma melodia hipnótica herdada do fascínio místico que Salácia exerce sobre os oceanos, alcançando os inimigos presentes em um raio de 6x6 quadrados. O som infiltra-se na mente dos alvos como uma canção irresistível, interrompendo investidas em curso e atraindo-os com a guarda baixa em direção ao semideus. Contra criaturas e monstros, o encanto persiste por dois turnos inteiros, enquanto contra outros semideuses jogadores a duração cai pela metade para apenas um turno.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "canto-de-sereia-a",
+        "servico": 3,
+        "icone": "salacia-canto-de-sereia-a.webp"
+      },
+      {
+        "nome": "Bolha Sufocante",
+        "texto": "Condensando a umidade densa do ar e água próxima, o veterano molda uma esfera líquida pressurizada ao redor da cabeça de um adversário posicionado a até 4x4 quadrados de distância durante dois turnos. A barreira d'água bloqueia a entrada de oxigênio, provoca o pânico imediato da asfixia em pleno solo firme e abafa completamente a voz da vítima, impedindo o oponente de emitir ordens verbais e conjurar habilidades que dependam da fala até que a bolha se dissipe.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "bolha-sufocante-a",
+        "servico": 3,
+        "icone": "salacia-bolha-sufocante-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Tsunami Tático",
+        "texto": "Dispondo de uma fonte de água considerável nas proximidades, o veterano convoca uma onda massiva que varre a arena em um raio de 5x5 quadrados ao seu redor. A maré avança com a força de um deslizamento seletivo, derrubando os inimigos no caminho ao chão e empurrando-os dois quadrados para trás. Após a quebra da onda, o volume de água espalhado pelo solo permanece sob o domínio direto do filho de Salácia durante dois turnos.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "tsunami-tatico-a",
+        "servico": 4,
+        "icone": "salacia-tsunami-tatico-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Eco das Marés",
+        "texto": "No ápice de sua autoridade marinha, o veterano projeta uma voz carregada com o peso das fossas abissais e o ritmo hipnótico das marés, direcionando um comando absoluto a um único alvo a até 6x6 quadrados de distância. As palavras atuam como uma corrente invisível que dobra a vontade de monstros marinhos e semideuses desprotegidos mentalmente, forçando o alvo a executar uma única ordem imediata e breve no turno seguinte sem hesitar. Os filhos dos Três Grandes, cuja linhagem primordial de Júpiter, Netuno e Plutão permanece imune a essa submissão.",
+        "reposicao": "2 vezes por combate",
+        "grau": "",
+        "id": "eco-das-mares-a",
+        "servico": 5,
+        "icone": "salacia-eco-das-mares-a.webp"
+      }
+    ]
+  ]
+}

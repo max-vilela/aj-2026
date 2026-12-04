@@ -1,0 +1,224 @@
+/* Folha de leitura do Guia. A lombada e o corte do papel permanecem
+   fora da coluna de texto em qualquer largura. */
+#reader {
+  --folha: #f8f3e7;
+  --grafite: #352e26;
+  --lapis: #635848;
+  --vinho: #602f41;
+  --fio: #c5b79d;
+  width: min(47rem, calc(100% - 2.25rem));
+  max-width: none;
+  max-height: min(91vh, 60rem);
+  max-height: min(91dvh, 60rem);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #6e5a45;
+  border-left: .46rem solid #584237;
+  border-radius: .22rem .6rem .55rem .18rem;
+  color: var(--grafite);
+  background:
+    linear-gradient(90deg, #48311d33, transparent 1.4rem, transparent 98.2%, #75604223),
+    linear-gradient(#fbf7eddb, #fbf7eddb),
+    #f8f3e7 url("assets/pergaminho.webp") center / cover;
+  box-shadow: inset 1px 0 #fff9e4, 2px 2px 0 #d6cbb5, 3px 3px 0 #8c7b63,
+    5px 5px 0 #dccfb7, 7px 7px 0 #695040, 0 1.25rem 4rem #20151a88;
+}
+
+#reader[open] { display: flex; flex-direction: column; }
+#reader::backdrop { background: #211922ae; backdrop-filter: blur(3px); }
+
+#reader .reader-top {
+  flex-shrink: 0;
+  align-items: center;
+  min-height: 3.5rem;
+  margin: 0 clamp(1.1rem, 6vw, 4.6rem);
+  padding: .55rem 0 .2rem;
+  border-bottom: 1px solid var(--fio);
+  color: var(--lapis);
+  font: 600 .75rem/1.4 "Cinzel", Georgia, serif;
+  letter-spacing: .11em;
+}
+
+#reader .close {
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  color: var(--vinho);
+  font: 1.8rem/1 Georgia, serif;
+  border-radius: 50%;
+}
+
+#reader .close:hover { background: #5c382311; }
+
+#reader .reader-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: clamp(1.5rem, 4.5vw, 3rem) clamp(1.25rem, 7vw, 5.4rem) 1.65rem;
+}
+
+#reader #reader-title {
+  margin: 0 auto;
+  padding: 0;
+  max-width: 28ch;
+  border: 0;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--grafite);
+  font: 600 clamp(1.5rem, 3vw, 2.15rem)/1.25 "Cinzel", Georgia, serif;
+  letter-spacing: .012em;
+}
+
+#reader #reader-title::after {
+  content: "";
+  display: block;
+  margin: .9rem auto 1.65rem;
+  width: 4.25rem;
+  border-top: 1px solid #8b765c;
+}
+
+#reader .diary-entry {
+  color: var(--grafite);
+  font: 400 clamp(1rem, 1.3vw, 1.075rem)/1.78 "Libre Caslon Text", Georgia, serif;
+  overflow-wrap: break-word;
+}
+
+#reader .diary-entry p { margin: .85em 0; }
+#reader .diary-entry p + p { text-indent: 1.45em; }
+
+#reader .diary-entry > p:first-of-type::first-letter {
+  float: left;
+  margin: .06em .07em 0 0;
+  color: #463b31;
+  font: normal 3.4em/.85 Georgia, serif;
+}
+
+#reader .diary-entry :is(h3, h4) {
+  margin: 1.65rem 0 .55rem;
+  text-wrap: balance;
+  color: var(--vinho);
+  font: italic 400 1.15rem/1.45 "Libre Caslon Text", Georgia, serif;
+}
+
+#reader .diary-entry :is(ul, ol) { padding-inline-start: 1.55em; }
+#reader .diary-entry li + li { margin-block-start: .35em; }
+#reader .diary-entry table { font-size: .94rem; }
+#reader .diary-entry :is(td, th) { overflow-wrap: anywhere; }
+
+#reader .sketch {
+  position: relative;
+  clear: both;
+  width: min(100%, 30rem);
+  margin: 1.75rem auto 1.3rem;
+  padding: .85rem .85rem .55rem;
+  border: 1px solid #c2b59c;
+  border-radius: 1px 2px 4px 1px;
+  background: #fcf9ee;
+  box-shadow: .1rem .19rem .28rem #58452829;
+}
+
+#reader .sketch::before {
+  content: "";
+  position: absolute;
+  top: -.4rem;
+  left: calc(50% - 1.5rem);
+  width: 3rem;
+  height: .82rem;
+  transform: rotate(-3deg);
+  background: #c4b1816e;
+  border-inline: 1px dotted #b09a6f;
+  pointer-events: none;
+}
+
+#reader .sketch img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 45dvh;
+  object-fit: contain;
+}
+
+#reader .sketch-placeholder {
+  display: grid;
+  place-items: center;
+  min-height: clamp(5.5rem, 12vw, 8rem);
+  padding: .75rem;
+  border: 1px dashed #b8a88b;
+  color: var(--lapis);
+  background: repeating-linear-gradient(0deg, transparent 0 1.37rem, #b3a58e25 1.37rem 1.43rem);
+  text-align: center;
+}
+
+#reader .sketch .label {
+  display: block;
+  margin: .55rem 0 0;
+  text-align: center;
+  color: #584635;
+  font: italic 400 1.02rem/1.45 "Segoe Print", "Bradley Hand", "Libre Caslon Text", Georgia, serif;
+}
+
+#reader .leaf-nav {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+  align-items: center;
+  gap: .65rem;
+  padding-top: .55rem;
+  margin-top: 2rem;
+  border-top: 1px solid var(--fio);
+  color: var(--lapis);
+  font: 400 .87rem/1.35 "Libre Caslon Text", Georgia, serif;
+}
+
+#reader .leaf-nav span { text-align: center; font-variant-numeric: lining-nums; }
+#reader .leaf-nav button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  justify-self: start;
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: .35rem .55rem;
+  margin: 0;
+  border: 0;
+  border-radius: .14rem;
+  background: transparent;
+  color: var(--vinho);
+  font: 600 .8rem/1.4 "Cinzel", Georgia, serif;
+  overflow-wrap: anywhere;
+}
+
+#reader .leaf-nav button:last-child { justify-self: end; }
+#reader .leaf-nav button:enabled:hover { background: #6a442414; text-decoration: underline; }
+#reader .leaf-nav button:disabled { opacity: .45; cursor: default; }
+#reader :is(button,a):focus-visible { outline: 2px solid #652b54; outline-offset: 2px; }
+
+@media (max-width: 520px) {
+  #reader { width: calc(100% - 1.15rem); max-height: 93dvh; }
+  #reader .reader-scroll { padding: 1.25rem 1.15rem 1.2rem; }
+  #reader .reader-top { margin-inline: 1.1rem; }
+  #reader .leaf-nav { gap: .2rem; }
+  #reader .leaf-nav button { padding-inline: .25rem; }
+  #reader .diary-entry :is(td, th) { padding-inline: .22rem; font-size: .88rem; }
+}
+#reader .reader-top{display:flex;justify-content:space-between;gap:1rem}
+#reader .close{background:transparent;border:0}
+#reader [hidden]{display:none!important}
+#reader-title:focus{outline:none}
+#reader .sketch img{max-height:18rem;object-fit:contain;mix-blend-mode:multiply}
+#reader .entry-picker{text-align:center}
+#reader .kit-item{display:flow-root;margin:1.8rem 0;padding-top:1rem;border-top:1px solid #baa881}
+#reader .kit-item h5{font:600 1.1rem var(--heading);color:var(--purple);margin:0 0 .65rem}
+#reader .kit-arte{float:left;width:min(38%,10rem);padding:.25rem;margin:0 1rem .55rem 0;background:#fff9eb;border:1px solid #c8bba5;cursor:pointer}
+#reader .kit-arte img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;filter:grayscale(1)}
+#reader .kit-arte:focus-visible img,#reader .kit-arte[aria-pressed=true] img{filter:grayscale(0)}
+@media(hover:hover){#reader .kit-arte:hover img{filter:grayscale(0)}}
+@media(prefers-reduced-motion:no-preference){#reader .kit-arte img{transition:filter .18s}}
+#reader .kit-item p:first-of-type::first-letter{float:none;font:inherit;margin:0}
+
+/* Oculta só a barra nativa, mantendo a área rolável. */
+* { scrollbar-width: none; }
+*::-webkit-scrollbar { display: none; width: 0; height: 0; }

@@ -1,0 +1,148 @@
+{
+  "id": "apolo",
+  "nome": "Apolo",
+  "estandarte": "/assets/img/oLuMGSi.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Na tradição romana, Febo Apolo é o deus da luz, da profecia, da razão e das artes, filho de Júpiter e irmão gêmeo de Diana. Embora tenha origem na mitologia grega, foi incorporado ao culto romano como símbolo de ordem, disciplina e sabedoria, tornando-se uma das divindades favoritas de Augusto. Entretanto, sua natureza está longe de ser inteiramente benevolente. Apolo também é o deus das pragas e das doenças, capaz de lançar epidemias sobre cidades e exércitos inteiros quando provocado. Suas flechas tanto podem trazer a morte quanto afastá-la, e sua ira é tão famosa quanto seus dons de cura e purificação. É também o senhor dos augúrios e das profecias, capaz de revelar verdades e punir aqueles que desafiam sua autoridade.",
+    "Os filhos de Apolo herdam a postura aristocrática, o porte atlético e a disciplina de seu pai. São conhecidos pela inteligência, pela pontaria excepcional e pela capacidade de identificar as fraquezas de seus adversários. No Acampamento Júpiter, destacam-se como arqueiros, estrategistas e intérpretes de profecias, sendo frequentemente encarregados da defesa das muralhas de Nova Roma."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Solstício",
+        "texto": "Sob a luz do dia, o legionário demonstra um vigor muito superior aos demais. Enquanto outros soldados demonstram fadiga após longas marchas ou treinos exaustivos carregando armadura, o filho de Apolo continua de pé e revigorado, usufruindo de um quadrado extra de movimentação. Com o sol a pino, sua energia corporal atinge o ápice para realizar esforços prolongados.",
+        "grau": "",
+        "id": "solsticio-p",
+        "servico": 0,
+        "icone": "apolo-solsticio-p.webp"
+      },
+      {
+        "nome": "Perícia em Arquearia",
+        "texto": "Quando o assunto é arco-e-flecha, ninguém é páreo para este grupo seleto de legionários. Os descendentes do deus arqueiro possuem a frieza, a postura e o controle perfeito quando o cordel é tensionado, permitindo que suas flechas viagem por três quadrados a mais que o convencional. Para além disso, aprendem bem rápido uma malícia: puxam duas flechas da aljava por vez, não uma, o que permite que disparem por dois turnos consecutivos antes de terem de parar e recarregar.",
+        "grau": "",
+        "id": "pericia-em-arquearia-p",
+        "servico": 0,
+        "icone": "apolo-pericia-em-arquearia-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Primeiros Socorros",
+        "texto": "Filhos de Apolo herdam um conhecimento natural na aplicação de primeiros socorros, sabendo prestar atendimento de emergência, limpar ferimentos e estancar sangramentos. Possuem amplo conhecimento sobre ervas, distinguindo com facilidade quais são curativas e quais são venenosas para o preparo de unguentos e chás medicinais. Através do olhar, conseguem sondar rapidamente o corpo de um alvo a até seis quadrados de distância para detectar fraquezas e a intensidade de ferimentos. Esse dom funciona tanto como um método instantâneo de diagnóstico de um paciente quanto em batalha, revelando fragilidades físicas pouco óbvias em qualquer adversário para direcionar seus ataques.",
+        "grau": "",
+        "id": "primeiros-socorros-p",
+        "servico": 2,
+        "icone": "apolo-primeiros-socorros-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Visão Clara",
+        "texto": "Quem carrega o sangue de Febo Apolo possui uma visão mais acurada do que qualquer semideus convencional, apto a desbravar até mesmo ilusões criadas pela Névoa. Sua versatilidade óptica também evita ofuscação por grandes focos de luz e permite, mesmo a uma distância extravagante de vinte e cinco quadrados, que indivíduos específicos sejam reconhecidos.\n\n________________",
+        "grau": "",
+        "id": "visao-clara-p",
+        "servico": 4,
+        "icone": "apolo-visao-clara-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Kit de Flechas Especiais I",
+        "texto": "Aprende a manufaturar três tipos de flechas especiais. Elas ficam guardadas na aljava e, ao ativar a habilidade, o semideus dispara uma delas com o arco.\n\nFlecha Assobiante: Libera um ruído constante que atrai e distrai monstros e adversários, desde que eles estejam a no máximo três quadrados de onde ela cair.\n\nFlecha Desnorteante: Banhadas na peçonha de dipsas, uma serpente mitológica da Líbia, qualquer arranhão deixado por estas flechas impõe à vítima uma sede insaciável por dois turnos, impedindo-a de se concentrar e usar habilidades ativas. Monstros irracionais tendem a brigar por água.\n\nFlecha Sinalizadora: Não causa danos, mas pode viajar por dezenas — a partir do Quarto Serviço, até centenas — de metros e emitir luzes coloridas.",
+        "reposicao": "5 turnos",
+        "grau": "",
+        "id": "kit-de-flechas-especiais-i-a",
+        "servico": 1,
+        "icone": "apolo-kit-de-flechas-especiais-i-a.webp"
+      },
+      {
+        "nome": "Melodia Órfica",
+        "texto": "Um músico sem igual, o semideus externaliza uma melodia tão doce que hipnotiza aqueles que a escutam num raio de cinco quadrados, deixando-os distraídos e alheios a eventos externos por duas rodadas. Também pode fazer monstros dormirem — e eles continuarão assim enquanto a música tocar. Em ambas as situações, o dom não funciona em indivíduos que estejam atacando o filho de Apolo. Caso alguém bata nas vítimas ou a música seja interrompida, elas despertam do transe.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "melodia-orfica-a",
+        "servico": 1,
+        "icone": "apolo-melodia-orfica-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Facho de Luz",
+        "texto": "Utilizando um espelho, um metal ou qualquer outro objeto com propriedades refletoras, o legionário redireciona raios de luz contra o rosto de alguém a até seis quadrados de distância, cegando-o por um turno. Pela natureza inalcançável dos fótons, é impossível evitar a habilidade sem recorrer a algum poder premonitório. Fora de combate, pode ser utilizado livremente para criar utensílios de iluminação, como lamparinas, lanternas de bateria infinita ou tochas que nunca apagam, a fim de explorar lugares escuros.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "facho-de-luz-a",
+        "servico": 2,
+        "icone": "apolo-facho-de-luz-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Kit de Flechas Especiais II",
+        "texto": "Acrescenta mais três tipos de flechas especiais à aljava. Elas oferecem maior potencial destrutivo, por isso precisam ser usadas com cautela.\n\nFlecha Explosiva: Ao contato, explode num raio de dois quadrados, podendo danificar estruturas e queimar seriamente monstros e semideuses. Quem é atingido em cheio fica atordoado por um turno.\n\nFlecha Ricochete: Quica até duas vezes antes de chegar ao alvo final, evitando obstáculos e pegando inimigos por ângulos impossíveis.\n\nFlecha Corrosiva: As setas dessas flechas são presas de seps, outra víbora mortal da Líbia. Ao atingirem armas, armaduras e outros apetrechos metálicos, iniciam um processo corrosivo que derrete o item ao longo de três rodadas.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "kit-de-flechas-especiais-ii-a",
+        "servico": 3,
+        "icone": "apolo-kit-de-flechas-especiais-ii-a.webp"
+      },
+      {
+        "nome": "Sibila de Cumas",
+        "texto": "Utilizando rimas e mantendo o contato visual por dois turnos, o legionário amaldiçoa alguém temporariamente com a decrepitude: rugas, cabelos brancos e ossos marcados na pele de pergaminho. Pela duração de dois turnos, o alvo da maldição terá a força, a resistência e a velocidade de um mortal comum, além de não conseguir usar habilidades que exijam proeza física.",
+        "reposicao": "20 turnos",
+        "grau": "",
+        "id": "sibila-de-cumas-a",
+        "servico": 3,
+        "icone": "apolo-sibila-de-cumas-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Hino de Cura",
+        "texto": "Por três rodadas inteiras, o legionário dedica uma canção a Apolo, rogando por sua piedade, enquanto mantém contato físico com um ferido ou enfermo. Caso os versos tenham o mínimo de coesão lírica, o dom da cura começa a agir, utilizando o semideus como uma ponte entre o deus e o necessitado: ferimentos leves se fecham de imediato, sangramentos estancam após dois turnos e, por fim, no terceiro, danos mais profundos cicatrizam e venenos são quebrados a nível molecular. Apesar de ser uma habilidade poderosa, não é capaz de recuperar membros perdidos, reverter danos fatais ou ressuscitar os mortos.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "hino-de-cura-a",
+        "servico": 4,
+        "icone": "apolo-hino-de-cura-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Sol Invicto",
+        "texto": "O semideus incorpora um fragmento do próprio Sol, liberando-o gradativamente como uma bomba de fótons. Por dois turnos, seu brilho majestoso queima a retina de qualquer um que se force a encará-lo diretamente num raio de oito quadrados, obrigando até mesmo aliados a manterem os olhos fechados. Dentro deste alcance, monstros, semideuses inimigos e até divindades sofrem queimaduras progressivas, objetos inflamáveis entram em combustão e espíritos malignos são desintegrados.",
+        "reposicao": "1 vez ao dia",
+        "grau": "",
+        "id": "sol-invicto-a",
+        "servico": 5,
+        "icone": "apolo-sol-invicto-a.webp"
+      },
+      {
+        "nome": "Agonia de Tebas",
+        "texto": "Uma das habilidades mais vis que um semideus pode herdar. Após recitar cânticos de maldição em latim, o legionário lança a ira de Febo Apolo sobre um rio, uma colheita, um grupo de animais ou um indivíduo. Qualquer um que entre em contato físico com o vetor da praga é infectado: passa a sofrer de fraqueza extrema, dores espalhadas pelo corpo, feridas cutâneas e uma penalidade severa no uso de habilidades, que passam a levar o dobro de tempo para recarregar. Monstros e mortais contaminados simplesmente morrem após algumas horas. Rãs, gafanhotos e todo tipo de pragas também aparecem esporadicamente para destruir mantimentos do grupo-alvo. Em semideuses, a doença perdura o dia inteiro — exceto se as demandas de quem lançou a maldição forem atendidas.",
+        "reposicao": "1 vez ao dia",
+        "grau": "",
+        "id": "agonia-de-tebas-a",
+        "servico": 5,
+        "icone": "apolo-agonia-de-tebas-a.webp"
+      }
+    ]
+  ]
+}

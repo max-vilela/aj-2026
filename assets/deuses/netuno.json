@@ -1,0 +1,191 @@
+{
+  "id": "netuno",
+  "nome": "Netuno",
+  "estandarte": "/assets/img/8uL98Ow.webp",
+  "titulo": "",
+  "acesso": "Formulário",
+  "introducao": [
+    "Na tradição romana, Netuno é venerado e temido como o soberano bruto e imprevisível dos mares, o senhor dos terremotos e o patrono dos cavalos. Filho dos titãs Saturno e Ops e irmão de Júpiter, recebeu o domínio absoluto dos oceanos na partilha do mundo, empunhando o tridente capaz de rasgar a terra e erguer tempestades devastadoras. Diferente de sua contraparte grega, seu aspecto em Roma assume uma natureza severa e implacável. Como os romanos sempre foram um povo de terra firme, muralhas e estradas, enxergavam o oceano como um território selvagem onde a disciplina militar de nada servia. Nenhum comandante zarpava sem oferecer sacrifícios em seus altares, e qualquer naufrágio era interpretado como um castigo direto de sua ira. Mais do que os afogamentos em alto-mar, os cidadãos de Roma temiam seu título de Sacudidor da Terra, respeitando a força capaz de abalar as próprias fundações das cidades e reduzir fortificações inteiras a escombros.",
+    "Os filhos de Netuno carregam no sangue a força indomável das profundezas e o temperamento instável das marés. Eles exibem portes atléticos e resistentes, pele bronzeada pelo sol e cabelos desgrenhados pelo vento. No cotidiano militar de Nova Roma, enfrentam a cautela supersticiosa dos demais legionários, que recordam com receio os grandes desastres sísmicos ligados à sua linhagem. Ainda assim, destacam-se pela habilidade natural com as montarias da cavalaria romana e pela lealdade feroz aos seus companheiros de coorte, utilizando o domínio violento sobre as águas e os tremores do solo para romper linhas inimigas e defender o estandarte da Legião a qualquer custo."
+  ],
+  "destaque": {
+    "titulo": "Os Três Grandes",
+    "texto": "Devido à rivalidade ancestral entre os filhos de Saturno, o descendente de Netuno evita adentrar os domínios de seus tios, fazendo isso apenas quando o dever de uma missão exige o sacrifício. Ele recusa permanecer por muito tempo nos céus abertos de Júpiter longe de qualquer superfície e evita descer mais de sete palmos abaixo da terra nos domínios sombrios de Plutão, ciente de que a antiga trégua entre os deuses não garante sua segurança longe das águas. Nesses territórios hostis, a conexão com o oceano se rompe e sua herança divina sofre uma queda brusca: o semideus sente sua força física, resistência e controle sobre os elementos enfraquecerem visivelmente, como se o peso do céu e da terra sufocassem a soberania do senhor dos mares fora de seu reino por direito."
+  },
+  "possuidores": [
+    "Domingo Águila"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Reverência das Ondas",
+        "texto": "Sendo Netuno o senhor dos mares, seus herdeiros possuem uma autoridade natural sobre as criaturas que habitam as águas. Hipocampos, golfinhos, tubarões e feras marinhas reconhecem a realeza do oceano no recruta, recusando-se a atacá-lo e até ajudando-o em certas ocasiões. A não ser que por um bom motivo, monstros marinhos a serviço de outras divindades também evitam escolhê-lo como primeiro alvo. A partir do segundo serviço, essa autoridade alcança seres de maior inteligência, como náiades, tritões e ciclopes. O mesmo respeito ocorre em terra firme, onde Netuno é venerado como patrono dos cavalos: equinos e pégasos confiam no semideus de imediato, aceitando ser montados sem resistência e obedecendo aos seus comandos com naturalidade. A partir do terceiro serviço, essa proteção se estende aos aliados próximos, que passam a ser poupados por criaturas das profundezas.",
+        "grau": "",
+        "id": "reverencia-das-ondas-p",
+        "servico": 0,
+        "icone": "netuno-reverencia-das-ondas-p.webp"
+      },
+      {
+        "nome": "Onda Viva",
+        "texto": "O corpo do legionário foi moldado para as profundezas do oceano. Ele respira debaixo d’água com a mesma facilidade que em terra firme, suportando a pressão abissal e o frio extremo das fossas oceânicas sem sofrer danos. Submerso, o semideus desloca-se com a agilidade de um predador marinho, percorrendo até oito quadrados a cada movimento. Além disso, ele controla o contato da umidade com a própria pele, permanecendo completamente seco debaixo d’água sempre que desejar.",
+        "grau": "",
+        "id": "onda-viva-p",
+        "servico": 0,
+        "icone": "netuno-onda-viva-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Maré Vital",
+        "texto": "O contato com a água revigora e restaura o organismo do legionário. Sempre que toca rios, lagos, mares e fontes naturais, seu corpo inicia um processo acelerado de regeneração: o cansaço físico se dissipa, hematomas desaparecem e cortes superficiais se fecham rapidamente a cada turno. Caso sofra ferimentos profundos em combate, o semideus precisa submergir completamente na água para que a energia oceânica reconstitua seus tecidos de forma gradual.",
+        "grau": "",
+        "id": "mare-vital-p",
+        "servico": 1,
+        "icone": "netuno-mare-vital-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Mestre do Convés",
+        "texto": "Por descender do soberano dos mares, o legionário possui um domínio instintivo sobre qualquer embarcação. Ele maneja navios e barcos com a destreza de um capitão veterano, fazendo o leme responder aos seus comandos sem esforço. Em alto-mar, o semideus possui orientação perfeita, sabendo sua localização exata e o rumo de qualquer coordenada mesmo sob tempestades. Com breve concentração, ele também percebe a direção de criaturas, destroços e ilhas que estejam em contato com a água salgada ao longe.",
+        "grau": "",
+        "id": "mestre-do-conves-p",
+        "servico": 2,
+        "icone": "netuno-mestre-do-conves-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Pulso do Oceano",
+        "texto": "O legionário carrega o ritmo das marés no próprio sangue, sentindo as vibrações da água ao seu redor mesmo a grandes distâncias. Ele percebe quando alguém pisa em uma poça, atravessa um riacho e se move dentro de um lago sem precisar olhar. Correntes marítimas e chuvas chegam aos seus sentidos como ondas de informação, alertando-o sobre tempestades e enchentes antes de qualquer sinal no céu. Em terrenos secos, esse instinto permite localizar fontes, poços e lençois freáticos com precisão absoluta.",
+        "grau": "",
+        "id": "pulso-do-oceano-p",
+        "servico": 3,
+        "icone": "netuno-pulso-do-oceano-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Olhar de Tempestade",
+        "texto": "O estado emocional do veterano agita as águas ao seu redor de maneira involuntária. Quando o semideus sente irritação profunda e fúria em combate, a umidade próxima reage imediatamente ao seu humor: poças tremem, fontes transbordam, a chuva engrossa e ventos marítimos ganham força. Em alto-mar, sua raiva severa provoca ressacas violentas, redemoinhos e ondas imprevisíveis que fazem embarcações próximas balançarem sem explicação aparente.",
+        "grau": "",
+        "id": "olhar-de-tempestade-p",
+        "servico": 4,
+        "icone": "netuno-olhar-de-tempestade-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Pés de Marujo",
+        "texto": "No ápice de sua linhagem divina, o veterano manifesta a estabilidade inabalável do fundo do oceano e a autoridade máxima de Netuno. Seu equilíbrio físico e mental torna-se absoluto: qualquer golpe, onda sonora e poder inimigo que causa tontura, náusea, desorientação e perda de direção falha por completo contra ele. Além disso, sempre que está próximo a corpos d'água, a maré parece reverenciar sua presença, acalmando ondas turbulentas ao redor de seus aliados e intimidando espíritos aquáticos menores pelo simples peso de sua postura imperial.\n\n________________",
+        "grau": "",
+        "id": "pes-de-marujo-p",
+        "servico": 5,
+        "icone": "netuno-pes-de-marujo-p.webp"
+      }
+    ]
+  ],
+  "ativas": [
+    [
+      {
+        "nome": "Hidrate-se!",
+        "texto": "Desde que consiga entrar em contato com a água, seja um riacho ou uma mera garrafinha Stanley, o semideus atinge um surto prodigioso de adrenalina. Seu corpo fica mais forte, resistente e ágil por 4 turnos, permitindo a execução de dois desvios consecutivos. Além disso, enquanto o efeito dura, sua perícia com armas é comparável à dos ferozes filhos de Marte e Belona.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "hidrate-se-a",
+        "servico": 0,
+        "icone": "netuno-hidrate-se-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Domínio das Marés",
+        "texto": "O legionário assume o controle absoluto de qualquer fonte de água existente em um raio de cinco quadrados durante três turnos, reproduzindo os feitos clássicos dos filhos do mar. Ele pode aumentar a pressão interna de encanamentos, fontes e poços próximos para fazê-los explodir em jatos violentos que arremessam os inimigos para trás, além de puxar o volume líquido de rios e lagos para varrer e derrubar os adversários próximos às margens. Em combate submerso, o semideus molda bolhas de oxigênio estáveis ao redor da cabeça de seus aliados para que respirem livremente debaixo d'água.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "dominio-das-mares-a",
+        "servico": 1,
+        "icone": "netuno-dominio-das-mares-a.webp"
+      },
+      {
+        "nome": "Ruptura Tectônica",
+        "texto": "Canalizando o aspecto romano mais temido de seu pai, o legionário finca os pés no chão e libera um abalo sísmico concentrado em uma área de 3x3 quadrados ao seu redor. O tremor breve e violento faz o solo vibrar intensamente, abrindo rachaduras superficiais, derrubando objetos soltos e fazendo todos os inimigos dentro do perímetro perderem o equilíbrio e caírem ao chão, impedindo seu avanço no turno seguinte. Quando utilizado sobre embarcações e pontes, a vibração abala a estrutura e projeta marolas fortes na água ao redor, capazes de virar barcos pequenos.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "ruptura-tectonica-a",
+        "servico": 1,
+        "icone": "netuno-ruptura-tectonica-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Corrente de Retenção",
+        "texto": "Ampliando seu alcance sobre fontes de água já existentes em um raio de oito quadrados durante três turnos, o legionário manipula a pressão e a tensão superficial do líquido. Ele também consegue derreter blocos de gelo, neve acumulada e brisas congelantes, convertendo o gelo em água líquida utilizável para o combate. Com o líquido disponível, o semideus ergue paredes densas que bloqueiam disparos à distância e envolve as pernas de um inimigo em grilhões de água firme que atrapalham sua movimentação por dois turnos. Em águas profundas, ele altera o fluxo da maré para abrir redemoinhos violentos capazes de puxar nadadores e pequenas embarcações para o fundo, enquanto mantém a capacidade de caminhar sobre a superfície líquida como solo firme.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "corrente-de-retencao-a",
+        "servico": 2,
+        "icone": "netuno-corrente-de-retencao-a.webp"
+      },
+      {
+        "nome": "Fratura Tectônica",
+        "texto": "Canalizando a fúria do Sacudidor da Terra, o legionário golpeia o chão e projeta uma ruptura profunda em uma área de 6x6 quadrados à sua frente por dois turnos. As placas subterrâneas se partem em fissuras largas que atingem os lençois freáticos ocultos sob o terreno, fazendo com que jatos de água em alta pressão escapem pelas fendas. Além de derrubar construções leves e desestabilizar o chão, a força das erupções derruba os inimigos no perímetro.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "fratura-tectonica-a",
+        "servico": 2,
+        "icone": "netuno-fratura-tectonica-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Turbilhão Oceânico",
+        "texto": "Alcançando o domínio pleno sobre grandes massas líquidas, o legionário estende sua vontade sobre rios, mares, fontes e encanamentos em um raio de doze quadrados durante três turnos. Ele pode erguer uma onda colossal das águas próximas para varrer uma linha de até oito quadrados, derrubando monstros de grande porte e arrastando pelotões inteiros quatro quadrados para trás. Quando está em contato direto com a água, o semideus também consegue envolver seu próprio corpo em um turbilhão giratório sob alta pressão, desviando flechas e projéteis em movimento enquanto repele para longe qualquer inimigo que tente atacá-lo corpo a corpo. Em alto-mar e rios profundos, esse comando abre redemoinhos vorazes capazes de tragar embarcações inteiras para o fundo.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "turbilhao-oceanico-a",
+        "servico": 3,
+        "icone": "netuno-turbilhao-oceanico-a.webp"
+      },
+      {
+        "nome": "Desmoronamento Sísmico",
+        "texto": "Deixando de agir como o ponto central do tremor, o legionário projeta sua vontade diretamente sobre as placas subterrâneas de qualquer área livre de 6x6 quadrados a até 10x10 quadrados de distância. Durante dois turnos, o solo sofre um colapso severo: fendas profundas abrem-se repentinamente e engolem obstáculos pesados, derrubando fortificações inteiras e afundando o terreno. Todos os inimigos posicionados dentro da área são arremessados violentamente ao chão pelo impacto inicial e ficam presos entre os escombros irregulares, tendo que gastar o turno seguinte apenas para se reerguer e sair das fissuras. Os efeitos do desmoronamento são ainda mais devastadores caso atinjam grandes estruturas civis, custando aos envolvidos dois turnos extras para se livrarem dos detritos.",
+        "reposicao": "14 turnos",
+        "grau": "",
+        "id": "desmoronamento-sismico-a",
+        "servico": 3,
+        "icone": "netuno-desmoronamento-sismico-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Erupção do Tridente",
+        "texto": "Evocando a fúria primordial de Netuno ao ferir a terra, o veterano crava sua arma no solo e rompe violentamente os lençois profundos sob o campo de batalha. Um gêiser colossal de água irrompe com pressão devastadora no ponto de impacto, abrindo uma cratera e alagando uma área de 12x12 quadrados durante quatro turnos. A explosão inicial lança todos os inimigos dentro do perímetro quatro quadrados para longe, derrubando-os violentamente no chão e destruindo obstáculos e coberturas. Enquanto a inundação persiste, a correnteza turbulenta arrasta os adversários que tentam caminhar pela área e fornece uma fonte massiva de água real para alimentar seus demais poderes hidrocinéticos.",
+        "reposicao": "2 vezes por dia",
+        "grau": "",
+        "id": "erupcao-do-tridente-a",
+        "servico": 4,
+        "icone": "netuno-erupcao-do-tridente-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Cataclismo de Netuno",
+        "texto": "No ápice de sua linhagem divina, o veterano libera a fúria combinada do Sacudidor da Terra e Soberano dos Oceanos no quarto inteiro durante três turnos. O solo sob o perímetro sofre um terremoto devastador que abre fendas profundas e derruba muralhas inteiras, enquanto massas colossais de água salgada irrompem das fissuras e avançam em um maremoto imparável. As ondas gigantescas varrem o campo de batalha com impacto esmagador, arrastando todos os inimigos, destruindo estruturas e deixando os adversários submersos e desorientados pela turbulência violenta. Enquanto o cataclismo durar, o semideus governa o caos aquático no centro da destruição.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "cataclismo-de-netuno-a",
+        "servico": 5,
+        "icone": "netuno-cataclismo-de-netuno-a.webp"
+      }
+    ]
+  ]
+}
