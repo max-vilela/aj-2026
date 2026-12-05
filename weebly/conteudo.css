@@ -564,3 +564,12 @@ html { scroll-behavior: smooth; }
   color: var(--purpura);
 }
 #wsite-content .gens__subtitulo, #wsite-content .gens__servico { font-family: var(--fonte-titulo) !important; }
+
+/* Texto dos gens justificado, sem hifenização (como no resto do site) */
+.gens__corpo p,
+#wsite-content .gens__corpo p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: none;
+  -webkit-hyphens: none;
+}

@@ -3423,6 +3423,14 @@ html {
   font-family: var(--fonte-titulo) !important;
 }
 
+.gens__corpo p,
+#wsite-content .gens__corpo p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: none;
+  -webkit-hyphens: none;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
