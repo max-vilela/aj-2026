@@ -626,3 +626,12 @@ html { scroll-behavior: smooth; }
   font-size: 1.3rem;
   letter-spacing: 0.14em;
 }
+
+/* Item que termina em "Possuidores": respiro antes e depois do divisor que abre o próximo item */
+.item:has(> .possuidores:last-child) + .item::before {
+  margin: 0.6rem 0 1.8rem;
+}
+
+.item:has(> .possuidores:last-child) + .item.item__pessoa::before {
+  margin-top: 0.6rem;
+}
