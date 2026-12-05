@@ -124,8 +124,44 @@ const siteJs = `/* Scripts compartilhados do site: marca a página atual no menu
     }
   }
 
+  /* Mercado em abas: o índice do topo escolhe qual parte aparece */
+  function abasMercado() {
+    var lista = document.querySelector(".anais");
+    var topo = document.getElementById("mercado-topo");
+    if (!lista || !topo) return;
+    var secoes = Array.prototype.filter.call(lista.children, function (li) {
+      return li !== topo;
+    });
+    var links = topo.querySelectorAll('.indice a[href^="#"]');
+    function mostrar(id, rolar) {
+      var alvo = document.getElementById(id);
+      if (!alvo || secoes.indexOf(alvo) < 0) alvo = secoes[0];
+      secoes.forEach(function (li) {
+        li.classList.toggle("ano--ativo", li === alvo);
+      });
+      Array.prototype.forEach.call(links, function (a) {
+        a.setAttribute("aria-current", String(a.getAttribute("href") === "#" + alvo.id));
+      });
+      if (rolar) topo.scrollIntoView({ block: "start" });
+    }
+    lista.classList.add("anais--abas");
+    mostrar(location.hash.slice(1), false);
+    Array.prototype.forEach.call(links, function (a) {
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        var id = a.getAttribute("href").slice(1);
+        history.replaceState(null, "", "#" + id);
+        mostrar(id, true);
+      });
+    });
+    window.addEventListener("hashchange", function () {
+      mostrar(location.hash.slice(1), false);
+    });
+  }
+
   function iniciar() {
     marcarPaginaAtual();
+    abasMercado();
 
     var panteao = document.getElementById("panteao");
     var gaveta = document.getElementById("gaveta");

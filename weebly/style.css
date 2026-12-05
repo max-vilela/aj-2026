@@ -3472,6 +3472,27 @@ html {
   margin-top: 2rem;
 }
 
+.anais--abas > .ano:not(.ano--topo):not(.ano--ativo) {
+  display: none;
+}
+
+.anais--abas > .ano::before {
+  display: none !important;
+}
+
+.anais--abas > .ano--topo .indice {
+  margin-bottom: 0.4rem;
+}
+
+.anais--abas > .ano--topo + .ano {
+  margin-top: 1.2rem;
+}
+
+.indice a[aria-current="true"] {
+  color: #f6ead0;
+  background: var(--purpura);
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
