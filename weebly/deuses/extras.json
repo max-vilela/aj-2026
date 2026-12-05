@@ -1,0 +1,372 @@
+[
+ {
+  "id": "extra-aguas-do-esquecimento",
+  "nome": "Águas do Esquecimento",
+  "preco": "100 denários",
+  "exclusivo": "Somnus",
+  "deuses": [
+   "somnus"
+  ],
+  "tipo": "Ativa",
+  "texto": "O rio Lete nasce na caverna de Somnus e corre pelo Mundo Inferior para lavar a alma dos mortos, até que sofram e caiam no esquecimento. Por isso, suas águas carregam as dores solitárias de centenas de milhares de almas. Em raros momentos, um filho de Somnus consegue canalizar parte desse sofrimento e despejá-lo na mente de um inimigo, como o eco de vozes distantes, chorosas e cheias de raiva, fraqueza e desespero. O feitiço cresce aos poucos: no começo, é apenas um incômodo no fundo da cabeça. A cada turno, as vozes engrossam e se transformam em urros indistintos e insuportáveis. O alvo perde a concentração e, se o semideus prolongar a tortura, pode até perder a razão. O efeito dura três turnos, mas pode ser interrompido antes.",
+  "reposicao": "1 vez por dia",
+  "icone": "extra-aguas-do-esquecimento.png"
+ },
+ {
+  "id": "extra-charmspeak",
+  "nome": "Charmspeak",
+  "preco": "MERECIMENTO",
+  "exclusivo": "Vênus",
+  "deuses": [
+   "venus"
+  ],
+  "tipo": "Ativa",
+  "texto": "O Amor é capaz de deixar até mesmo os deuses de joelhos — é o que Vênus diria, com aquele sorriso que já rendeu guerras e reinos inteiros. Com o passar dos anos de serviço, seus filhos se apropriam dessa herança e passam a compreender, melhor do que ninguém, a natureza por trás dos sentimentos; filhos de Vênus são empáticos, sedutores, ardilosos e persuasivos — mas a combinação de todos esses atributos gera algo maior e mais sublime: o Charmspeak.\n\nOs raros possuidores desse dom sabem exatamente como se portar para encantar alguém — não no sentido figurado, como muitos fazem sem perceber, mas sim no literal. Combinando a linguagem corporal com o tom de voz, conseguem manipular a vontade de uma terceira pessoa e fazê-la crer cegamente em sua palavra, como se cada sílaba carregasse o peso de um decreto do próprio Senado. Sua atuação, no entanto, ocorre por meio dos sentimentos, e não por controle mental direto.\n\nQuando acometida pelo encanto, a vítima tem suas emoções desalinhadas. Ao dialogar com o alvo, o filho de Vênus o impede de raciocinar com clareza e o faz acatar a ordem como se obedecer fosse a decisão mais sábia a ser tomada — um eco distante, dizem alguns veteranos da Legião, do próprio poder que Vênus certa vez usou para virar o curso de guerras sem erguer uma única arma. A força do comando depende diretamente do tom e da carga emocional presentes na voz de quem o profere, bem como de sua habilidade e experiência com o dom. Com o tempo, o efeito se dissipa, e a vítima não guarda qualquer memória do porquê agiu daquela forma ou do que lhe foi ordenado. Curiosamente, muitos filhos de Vênus nem percebem que estão utilizando esse poder: mesmo sem a intenção deliberada de imprimir força às próprias palavras, ainda assim conseguem encantar quem os ouve.\n\nPor essas razões, blindagens emocionais convencionais não são suficientes, nem representam um empecilho real para a execução desse poder. Existem, porém, fraquezas legítimas capazes de neutralizá-lo: o Charmspeak tem efeito reduzido sobre filhos de Vênus e Cupido, que reconhecem o padrão da manipulação em curso. Indivíduos de vontade forte ou intenções firmes tendem a resistir ao encanto, e quanto mais poderoso o ser afetado, maior costuma ser sua resistência natural. Certas entidades primordiais, ligadas ao caos e à imprevisibilidade — como divindades do vento e os Venti —, também se mostram praticamente imunes, por sua própria natureza escapar de qualquer tentativa de ordem ou persuasão.",
+  "reposicao": "10 turnos",
+  "icone": "extra-charmspeak-beijo.png"
+ },
+ {
+  "id": "extra-defixio",
+  "nome": "Defixio",
+  "preco": "100 denários",
+  "exclusivo": "Hécate",
+  "deuses": [
+   "hecate"
+  ],
+  "tipo": "Ativa",
+  "texto": "Em Roma, a forma mais temida de se praticar magia era através das tabuletas de maldição, conhecidas em latim como defixiones. O feitiço era escrito de trás para frente sobre finas folhas de Ouro Imperial, dobradas com rigidez e, em seguida, perfuradas por um prego de ferro — um gesto simbólico de \"pregar\" o destino da vítima ao próprio metal.\n\nHerdando essa tradição ancestral, o filho de Hécate é capaz de realizar o ritual completo para amaldiçoar um alvo à sua escolha, moldando o efeito conforme sua própria vontade. Quanto mais elaborada e específica for a maldição desejada, maior a quantidade de energia exigida do semideus para concretizá-la — podendo, em casos extremos, levar ao esgotamento completo de suas forças mágicas ou, no limite, à própria imolação. Todas as maldições devem ser aprovadas pela Organização.",
+  "reposicao": "1 vez por dia",
+  "icone": "extra-defixio.png"
+ },
+ {
+  "id": "extra-karpoi",
+  "nome": "Karpoi",
+  "preco": "50 denários",
+  "exclusivo": "Ceres",
+  "deuses": [
+   "ceres"
+  ],
+  "tipo": "Ativa",
+  "texto": "Os herdeiros de Ceres aprendem o ritual para conjurar um espírito dos grãos. A criatura possui a aparência de um bebê alado esverdeado, dentes afiados e dotação para mordidas potentes. O invocador deve oferecer um punhado de grãos como trigo ou arroz para garantir a obediência do espírito, que atua em combate transportando pequenos objetos ou atacando alvos por até quatro turnos. É permitido apenas um espírito por uso.",
+  "reposicao": "20 turnos",
+  "icone": "extra-karpoi.png"
+ },
+ {
+  "id": "extra-pirocinese",
+  "nome": "Pirocinese",
+  "preco": "MERECIMENTO",
+  "exclusivo": "Vulcano",
+  "deuses": [
+   "vulcano"
+  ],
+  "tipo": "Ativa",
+  "texto": "Entre os filhos de Vulcano, deus ferreiro cujas forjas ardem nas profundezas do Monte Capitolino desde os primórdios de Roma, a Pirocinese é considerada um dom raríssimo — manifestação direta da chama primordial que o próprio Vulcano manipula ao moldar armas e armaduras para os deuses. Os poucos semideuses que a possuem, chamados de pirocinéticos, são capazes de gerar, controlar e manipular fogo com uma naturalidade que beira o sobrenatural: excitam os átomos de um objeto com energia suficiente para incendiá-lo, e conseguem criar chamas a partir do ar, sem depender de oxigênio ou de qualquer material combustível para sustentá-las.\n\nPirocinéticos são vistos criando labaredas do nada, elevando a temperatura ao seu redor e suportando calor extremo sem sofrer qualquer dano — como se levassem consigo um fragmento da própria forja paterna. Usuários mais experientes controlam por completo o tamanho, a forma, a densidade, a temperatura e até a cor das chamas que produzem, sendo capazes de incinerar praticamente qualquer coisa que desejarem.\n\nPor sua raridade e potência, diz-se no Acampamento Júpiter que um pirocinético descontrolado é tão perigoso quanto uma legião inimiga sozinha — um lembrete vivo de que o dom de Vulcano, assim como suas forjas, pode tanto criar maravilhas quanto reduzir tudo a cinzas.",
+  "reposicao": "1 vez por combate",
+  "possuidores": [
+   "Marie Lassen"
+  ],
+  "icone": "extra-pirocinese.png"
+ },
+ {
+  "id": "extra-toque-de-midas",
+  "nome": "Toque de Midas",
+  "preco": "100 denários",
+  "exclusivo": "Fortuna",
+  "deuses": [
+   "fortuna"
+  ],
+  "tipo": "Ativa",
+  "texto": "Nomeado em referência ao Rei Midas — cuja história de sorte transformada em maldição atravessou séculos até chegar aos ouvidos dos legionários romanos —, esse poder é tido por alguns raríssimos filhos de Fortuna, a deusa cujo capricho decide se um mortal nasce afortunado ou fadado à desgraça. O dom se manifesta como um eco distorcido da própria sorte: a capacidade de transformar objetos, partes do corpo de adversários e afins em ouro puro.\n\nMembros atingidos ficam imobilizados por três turnos, enquanto objetos transformados permanecem em seu novo estado até o fim da atividade em que ocorreu a transformação. Armas e artefatos convertidos tornam-se mais maleáveis e menos letais, uma vez que as propriedades químicas do ouro comprometem seu fio e sua resistência original. Além disso, todo material transformado carrega uma espécie de maldição residual enquanto durar o efeito: pessoas próximas ficam mesmerizadas pelo item, atraídas quase contra a própria vontade, enquanto quem o toca diretamente passa a sofrer de uma maré de má sorte digna da ironia de Fortuna — afinal, a mesma deusa que concede riqueza também pode retirá-la sem aviso. Por conta dessas particularidades, nenhum objeto criado através desse poder é aceito como moeda de troca em qualquer lugar do Acampamento Júpiter.\n\nOs semideuses que recebem o Toque de Midas por vezes transformam, sem querer, pequenos animais e alimentos em ouro, revivendo os mesmos infortúnios do próprio Midas, que quase morreu de fome ao perceber que não podia mais tocar em comida sem convertê-la em metal precioso. A falta de treinamento com essa habilidade, portanto, revela-se tão perigosa para o usuário quanto para todos ao seu redor — um lembrete constante de que a sorte de Fortuna é tão generosa quanto cruel, e nunca gratuita.",
+  "reposicao": "2 vezes por combate",
+  "icone": "extra-toque-de-midas.png"
+ },
+ {
+  "id": "extra-grito-dissonante",
+  "nome": "Grito Dissonante",
+  "preco": "50 denários",
+  "exclusivo": "Apolo",
+  "deuses": [
+   "apolo"
+  ],
+  "tipo": "Ativa",
+  "texto": "Inflando os pulmões, o semideus emite um grito de altíssima frequência, um som agudo e ensurdecedor capaz de causar dor e atordoamento momentâneo em qualquer adversário num raio de quatro quadrados. Os afetados levam instintivamente as mãos aos ouvidos, ficando desorientados e incapazes de reagir com clareza durante o turno devido à vibração do impacto. Semideuses, animais e monstros com audição aguçada são particularmente sensíveis a esta habilidade, ficando atordoados por um turno extra e sofrendo dores pelo resto da atividade.",
+  "reposicao": "8 turnos",
+  "icone": "extra-grito-dissonante.png"
+ },
+ {
+  "id": "extra-eloquencia-divina",
+  "nome": "Eloquência Divina",
+  "preco": "50 denários",
+  "exclusivo": "Vênus, Cupido, Proserpina, Baco e Mercúrio",
+  "deuses": [
+   "venus",
+   "cupido",
+   "proserpina",
+   "baco",
+   "mercurio"
+  ],
+  "tipo": "Ativa",
+  "texto": "Refinando o tom da própria voz com uma cadência envolvente e cativante, o semideus projeta uma aura de simpatia e fascínio sutil sobre um alvo a até três quadrados de distância durante um turno. A entonação sedutora desarma a desconfiança inicial do interlocutor fora de combate e provoca uma breve hesitação emocional em duelo, fazendo o oponente atrasar sua reação.",
+  "reposicao": "10 turnos",
+  "icone": "extra-eloquencia-divina.png"
+ },
+ {
+  "id": "extra-speakcharm",
+  "nome": "Speakcharm",
+  "preco": "50 denários",
+  "exclusivo": "Vênus, Cupido e Proserpina",
+  "deuses": [
+   "venus",
+   "cupido",
+   "proserpina"
+  ],
+  "tipo": "Ativa",
+  "requer": "Eloquência Divina",
+  "texto": "Após dominar os fundamentos da persuasão vocal, o semideus aprende a infundir sua voz com uma sugestão mágica capaz de dobrar vontades mais fracas a até quatro quadrados de distância durante um turno inteiro. O comando hipnótico força o adversário a interromper uma investida em andamento e cumprir uma ordem simples que não envolva autoflagelação, exigindo concentração intensa do conjurador e falhando em filhos dos Três Grandes.",
+  "reposicao": "10 turnos",
+  "icone": "extra-speakcharm.png"
+ },
+ {
+  "id": "extra-veu-da-nevoa",
+  "nome": "Véu da Névoa",
+  "preco": "50 denários",
+  "exclusivo": "Hécate, Laverna, Mercúrio e Jano",
+  "deuses": [
+   "hecate",
+   "laverna",
+   "mercurio",
+   "jano"
+  ],
+  "tipo": "Ativa",
+  "texto": "Manipulando os fios invisíveis da Névoa que separa o mundo mortal do divino, o semideus distorce a percepção visual ao redor de si mesmo e de um aliado adjacente durante dois turnos. Sob o véu ilusório, suas silhuetas misturam-se às sombras e aos reflexos do ambiente, dificultando disparos à distância e fazendo inimigos desatentos confundirem sua posição exata na arena até o instante em que desferirem um ataque direto.",
+  "reposicao": "12 turnos",
+  "icone": "extra-veu-da-nevoa.png"
+ },
+ {
+  "id": "extra-aura-de-odium",
+  "nome": "Aura de Odium",
+  "preco": "50 denários",
+  "exclusivo": "Marte, Belona, Discórdia e Nêmesis",
+  "deuses": [
+   "marte",
+   "belona",
+   "discordia",
+   "nemesis"
+  ],
+  "tipo": "Ativa",
+  "texto": "Irradiando a sede de conflito e o rancor ancestral das divindades da guerra e da discórdia, o semideus provoca uma onda de irritação incontrolável em até dois adversários a até quatro quadrados de distância durante dois turnos. Tomados pela fúria cega, os alvos abandonam manobras defensivas cautelosas e avançam de forma precipitada para atacar o oponente mais próximo, deixando brechas claras em suas guardas.",
+  "reposicao": "14 turnos",
+  "icone": "extra-aura-de-odium.png"
+ },
+ {
+  "id": "extra-lamina-do-triunfo",
+  "nome": "Lâmina do Triunfo",
+  "preco": "50 denários",
+  "exclusivo": "Victória, Fortuna, Marte e Belona",
+  "deuses": [
+   "victoria",
+   "fortuna",
+   "marte",
+   "belona"
+  ],
+  "tipo": "Ativa",
+  "texto": "Ao invocar a bênção da vitória sobre sua arma, um brilho dourado intenso percorre todo o fio da lâmina e uma coroa de louros luminosa cintila brevemente acima do punho. Com esse sinal manifesto de glória, o semideus desfere um único golpe preciso contra um adversário adjacente, fazendo a força abençoada do impacto desviar escudos comuns, abrir a guarda do alvo e empurrá-lo dois quadrados para trás.",
+  "reposicao": "10 turnos",
+  "icone": "extra-lamina-do-triunfo.png"
+ },
+ {
+  "id": "extra-chama-da-forja",
+  "nome": "Chama da Forja",
+  "preco": "50 denários",
+  "exclusivo": "Vulcano",
+  "deuses": [
+   "vulcano"
+  ],
+  "tipo": "Ativa",
+  "texto": "Despertando o calor primordial do fogo celeste e subterrâneo em suas mãos, o semideus envolve sua arma e dispara uma língua intensa de chamas a até quatro quadrados de distância. O ataque queima barreiras, incendia obstáculos secos e provoca queimaduras superficiais no alvo atingido, exigindo cautela perto de materiais inflamáveis.",
+  "reposicao": "10 turnos",
+  "icone": "extra-chama-da-forja.png"
+ },
+ {
+  "id": "extra-bencao-do-guerreiro-de-roma",
+  "nome": "Benção do Guerreiro de Roma",
+  "preco": "100 denários",
+  "exclusivo": "Belona e Marte",
+  "deuses": [
+   "belona",
+   "marte"
+  ],
+  "tipo": "Ativa",
+  "texto": "Invocando o favor marcial em momentos decisivos, uma aura vermelha translúcida em forma de elmo e javali romano surge sobre a cabeça do guerreiro acompanhada pelo som metálico de escudos batendo em uníssono. Durante dois turnos, o semideus torna-se imune a ferimentos causados por armas mundanas não mágicas, ganha força física suficiente para arremessar adversários pesados com um único golpe e ignora a dor de cortes leves e médios enquanto avança sem recuar.",
+  "reposicao": "10 turnos",
+  "icone": "extra-bencao-do-guerreiro-de-roma.png"
+ },
+ {
+  "id": "extra-geocinese",
+  "nome": "Geocinese",
+  "preco": "150 denários",
+  "exclusivo": "Plutão e Ceres",
+  "deuses": [
+   "plutao",
+   "ceres"
+  ],
+  "tipo": "Ativa",
+  "texto": "Despertando o controle ancestral sobre a estrutura sólida da terra, o solo vibra suavemente sob os pés do semideus e pequenos fragmentos de pedra levitam brevemente ao seu redor. Durante três turnos, ele molda rochas, terra bruta e o terreno natural em um raio de seis quadrados ao seu redor, podendo erguer muros baixos de pedra para bloquear disparos, abrir fendas rasas para derrubar adversários em corrida e arremessar pedregulhos maciços contra alvos próximos.",
+  "reposicao": "15 turnos",
+  "icone": "extra-geocinese.png"
+ },
+ {
+  "id": "extra-semeador-dos-espartos",
+  "nome": "Semeador dos Espartos",
+  "preco": "100 denários",
+  "exclusivo": "Marte e Belona",
+  "deuses": [
+   "marte",
+   "belona"
+  ],
+  "tipo": "Ativa",
+  "texto": "Revivendo o antigo prodígio mitológico da semeadura dos dragões sagrados, o semideus crava a ponta da mão no solo enquanto faíscas carmesim e cinzentas penetram na terra. Durante três turnos, dois guerreiros forjados de terracota e osso brotam do chão a até quatro quadrados de distância, avançando com escudos redondos e lanças curtas para interceptar ataques inimigos e pressionar oponentes próximos antes de retornarem ao pó. Se uma vez desfeitos por ataques, eles se refazem.",
+  "reposicao": "15 turnos",
+  "icone": "extra-semeador-dos-espartos.png"
+ },
+ {
+  "id": "extra-passo-silencioso",
+  "nome": "Passo Silencioso",
+  "preco": "30 denários",
+  "exclusivo": "Laverna, Mercúrio e Somnus",
+  "deuses": [
+   "laverna",
+   "mercurio",
+   "somnus"
+  ],
+  "tipo": "Ativa",
+  "texto": "Uma sombra tênue envolve brevemente as botas do semideus enquanto o som de seus passos desaparece por completo. Durante dois turnos, ele desloca-se pela local sem produzir qualquer ruído no solo, na madeira e nas folhas secas, dificultando que adversários percebam sua aproximação pelos flancos sem contato visual direto.",
+  "reposicao": "6 turnos",
+  "icone": "extra-passo-silencioso.png"
+ },
+ {
+  "id": "extra-maos-de-bigorna",
+  "nome": "Mãos de Bigorna",
+  "preco": "30 denários",
+  "exclusivo": "Vulcano, Marte, Belona e Herói de Hércules",
+  "deuses": [
+   "vulcano",
+   "marte",
+   "belona",
+   "campeoes-de-hercules"
+  ],
+  "tipo": "Ativa",
+  "texto": "Faíscas alaranjadas saltam brevemente dos nós dos dedos do semideus enquanto seus antebraços enrijecem como ferro forjado. Durante dois turnos, sua empunhadura torna-se inabalável, impedindo que seja desarmado por golpes e magia, garantindo firmeza total.",
+  "reposicao": "8 turnos",
+  "icone": "extra-maos-de-bigorna.png"
+ },
+ {
+  "id": "extra-senso-de-orientacao",
+  "nome": "Senso de Orientação",
+  "preco": "40 denários",
+  "exclusivo": "Jano e Mercúrio",
+  "deuses": [
+   "jano",
+   "mercurio"
+  ],
+  "tipo": "Ativa",
+  "texto": "Durante três turnos, ele identifica imediatamente os pontos cardeais, encontra saídas ocultas em labirintos e masmorras fechadas e reconhece rastros recentes deixados no solo por criaturas e viajantes.",
+  "reposicao": "6 turnos",
+  "icone": "extra-senso-de-orientacao.png"
+ },
+ {
+  "id": "extra-cauterizacao-veloz",
+  "nome": "Cauterização Veloz",
+  "preco": "30 denários",
+  "exclusivo": "Apolo e Esculápio",
+  "deuses": [
+   "apolo",
+   "esculapio"
+  ],
+  "tipo": "Ativa",
+  "texto": "Um brilho quente e alaranjado acende na palma da mão do semideus com o cheiro leve de cinzas limpas. Ao pressionar a mão sobre um corte aberto em si mesmo e em um aliado adjacente, o calor estanca imediatamente sangramentos leves e evita perda contínua de vigor.",
+  "reposicao": "8 turnos",
+  "icone": "extra-cauterizacao-veloz.png"
+ },
+ {
+  "id": "extra-ozymandias",
+  "nome": "Ozymandias",
+  "preco": "MERECIMENTO",
+  "exclusivo": "Belona",
+  "deuses": [
+   "belona"
+  ],
+  "tipo": "Ativa",
+  "texto": "Um dos domínios mais temidos de Belona é a própria destruição: tudo está fadado a ruir, por mais grandioso que seja. Seus filhos carregam uma fração dessa força inevitável, podendo infundir objetos e estruturas com ela através de um simples toque. A partir daí, o alvo começa a se despedaçar progressivamente, até desmoronar por completo ao longo de dois turnos. Armas, elementos do cenário e até construções de grande porte, como muralhas e casas inteiras, podem ser reduzidas a pó. A habilidade não funciona diretamente em criaturas vivas, embora elas ainda possam ser atingidas colateralmente por destroços.",
+  "reposicao": "1 vez por combate",
+  "icone": "extra-ozymandias.png"
+ },
+ {
+  "id": "extra-elixir-do-sono",
+  "nome": "Elixir do Sono",
+  "preco": "80 denários",
+  "exclusivo": "Proserpina, Somnus e Hécate",
+  "deuses": [
+   "proserpina",
+   "somnus",
+   "hecate"
+  ],
+  "tipo": "Ativa",
+  "texto": "O semideus aprende a preparar uma poção sonífera com pétalas de narciso, duas gotas do rio Lete e uma pitada de pólen lunar. Seu perfume possui propriedades mágicas capazes de induzir um sono profundo por duas rodadas após uma única inalação. Existem duas maneiras de utilizar o elixir:\n\nGranada Sonífera: Arremessa um pequeno frasco a até cinco quadrados de distância, espalhando o perfume em uma área de 2x2 quadrados. Qualquer criatura que inalar a fragrância será afetada.\n\nPerfume Sonífero: É possível aplicar o elixir sobre a própria pele, mantendo sua fragrância mágica impregnada no corpo por oito turnos. Nesse período, qualquer pessoa que se aproxime e dê uma fungada no perfume será afetada. A simples proximidade ou respiração do mesmo ambiente não é suficiente para ativar o efeito.",
+  "reposicao": "1 vez por combate",
+  "icone": "extra-elixir-do-sono.png"
+ },
+ {
+  "id": "extra-elixir-do-sono-2",
+  "nome": "Elixir do Sono",
+  "preco": "60 denários",
+  "exclusivo": "Epona e Hécate",
+  "deuses": [
+   "epona",
+   "hecate"
+  ],
+  "tipo": "Ativa",
+  "texto": "O semideus prepara uma poção inspirada na lendária receita do druida gaulês Panoramix, capaz de conceder resistência física extraordinária a quem bebe-la. Durante duas rodadas, o beneficiário torna-se quase invulnerável a ataques físicos, um verdadeiro guerreiro celta, podendo suportar golpes devastadores sem perder a capacidade de lutar. Suas únicas fraquezas são poderes mágicos e psíquicos.",
+  "reposicao": "1 vez por combate",
+  "icone": "extra-elixir-do-sono-2.png"
+ },
+ {
+  "id": "extra-lamina-ebria",
+  "nome": "Lâmina Ébria",
+  "preco": "65 denários",
+  "exclusivo": "Baco",
+  "deuses": [
+   "baco"
+  ],
+  "tipo": "Ativa",
+  "texto": "Ao ingerir uma bebida alcoólica, o filho de Baco entra num estado de embriaguez sobrenatural que, paradoxalmente, lhe concede uma maestria marcial extraordinária durante três rodadas. Seus movimentos tornam-se erráticos e imprevisíveis, permitindo-lhe desferir golpes por ângulos inusitados e surpreender até os espadachins mais experientes. Seu corpo oscila como se estivesse prestes a desabar, cambaleando, contorcendo-se e interrompendo movimentos de maneira aparentemente descoordenada. Na verdade, essa dança caótica constitui uma técnica de combate perfeita, permitindo-lhe esquivar-se automaticamente de ataques físicos enquanto durar o efeito.",
+  "reposicao": "1 vez por combate",
+  "icone": "extra-lamina-ebria.png"
+ },
+ {
+  "id": "extra-profecia",
+  "nome": "Profecia",
+  "preco": "MERECIMENTO",
+  "exclusivo": "Apolo",
+  "deuses": [
+   "apolo"
+  ],
+  "tipo": "Ativa",
+  "texto": "Considerado o mais raro dos dons de Apolo — e também o mais perigoso —, concede ao semideus a capacidade de vislumbrar fragmentos do futuro, geralmente através de sonhos enigmáticos, visões espontâneas ou da interpretação de presságios e augúrios. Entretanto, o destino raramente se revela com clareza, e suas revelações podem ser tão traiçoeiras quanto esclarecedoras. Em combate, o legionário pode recorrer à própria precognição para antecipar um ataque antes mesmo que seja executado, esquivando-se de golpes aparentemente inevitáveis. Essa capacidade, contudo, não lhe permite realizar proezas fisicamente impossíveis, devendo respeitar os limites do bom senso.",
+  "reposicao": "15 turnos",
+  "icone": "extra-profecia.png"
+ },
+ {
+  "id": "extra-teletransporte-natural",
+  "nome": "Teletransporte Natural",
+  "preco": "100 denários",
+  "exclusivo": "Ceres",
+  "deuses": [
+   "ceres"
+  ],
+  "tipo": "Ativa",
+  "texto": "O semideus desenvolve a capacidade de imergir o próprio corpo em uma planta, tronco, arbusto vivo, emergindo segundos depois através de outro vegetal presente no mesmo ambiente. O deslocamento utiliza a malha de conexão da flora local, servindo como uma alternativa de mobilidade rápida através da vegetação viva.",
+  "reposicao": "2 vezes por combate",
+  "icone": "extra-teletransporte-natural.png"
+ }
+]

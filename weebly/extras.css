@@ -1,0 +1,171 @@
+/* Habilidades extras na árvore dos deuses e mini árvores (semideuses estrangeiros e legados).
+   Arquivo à parte do style.css de propósito: o style.css é usado por todas as páginas e fica em
+   cache por uma semana. Este só é carregado em panteao, mercado e legados. */
+
+/* ---- bloco "Habilidades extras" embaixo da árvore de um deus ---- */
+.arvore__extras {
+  margin: 0 0 2.5rem;
+}
+
+/* o mesmo título das colunas da árvore, mas sempre visível (no celular as colunas somem) */
+.arvore__extras-titulo {
+  position: relative;
+  margin: 0 0 1.3rem;
+  padding-bottom: 0.9rem;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: clamp(0.95rem, 1.6vw, 1.2rem);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--purpura);
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(to right, transparent, var(--ouro) 18%, var(--ouro) 82%, transparent) 1;
+}
+
+.arvore__celula--extras {
+  gap: 1.1rem 1.6rem;
+}
+
+.no--extra {
+  min-width: 9.5rem;
+  max-width: 13rem;
+}
+
+.chip--extra {
+  color: var(--purpura);
+  background: var(--ouro-claro);
+  border-color: var(--ouro);
+}
+
+/* ---- mini árvore: poucas habilidades, em fila por serviço ---- */
+.mini-arvore {
+  max-width: 34rem;
+  margin: 1.4rem auto 0.4rem;
+}
+
+.mini-arvore__titulo {
+  margin: 0 0 0.9rem;
+  text-align: center;
+  font-family: var(--fonte-titulo);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+
+.mini-arvore__trilha {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mini-arvore__servico {
+  position: relative;
+  padding: 0 0 1rem 2.2rem;
+}
+
+.mini-arvore__servico:last-child {
+  padding-bottom: 0.2rem;
+}
+
+/* losango do serviço, como nos rótulos da árvore dos deuses */
+.mini-arvore__servico::after {
+  content: "";
+  position: absolute;
+  left: 0.22rem;
+  top: 0.2rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  rotate: 45deg;
+  background: var(--ouro);
+}
+
+/* linha que liga um serviço ao seguinte */
+.mini-arvore__servico::before {
+  content: "";
+  position: absolute;
+  left: 0.5rem;
+  top: 0.95rem;
+  bottom: -0.1rem;
+  width: 2px;
+  background: var(--ouro);
+}
+
+.mini-arvore__servico:last-child::before {
+  display: none;
+}
+
+.mini-arvore__rotulo {
+  display: block;
+  margin: 0 0 0.4rem;
+  font-family: var(--fonte-titulo);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--tinta-suave);
+}
+
+.mini-arvore .faq__item {
+  margin: 0;
+}
+
+.mini-arvore .faq__resposta p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- pessoas (semideuses estrangeiros, legados especiais) dentro de um item ---- */
+.item__pessoa {
+  margin: 1.6rem 0 0;
+}
+
+.item__subtitulo {
+  margin: 0.3rem 0 0.7rem;
+  font-family: var(--fonte-titulo);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ouro);
+}
+
+/* ícone da habilidade passiva, antes do nome */
+.mini-arvore .mini-icone {
+  display: inline-block;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: -0.2rem 0.75rem -0.2rem 0;
+  vertical-align: middle;
+  border: 1px solid var(--ouro);
+  border-radius: 0.2rem;
+  background: #1c1624;
+}
+
+/* mini divisor entre itens vizinhos: linha de ouro que some nas pontas, com um losango no meio */
+.item + .item {
+  position: relative;
+  margin-top: 2.4rem;
+}
+
+.item + .item::before {
+  content: "";
+  display: block;
+  height: 0.7rem;
+  margin: -1.6rem 0 1rem;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0.5 9.5 5 5 9.5 0.5 5Z' fill='%23b0873a'/%3E%3C/svg%3E")
+      center / 0.6rem no-repeat,
+    linear-gradient(90deg, transparent, #b0873a) left center / 42% 1px no-repeat,
+    linear-gradient(90deg, #b0873a, transparent) right center / 42% 1px no-repeat;
+}
+
+/* semideuses estrangeiros e legados especiais: mais respiro entre uma pessoa e a seguinte */
+.item__pessoa + .item__pessoa {
+  margin-top: 4.2rem;
+}
+
+.item__pessoa + .item__pessoa::before {
+  margin: -2.45rem 0 1.75rem;
+}

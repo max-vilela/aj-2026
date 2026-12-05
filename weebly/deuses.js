@@ -1,6 +1,9 @@
 (function () {
   "use strict";
 
+  /* muda a cada atualização dos JSON, para o navegador não ficar com a cópia antiga em cache */
+  var VERSAO_DADOS = "20261204d";
+
   function criar(tag, classe, texto) {
     var e = document.createElement(tag);
     if (classe) e.className = classe;
@@ -37,7 +40,7 @@
     }
   }
 
-  function montar(raiz, d) {
+  function montar(raiz, d, todosExtras) {
     var baseIcones = (raiz.getAttribute("data-fonte") || "").replace(/[^/]*$/, "") + "icones/";
     var CHAVE = "aj-deus-" + d.id;
     var salvo = ler(CHAVE) || {};
@@ -266,6 +269,41 @@
     svg.setAttribute("aria-hidden", "true");
     grade.insertBefore(svg, grade.firstChild);
     arvore.appendChild(grade);
+
+    /* habilidades extras: compradas no Mercado; ligadas ao deus, mas fora da árvore por serviço */
+    var extras = (todosExtras || []).filter(function (e) {
+      return (e.deuses || []).indexOf(d.id) >= 0;
+    });
+    if (extras.length) {
+      var blocoExtras = criar("div", "arvore__extras");
+      var tituloExtras = criar("h4", "arvore__extras-titulo", "Habilidades extras");
+      tituloExtras.appendChild(criar("span", "arvore__nota", "compradas no Mercado"));
+      blocoExtras.appendChild(tituloExtras);
+      var celulaExtras = criar("div", "arvore__celula arvore__celula--extras");
+      extras.forEach(function (h) {
+        var b = criar("button", "no no--extra");
+        b.type = "button";
+        b.dataset.id = h.id;
+        if (h.icone) {
+          var moldura = criar("span", "no__icone");
+          var fig = new Image();
+          fig.src = baseIcones + h.icone;
+          fig.alt = "";
+          fig.loading = "lazy";
+          moldura.appendChild(fig);
+          b.appendChild(moldura);
+        }
+        b.appendChild(criar("span", "no__nome", h.nome));
+        b.appendChild(criar("span", "no__grau", h.preco));
+        b.addEventListener("click", function () {
+          selecionar(h.id);
+        });
+        celulaExtras.appendChild(b);
+        nos[h.id] = { dado: h, botao: b, tipo: "extras", servico: -1 };
+      });
+      blocoExtras.appendChild(celulaExtras);
+      arvore.appendChild(blocoExtras);
+    }
 
     var detalhe = criar("div", "arvore__detalhe");
     detalhe.setAttribute("aria-live", "polite");
@@ -517,7 +555,8 @@
       x.addEventListener("click", fechar);
       detalhe.appendChild(x);
       var h = n.dado;
-      var liberada = n.servico <= estado.nivel;
+      var extra = n.tipo === "extras";
+      var liberada = extra || n.servico <= estado.nivel;
       var cab = criar("div", "detalhe__cabeca");
       if (h.icone) {
         var mold = criar("span", "detalhe__icone");
@@ -529,14 +568,35 @@
       }
       cab.appendChild(nomeEmDuasLinhas(criar("h4", "detalhe__nome"), h.nome, h.grau));
       var chips = criar("div", "detalhe__chips");
-      chips.appendChild(criar("span", "chip chip--" + n.tipo, n.tipo === "passivas" ? "Passiva" : "Ativa"));
-      chips.appendChild(criar("span", "chip", d.servicos[n.servico]));
+      if (extra) {
+        chips.appendChild(criar("span", "chip chip--extra", "Extra"));
+        chips.appendChild(criar("span", "chip", h.preco));
+      } else {
+        chips.appendChild(criar("span", "chip chip--" + n.tipo, n.tipo === "passivas" ? "Passiva" : "Ativa"));
+        chips.appendChild(criar("span", "chip", d.servicos[n.servico]));
+      }
       if (h.reposicao) chips.appendChild(criar("span", "chip chip--tempo", "Reposição: " + h.reposicao));
       cab.appendChild(chips);
       detalhe.appendChild(cab);
       var corpo = criar("div", "detalhe__texto");
+      if (extra && h.requer) {
+        var req = criar("p", null, "");
+        req.appendChild(criar("strong", null, "Requer: "));
+        req.appendChild(document.createTextNode(h.requer + "."));
+        corpo.appendChild(req);
+      }
       paragrafos(corpo, h.texto);
       detalhe.appendChild(corpo);
+      if (extra && h.possuidores && h.possuidores.length) {
+        var possExtra = criar("div", "possuidores");
+        possExtra.appendChild(criar("h4", "possuidores__titulo", "Possuidores"));
+        var listaExtra = criar("ul", "possuidores__lista");
+        h.possuidores.forEach(function (nome) {
+          listaExtra.appendChild(criar("li", null, nome));
+        });
+        possExtra.appendChild(listaExtra);
+        detalhe.appendChild(possExtra);
+      }
       var rodape = criar("div", "detalhe__rodape");
       if (n.tipo === "ativas") {
         var marcada = estado.marcadas.has(h.id);
@@ -569,6 +629,13 @@
           );
         if (!liberada)
           rodape.appendChild(criar("span", "detalhe__aviso", "Libera em: " + d.servicos[n.servico]));
+      } else if (extra) {
+        rodape.appendChild(
+          criar("span", "detalhe__aviso", "Exclusiva de " + h.exclusivo + ". Comprada no Mercado."),
+        );
+        var verMercado = criar("a", "botao", "Ver no Mercado");
+        verMercado.href = "/mercado.html#habilidades-extras";
+        rodape.appendChild(verMercado);
       } else {
         rodape.appendChild(
           criar(
@@ -638,7 +705,7 @@
           n.dado.nome.replace(/\s*\[(.+?)\]/, " ($1)") +
           (n.dado.grau ? " " + n.dado.grau : "") +
           " — " +
-          d.servicos[n.servico];
+          (n.tipo === "extras" ? "extra, " + n.dado.preco : d.servicos[n.servico]);
       });
       desenharDetalhe();
       guardar(CHAVE, { nivel: estado.nivel, marcadas: Array.from(estado.marcadas), animal: estado.animal });
@@ -661,13 +728,24 @@
           "jupiter";
         raiz.setAttribute("data-fonte", raiz.getAttribute("data-base") + qual + ".json");
       }
-      fetch(raiz.getAttribute("data-fonte"))
+      var fonte = raiz.getAttribute("data-fonte");
+      var pasta = fonte.replace(/[^/]*$/, "");
+      var extrasJson = fetch(pasta + "extras.json?v=" + VERSAO_DADOS)
         .then(function (r) {
+          return r.ok ? r.json() : [];
+        })
+        .catch(function () {
+          return [];
+        });
+      Promise.all([
+        fetch(fonte + "?v=" + VERSAO_DADOS).then(function (r) {
           if (!r.ok) throw new Error("ausente");
           return r.json();
-        })
-        .then(function (d) {
-          montar(raiz, d);
+        }),
+        extrasJson,
+      ])
+        .then(function (par) {
+          montar(raiz, par[0], par[1]);
         })
         .catch(function () {
           raiz.textContent = "";

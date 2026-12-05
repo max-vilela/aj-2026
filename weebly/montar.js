@@ -110,7 +110,7 @@ body { font-size: 0.94rem; font-weight: 400; }
 .weebly-rodape { padding: 1rem 1rem 2rem; text-align: center; font-size: 0.8rem; color: var(--tinta-suave); }
 .weebly-rodape a { color: inherit; }
 `;
-gravar("weebly/style.css", cssTumblr.trimEnd() + "\n\n/* ---------- Ajustes das páginas (Panteão em imagem, gaveta do menu) ---------- */\n" + cssExtra.trim() + "\n" + cssWeebly + "\n" + ler("weebly/deuses.css") + "\n" + ler("weebly/conteudo.css") + "\n" + ler("weebly/mobile.css"));
+gravar("weebly/style.css", cssTumblr.trimEnd() + "\n\n/* ---------- Ajustes das páginas (Panteão em imagem, gaveta do menu) ---------- */\n" + cssExtra.trim() + "\n" + cssWeebly + "\n" + ler("weebly/deuses.css") + "\n" + ler("weebly/conteudo.css") + "\n" + ler("weebly/mobile.css") + "\n" + ler("weebly/extras.css"));
 
 /* ---------- scripts ---------- */
 const siteJs = `/* Scripts compartilhados do site: marca a página atual no menu, fecha janelas com Esc,
