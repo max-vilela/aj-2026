@@ -3493,6 +3493,23 @@ html {
   background: var(--purpura);
 }
 
+.ano--topo .ano__texto > p {
+  text-align: center;
+}
+
+.ano--topo .indice {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+  max-width: 26rem;
+  margin: 0.4rem auto 0;
+}
+
+.ano--topo .indice a {
+  padding: 0.55rem 0.6rem;
+  text-align: center;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;

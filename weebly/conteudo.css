@@ -637,3 +637,21 @@ html { scroll-behavior: smooth; }
   color: #f6ead0;
   background: var(--purpura);
 }
+
+/* Índice do Mercado: grade 2x2 de botões iguais, texto de abertura centralizado */
+.ano--topo .ano__texto > p {
+  text-align: center;
+}
+
+.ano--topo .indice {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+  max-width: 26rem;
+  margin: 0.4rem auto 0;
+}
+
+.ano--topo .indice a {
+  padding: 0.55rem 0.6rem;
+  text-align: center;
+}
