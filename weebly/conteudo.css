@@ -613,3 +613,8 @@ html { scroll-behavior: smooth; }
   padding: 0.55rem 0.6rem;
   text-align: center;
 }
+
+/* Legados especiais: nome do personagem centralizado, como nos semideuses estrangeiros do Mercado */
+.item__pessoa > .item__nome:not(:has(.item__icone)) {
+  text-align: center;
+}
