@@ -641,3 +641,33 @@ html { scroll-behavior: smooth; }
 .item__nome:not(.item__nome--tipo) {
   font-size: 1rem;
 }
+
+/* Ritmo vertical: escala de espaçamento única para texto e títulos (agrupamento por proximidade:
+   o espaço acima de um título é sempre maior que o espaço entre ele e o texto que ele abre) */
+:root {
+  --esp-par: 1.2em;
+  --esp-titulo-acima: 2.6rem;
+  --esp-titulo-abaixo: 1rem;
+  --esp-nome-abaixo: 0.7rem;
+}
+
+.ano__texto p {
+  margin-bottom: var(--esp-par);
+  line-height: 1.65;
+}
+
+.ano__texto p:last-child {
+  margin-bottom: 0;
+}
+
+.ano__texto .ano__subtitulo {
+  margin: var(--esp-titulo-acima) 0 var(--esp-titulo-abaixo);
+}
+
+.item__nome:not(.item__nome--tipo) {
+  margin-bottom: var(--esp-nome-abaixo);
+}
+
+.item__grau {
+  margin: 1.1rem 0 0.45rem !important;
+}

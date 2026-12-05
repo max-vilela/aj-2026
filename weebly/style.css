@@ -3493,6 +3493,34 @@ html {
   font-size: 1rem;
 }
 
+:root {
+  --esp-par: 1.2em;
+  --esp-titulo-acima: 2.6rem;
+  --esp-titulo-abaixo: 1rem;
+  --esp-nome-abaixo: 0.7rem;
+}
+
+.ano__texto p {
+  margin-bottom: var(--esp-par);
+  line-height: 1.65;
+}
+
+.ano__texto p:last-child {
+  margin-bottom: 0;
+}
+
+.ano__texto .ano__subtitulo {
+  margin: var(--esp-titulo-acima) 0 var(--esp-titulo-abaixo);
+}
+
+.item__nome:not(.item__nome--tipo) {
+  margin-bottom: var(--esp-nome-abaixo);
+}
+
+.item__grau {
+  margin: 1.1rem 0 0.45rem !important;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
