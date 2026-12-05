@@ -3473,6 +3473,13 @@ html {
   text-align: center;
 }
 
+.item__nome--tipo {
+  margin-bottom: 0.8rem;
+  text-align: center;
+  font-size: 1.3rem;
+  letter-spacing: 0.14em;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;

@@ -618,3 +618,11 @@ html { scroll-behavior: smooth; }
 .item__pessoa > .item__nome:not(:has(.item__icone)) {
   text-align: center;
 }
+
+/* Tipos de legado: título maior e centralizado */
+.item__nome--tipo {
+  margin-bottom: 0.8rem;
+  text-align: center;
+  font-size: 1.3rem;
+  letter-spacing: 0.14em;
+}
