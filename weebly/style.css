@@ -3480,14 +3480,6 @@ html {
   letter-spacing: 0.14em;
 }
 
-.item:has(> .possuidores:last-child) + .item::before {
-  margin: 0.6rem 0 1.8rem;
-}
-
-.item:has(> .possuidores:last-child) + .item.item__pessoa::before {
-  margin-top: 0.6rem;
-}
-
 .ano__texto .ano__subtitulo,
 .item__nome:not(.item__nome--tipo) {
   font-size: 1rem;
@@ -3519,6 +3511,28 @@ html {
 
 .item__grau {
   margin: 1.1rem 0 0.45rem !important;
+}
+
+.item + .item::before {
+  margin: -0.4rem 0 1.8rem;
+}
+
+.item:has(> .possuidores:last-child) + .item::before {
+  margin-top: 0;
+}
+
+.pagina__secao p {
+  margin-bottom: var(--esp-par);
+  line-height: 1.65;
+}
+
+.pagina__secao p:last-child {
+  margin-bottom: 0;
+}
+
+.ano__texto > p + .item,
+.pagina__secao > p + .item {
+  margin-top: 2.2rem;
 }
 
 html {
