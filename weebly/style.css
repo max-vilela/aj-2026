@@ -3431,6 +3431,47 @@ html {
   -webkit-hyphens: none;
 }
 
+.item--categoria {
+  margin-top: 4.4rem;
+  padding: 1.6rem 1.4rem 1.8rem;
+  border: 1px solid rgba(176, 135, 58, 0.55);
+  border-image: none;
+  border-radius: 0.3rem;
+  background: rgba(176, 135, 58, 0.06);
+  box-shadow: inset 0 3px 0 var(--ouro);
+}
+
+.item--categoria::before {
+  display: none !important;
+}
+
+.item--categoria > .item__nome {
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  text-align: center;
+  font-size: 1.2rem;
+  letter-spacing: 0.18em;
+  border-bottom: 1px solid rgba(176, 135, 58, 0.45);
+}
+
+.item--categoria > .item__nome::before {
+  content: "Categoria";
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.66rem;
+  letter-spacing: 0.3em;
+  color: var(--ouro);
+}
+
+.item--categoria > .item__nome .item__preco {
+  display: block;
+  margin: 0.4rem 0 0;
+}
+
+.item--categoria > .item__pessoa {
+  margin-top: 2rem;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -3808,6 +3849,7 @@ html {
 
 .mini-arvore__rotulo {
   display: block;
+  text-align: left;
   margin: 0 0 0.4rem;
   font-family: var(--fonte-titulo);
   font-size: 0.7rem;
