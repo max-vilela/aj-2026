@@ -635,3 +635,9 @@ html { scroll-behavior: smooth; }
 .item:has(> .possuidores:last-child) + .item.item__pessoa::before {
   margin-top: 0.6rem;
 }
+
+/* Mesmo tamanho de subtítulo em todas as páginas (o do Início: 1rem) */
+.ano__texto .ano__subtitulo,
+.item__nome:not(.item__nome--tipo) {
+  font-size: 1rem;
+}
