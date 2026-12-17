@@ -8,11 +8,11 @@
     "Nas profundezas cristalinas e nas correntes espumantes que abraçam as costas do Império, reina Salácia, a soberana das águas salgadas, da calmaria oceânica e consorte legítima de Netuno. Seu próprio nome ecoa a essência viva do sal marinho e das marés tranquilas que sucedem as grandes tormentas. Reza a tradição romana que, quando Netuno desejou desposá-la, a deusa fugiu para os abismos mais ocultos do Atlântico, escondendo-se entre as sombras do fundo do mar até que um golfinho mensageiro a encontrou e a convenceu a retornar, assumindo enfim o trono submerso como Rainha dos Mares e mãe de Tritão.",
     "Enquanto seu esposo governa os terremotos e a fúria indomável das tempestades marítimas, Salácia personifica o equilíbrio sereno, a pureza curativa das águas e a majestade silenciosa das profundezas que tudo sustentam. No Acampamento Júpiter, essa nobreza oceânica reflete-se de maneira marcante em sua prole: seus descendentes demonstram postura elegante, resistência natural contra toxinas e temperaturas abissais, além de uma afinidade instintiva com a vida marinha e com o fluxo das águas. Nas missões e batalhas da Legião, os filhos de Salácia atuam com serenidade implacável, moldando correntes líquidas para proteger os companheiros, dissipando perturbações violentas ao seu redor e impondo o respeito real dos oceanos sobre qualquer criatura que ouse desafiá-los."
   ],
-  "destaque": null,
   "possuidores": [
     "Anjali Desai",
     "Idrissa Sankara"
   ],
+  "destaque": null,
   "servicos": [
     "Probatio",
     "Primeiro serviço",
@@ -77,13 +77,13 @@
         "icone": "salacia-eco-submerso-a.webp"
       },
       {
-        "nome": "Visão das Águas",
-        "texto": "Ao concentrar sua vontade sobre uma superfície de água parada, como uma poça, bacia e pequeno recipiente derramado, o semideus abre uma janela de percepção até outro ponto conectado pela mesma rede líquida, alcançando rios adiante, poços distantes e tubulações de uma construção. As imagens surgem tremulantes como reflexos sobre ondas em movimento, revelando a presença de aliados e o deslocamento de inimigos fora de alcance visual durante dois turnos.",
-        "reposicao": "4 turnos",
+        "nome": "Jardim Coralino",
+        "texto": "Recorrendo aos poderes de Salácia, o semideus provoca o crescimento sobrenatural de corais rígidos sobre qualquer superfície que toque. As formações se alastram rapidamente, criando crostas calcárias capazes de imobilizar um dos membros de um inimigo, como um braço ou uma perna, durante duas rodadas. Alternativamente, pode revestir pequenas partes do próprio corpo com uma espessa camada de corais, conferindo-lhes resistência extraordinária contra golpes físicos por três turnos ou até que a proteção seja destruída.",
+        "reposicao": "10 turnos",
         "grau": "",
-        "id": "visao-das-aguas-a",
+        "id": "jardim-coralino-a",
         "servico": 1,
-        "icone": "salacia-visao-das-aguas-a.webp"
+        "icone": "salacia-jardim-coralino-a.webp"
       }
     ],
     [

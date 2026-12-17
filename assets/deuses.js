@@ -2,7 +2,7 @@
   "use strict";
 
   /* muda a cada atualização dos JSON, para o navegador não ficar com a cópia antiga em cache */
-  var VERSAO_DADOS = "20261204d";
+  var VERSAO_DADOS = "20261206a";
 
   function criar(tag, classe, texto) {
     var e = document.createElement(tag);
@@ -630,7 +630,9 @@
         if (!liberada)
           rodape.appendChild(criar("span", "detalhe__aviso", "Libera em: " + d.servicos[n.servico]));
       } else if (extra) {
-        rodape.appendChild(criar("span", "detalhe__aviso", "Exclusiva de " + h.exclusivo + ". Comprada no Mercado."));
+        rodape.appendChild(
+          criar("span", "detalhe__aviso", "Exclusiva de " + h.exclusivo + ". Comprada no Mercado."),
+        );
         var verMercado = criar("a", "botao", "Ver no Mercado");
         verMercado.href = "/mercado.html#habilidades-extras";
         rodape.appendChild(verMercado);
