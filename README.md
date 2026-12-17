@@ -1,11 +1,47 @@
 # Acampamento Júpiter — Guia Oficial do RPG
 
-Site estático (HTML, CSS e JavaScript puros — sem frameworks) que serve como enciclopédia
-visual e guia oficial do RPG de Habbo **Acampamento Júpiter**, inspirado no universo romano
-de Rick Riordan.
+Enciclopédia visual e guia oficial do RPG de Habbo **Acampamento Júpiter**, inspirado no
+universo romano de Rick Riordan.
 
-O site é dividido em páginas curtas e independentes, cada uma com um único bloco de conteúdo,
-com cabeçalho e menus laterais fixos que não rolam com a página.
+🌐 **Site no ar:** [acampamentojupiter.com.br](https://acampamentojupiter.com.br) (A Renascença)
+
+> **Qual versão é a oficial?** O site publicado na Hostinger é a referência (produção).
+> Esta branch (`main`) guarda a **versão anterior** do site, em HTML/CSS/JS puros, e está
+> defasada em relação ao que está no ar. O código de produção está na branch
+> [`hostinger-prd`](../../tree/hostinger-prd), um retrato do `public_html` atualizado em 17/12/2026.
+
+## Prints do site no ar
+
+Capturas do site publicado (1440×900), na pasta [`prints/`](prints):
+
+| | | |
+|---|---|---|
+| ![Início](prints/01-inicio.png) | ![Trama](prints/02-trama.png) | ![Ambientação](prints/03-ambientacao.png) |
+| **Início** | **Trama** | **Ambientação** |
+| ![Cronologia](prints/04-cronologia.png) | ![Guias](prints/05-guias.png) | ![Legados](prints/06-legados.png) |
+| **Cronologia** | **Guias** | **Legados** |
+| ![Coortes](prints/07-coortes.png) | ![Senado](prints/08-senado.png) | ![Panteão](prints/09-panteao.png) |
+| **Coortes** | **Senado** | **Panteão** |
+| ![Seres](prints/10-seres.png) | ![Bestiário](prints/11-bestiario.png) | ![Arsenal](prints/12-arsenal.png) |
+| **Seres** | **Bestiário** | **Arsenal** |
+| ![Mercado](prints/13-mercado.png) | | |
+| **Mercado** | | |
+
+## Branches
+
+| Branch | Conteúdo |
+|---|---|
+| `main` | Versão anterior do site (descrita abaixo), mais os prints |
+| `hostinger-prd` | Retrato do site em produção (Hostinger); não rodar o gerador `weebly/` contra ele |
+| `feat/tema-tumblr-atual` | Tema do Tumblr e gerador usado antes do lançamento na Hostinger |
+
+---
+
+# Versão anterior (esta branch)
+
+Site estático (HTML, CSS e JavaScript puros — sem frameworks). Dividido em páginas curtas e
+independentes, cada uma com um único bloco de conteúdo, com cabeçalho e menus laterais fixos
+que não rolam com a página.
 
 ## Páginas
 
