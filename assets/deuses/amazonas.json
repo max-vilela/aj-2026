@@ -1,0 +1,134 @@
+{
+  "id": "amazonas",
+  "nome": "Amazonas",
+  "estandarte": "/assets/estandartes/entidade_amazonas.webp",
+  "titulo": "",
+  "introducao": [
+    "Soberana suprema e personificação da essência feminina no panteão de Roma, Juno ascendeu ao trono divino ao unir-se a seu irmão Júpiter. Imbuída de uma autoridade solene e enxergando na mulher a verdadeira fonte de poder, estende seu manto protetor sobre as guerreiras que clamam por sua benção. Em sua representação mais imponente, ostenta trajes em tons azuis, vestindo uma pele de cabra sobre os ombros enquanto segura um cetro rematado pela flor de lótus. Contudo, perante os olhos mortais, manifesta-se sob a alcunha de uma anciã itinerante, ostentando vestes desgastadas, calçados desajustados e traços fisionômicos rústicos.",
+    "Perfeitamente consagrada à sua união celestial, a Soberana preferiu estruturar um corpo exclusivo de combatentes, designadas formalmente como Beatas, historicamente aclamadas como Amazonas. Através dos séculos, estas guerreiras ergueram a Amazon.com como um empreendimento operacional duplo. Para a sociedade profana, atua como uma potência mercantil global, dispondo de centros logísticos e distribuição continental. Para a comunidade semidivina, resguarda um complexo bélico formidável, ostentando rotinas táticas intensas, erradicação de criaturas nefastas e uma doutrina severa, devidamente custeada por seus dividendos corporativos.",
+    "A admissão na ordem exige que a noviça demonstre coragem inquestionável, firmando um juramento sagrado de lealdade à deusa e ao séquito. Ao prestar a promessa, é contemplada com abrigo, irmandade de armas e a salvaguarda de uma das tropas mais temidas das terras imortais. Aquelas que violam o voto sagrado ou optam pela deserção sujeitam-se a represálias implacáveis. As seguidoras não pactuam favores levianos, mantendo postura desconfiada perante semideuses externos, especialmente os que demandam auxílio sem oferecer contrapartidas equivalentes.",
+    "Diante dos acampamentos legionários, sustentam uma postura neutra e pragmática: embora compartilhem a veneração aos deuses romanos, o fervor disciplinar e o zelo pelas práticas bélicas, preservam sua soberania e transformam qualquer pacto em uma tratativa rigorosa. No contexto do combatente, uma legionária do séquito pode despontar como trunfo valioso ou como uma adversária incansável, dependendo essencialmente da postura adotada durante a aproximação inicial."
+  ],
+  "destaque": {
+    "titulo": "Arsenal",
+    "texto": "Armamento: Herdeiras de uma tradição que fez de Sarmácia o berço da guerra, as guerreiras de Juno carregam machados de lâmina dupla (labrys), lanças, espadas curtas, arcos e escudos em forma de meia-lua (pelta), todos moldados para o combate ágil e brutal que as consagrou. Cada peça é forjada sob medida e entregue à Amazona, tornando-se extensão do seu corpo e símbolo de sua devoção à Rainha. Sendo assim, a lâmina de uma Beata raramente perde o fio, e a guerreira que perde sua arma carrega consigo a vergonha de ter falhado com o juramento.\n\nMontaria: Nos raros momentos em que não estavam caçando ou envolvidas com os ensinamentos de sobrevivência, as Amazonas patrulhavam a ilha de Sarmácia em companhia de suas montarias. Para que a proteção do território fosse absoluta, foi necessário desenvolver uma relação única e duradoura com os animais, até que guerreira e cavalo passassem a agir como um só corpo. Dessa convivência nasceu o Cavalo Sarmático Abençoado, criado nas planícies e florestas da ilha e tocado pela bênção de Juno desde o nascimento. Embora continue sendo um animal mortal, é mais veloz, resistente e corajoso que qualquer cavalo comum: seu fôlego parece inesgotável, seus músculos suportam longas marchas e cargas pesadas, e nem o rugido de monstros nem o fragor da batalha o fazem recuar. Cada Amazona recebe o seu ao começo da provação, e a ligação entre as duas é tamanha que o animal reconhece o humor da cavaleira e responde ao menor toque, sem precisar de palavras ou rédeas. Perdê-lo em combate é uma das maiores dores que uma Beata pode carregar."
+  },
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço",
+    "Rainha das Amazonas"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Orgulho de Pentesileia",
+        "texto": "Sua experiência na guerra é formidável, e qualquer romano reconhece isso. Utilizando réplicas do cinto da rainha antecessora Hipólita, é beneficiada com uma desenvoltura excepcional em batalhas, exemplificando a facilidade no desenvolvimento do combate. Tão logo, ataques surpresas, golpes pelas costas e flechas enviadas entre matagais conseguem ser presenciados e evitados, sem que a amazona precise se preocupar.",
+        "grau": "",
+        "id": "orgulho-de-pentesileia-p",
+        "servico": 0,
+        "icone": "amazonas-orgulho-de-pentesileia-p.webp"
+      },
+      {
+        "nome": "Galope de Guerra",
+        "texto": "A Amazona não só ganha acesso a uma montaria, como torna-se especialmente habilidosa em combater inimigos enquanto montada. É capaz de cavalgar sem segurar as rédeas, dona de um grande equilíbrio e de uma sincronia ímpar com o animal. Por conta disso, pode usar uma arma e um escudo, armas de duas mãos ou mesmo disparar flechas sobre o dorso de seu equino, além de mostrar-se habilidosa o suficiente para realizar manobras difíceis e arriscadas sem cair. Uma vez por combate, o animal pode desviar de dois ataques seguidos.",
+        "grau": "",
+        "id": "galope-de-guerra-p",
+        "servico": 0,
+        "icone": "amazonas-ardor-da-cavalaria-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Forja de Sarmácia",
+        "texto": "Desde a infância, as guerrilheiras da ilha de Sarmácia costumavam ser submetidas a treinamentos que fariam qualquer legionário desistir. Marchas sob sol escaldante, escaladas de penhascos e duelos até a exaustão moldaram corpos que superam os limites comuns dos semideuses. Na contemporaneidade, a tradição continua em métodos distintos; através da execução de missões, treinamento extensivo e a prolongação da benção de Juno sobre a portadora,  passa a carregar uma força muscular acima do comum, tornando-se uma ameaça para semideuses de menor estirpe. A Amazona ganha uma resistência igualmente formidável, suportando longos períodos de combate sem demonstrar cansaço e mantendo a precisão dos golpes mesmo com ferimentos médios.",
+        "grau": "",
+        "id": "forja-de-sarmacia-p",
+        "servico": 1,
+        "icone": "amazonas-forja-de-sarmacia-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Voz de Comando",
+        "texto": "Abençoada por Juno, a guerreira é dona de uma presença que denota magnificência e chama a atenção por onde ela passa. Suas palavras sempre serão levadas em conta, obrigando até mesmo os filhos do Senhor do Olimpo a escutá-la, de modo que se é sempre cotada para posições de liderança. A aura se torna ainda mais efetiva sobre indivíduos do sexo masculino, os quais são, em sua maioria, menosprezados pelas Amazonas, que são vistas por homens sempre como seres superiores e fazem-nos sentir inseguros e intimidados quando na sua presença. Com indivíduos do sexo feminino, o efeito é reverso: caso aliadas da Amazona, enxergam-na como um exemplo a ser seguido, ganhando mais confiança e determinação.",
+        "grau": "",
+        "id": "voz-de-comando-p",
+        "servico": 2,
+        "icone": "amazonas-voz-de-comando-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Percepção Telúrica",
+        "texto": "Extraordinárias guerrilheiras da natureza, as amazonas são responsáveis por difundir e realizar a manutenção dos conhecimentos milenares dos povos da Antiguidade mundana. Dentre tais maestrias, encontraram alguma forma de se guiarem certeiramente, através da percepção, quando em contato direto com o âmbito natural, isto é, a natureza. Sendo assim, as legionárias do séquito são capazes de guiar-se pela posição solar ou mesmo a partir de uma rápida análise do ambiente em sua volta (nunca se perdendo). Além disso, possuem grande proficiência em técnicas de sobrevivências em situações extremas, conseguindo criar fogueiras a partir de pedregulhos e galhos secos, encontrar e montar um abrigo paliativo, reconhecer plantas comestíveis/venenosas/medicinais ou até realizar amarrações e nós indestrutíveis com simples cipós.",
+        "grau": "",
+        "id": "percepcao-telurica-p",
+        "servico": 3,
+        "icone": "amazonas-percepcao-telurica-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Soberana Beligerante",
+        "texto": "Como Hipólita costumava fazer, a Amazona sabe que um grito de guerra bem lançado pode decidir uma batalha antes mesmo do primeiro golpe. Seu rugido ecoa pelo campo e impõe a presença da guerreira, abalando a coragem dos oponentes mais fracos e fazendo combatentes de menor experiência hesitarem ou recuarem. Quando o oponente está próximo da guerreira, o efeito se intensifica e pode deixá-lo desorientado por um instante, o suficiente para que perca o ritmo do combate pelos dois turnos seguintes.",
+        "grau": "",
+        "id": "soberana-beligerante-p",
+        "servico": 4,
+        "icone": "amazonas-soberana-beligerante-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Castidade Marcial",
+        "texto": "Comporta na mente uma restrição inabalável, bloqueando a intercessão de ataques direcionados ao sentimentalismo romântico, fortificada graças a crença de que homens servem somente para a reprodução de suas espécies e nada além. Angariando a blindagem psíquica, absorvem vantagens acima dos demais, afrontando semideuses influentes sem o maior problema, reabilitando a mente para devolver o comando que foi seduzida a reproduzir em um segundo alvo, em que esse sim irá ser afetado — salvo os devidos casos de defesa mental.",
+        "grau": "",
+        "id": "castidade-marcial-p",
+        "servico": 5,
+        "icone": "amazonas-castidade-marcial-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Cinturão de Hipólita",
+        "texto": "O cinturão mágico de Hipólita, a rainha amazona mais famosa, simboliza a superioridade feminina, o poder, a beleza e a força das guerreiras. A cinta aguça os sentidos da portadora, que passa a rastrear presas, enxergar no escuro e perceber a presença de outras pessoas em uma área de 10x10. Ela também nunca é pega de surpresa e nota ataques que vêm até pelas costas. Os reflexos ficam mais rápidos, e a força e a resistência se igualam às dos filhos de Belona, o que a transforma em uma verdadeira máquina de guerra. Enquanto usa o cinturão, a beleza e a imponência da rainha também crescem, e sua influência fica ainda maior sobre os homens, que a respeitam independentemente da posição ou nível de poder.",
+        "grau": "",
+        "id": "cinturao-de-hipolita-p",
+        "servico": 6,
+        "icone": "amazonas-cinta-da-soberana-p.webp"
+      }
+    ]
+  ],
+  "ativas": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      {
+        "nome": "Vontade da Rainha",
+        "texto": "A superioridade da rainha das Amazonas é tamanha que ela consegue escravizar homens e fazê-los cumprir seus desejos. O poder age como uma espécie de hipnose: quando a rainha se concentra em um alvo e dá uma ordem, ele é obrigado a obedecer, desde que o comando não ponha a vida dele diretamente em risco, como ordenar que se mate. Quanto mais complexa a ordem, mais energia a rainha gasta e mais concentração precisa manter para que o alvo não se liberte. Ordens simples exigem pouca concentração, e a vítima só se livra da influência depois de cumprir o que lhe foi mandado. O poder funciona contra humanos, monstros e seres divinos.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "vontade-da-rainha-a",
+        "servico": 6,
+        "icone": "amazonas-vontade-da-rainha-a.webp"
+      }
+    ]
+  ],
+  "curtos": [
+    "Probatio",
+    "1º",
+    "2º",
+    "3º",
+    "4º",
+    "5º",
+    "Rainha"
+  ],
+  "notaAtivas": ""
+}

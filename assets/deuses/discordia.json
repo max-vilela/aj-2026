@@ -1,0 +1,154 @@
+{
+  "id": "discordia",
+  "nome": "Discórdia",
+  "estandarte": "/assets/img/J6ZtZDK.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Para os romanos, Discórdia, a personificação implacável da contenda, da intriga e da desordem que fragmenta impérios e corações. Gerada sozinha por Nox, a Noite primordial, carrega em sua essência antiga o propósito instintivo de semear o caos onde quer que reine a paz e a harmonia. Rejeitada pelos olímpicos por sua natureza perturbadora e por fugir aos padrões tradicionais de beleza do panteão, vagou pelas sombras do mundo até encontrar morada na Via Láctea, onde uniu-se a Éter e deu origem às grandes desgraças da existência humana, como a Dor, o Medo, a Fome e a Ruína. Sua intervenção mais célebre na história mortal ocorreu quando, excluída de um banquete divino, lançou uma maçã dourada dedicada à mais bela entre as deusas, acendendo a vaidade que desencadeou a sangrenta Guerra de Troia.",
+    "Sob a pele esbranquiçada e os longos cabelos em tom de vinho intenso, oculta uma personalidade astuta, travessa e cruelmente paciente, vestindo apenas uma túnica simples e sandálias largas de couro que disfarçam o poder corrosivo de sua presença. Discórdia não busca tronos nem adoração em templos, pois alimenta-se diretamente da fúria, das discussões, das traições e dos mal-entendidos que provoca entre os lados opostos. Essa mesma centelha indomável e caótica pulsa nas veias de sua prole no Acampamento Júpiter, onde seus descendentes destacam-se pela imprevisibilidade marcial, pela língua afiada capaz de plantar dúvidas até nas mentes mais disciplinadas e por uma resistência mental obstinada. Na linha de frente da Legião, os filhos de Discórdia atuam como agentes da desordem, quebrando a coesão das formações inimigas e intensificando cada tormento que atinge seus adversários até que a própria discórdia consuma os rivais por dentro."
+  ],
+  "destaque": null,
+  "possuidores": [
+    "Levi Hasegawa",
+    "Lygia Bourriaud",
+    "Pristine McCoy",
+    "Ravi Monteiro"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Língua de Serpente",
+        "texto": "A palavra de um descendente de Discórdia possui uma fluidez venenosa feita para semear dúvida e desconfiança entre os outros. Durante diálogos e interações sociais, suas mentiras deliberadas soam absurdamente plausíveis para quem ouve, embaralhando levemente a percepção imediata dos ouvintes para provocar mal-entendidos e desentendimentos rápidos. A distorção dissipa-se após algumas horas e devolve a clareza aos envolvidos, deixando de funcionar contra registros escritos, pessoas que já presenciaram a verdade e filhos de divindades ligadas à justiça, ao roubo ou à trapaça.",
+        "grau": "",
+        "id": "lingua-de-serpente-p",
+        "servico": 0,
+        "icone": "discordia-lingua-de-serpente-p.webp"
+      },
+      {
+        "nome": "Faca na Manga",
+        "texto": "Seus movimentos fogem completamente ao padrão marcial disciplinado da Legião, permitindo que ele dissimule o ritmo de seus ataques e execute investidas pelas costas ou pontos cegos sem deixar qualquer rastro perceptível. Nenhum sentido aguçado, intuição e habilidade de detecção consegue antecipar o golpe antes que ele caia sobre o alvo. Por exigir uma quebra súbita da própria postura e concentração absoluta para apagar o movimento, essa manobra o impede de utilizar poderes ativos durante os dois turnos seguintes.",
+        "grau": "",
+        "id": "faca-na-manga-p",
+        "servico": 0,
+        "icone": "discordia-faca-na-manga-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Cada Um Por Si",
+        "texto": "A discórdia ronda o semideus como um cão faminto. Aliados e inimigos próximos tornam-se relutantes em cooperar, priorizando sua própria sobrevivência ou glória. Aqueles que insistirem em ajudar uns aos outros encontram esforço redobrado para coordenar ações simples, enquanto o filho de Discórdia permanece imune a essa hesitação.",
+        "grau": "",
+        "id": "cada-um-por-si-p",
+        "servico": 1,
+        "icone": "discordia-cada-um-por-si-p.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Cabeça Dura",
+        "texto": "A mente caótica e indomável do legionário recusa-se a dobrar diante de comandos externos. Ele torna-se imune a ordens hipnóticas, encantamentos de sedução e tentativas de controle mental que busquem forçá-lo a agir contra sua própria vontade. Em contrapartida, como seu raciocínio já opera em constante desordem, substâncias tóxicas e impactos físicos que causam tontura, atordoamento e confusão sensorial afetam seus sentidos com facilidade dobrada e duram um turno adicional.",
+        "grau": "",
+        "id": "cabeca-dura-p",
+        "servico": 2,
+        "icone": "discordia-cabeca-dura-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Mãe dos Maus",
+        "texto": "Como descendente direto da deusa que gerou a dor, o medo e a ruína, o semideus atua como um catalisador vivo para qualquer tormento em um perímetro de quatro quadrados ao seu redor. Sempre que um adversário dentro desse alcance é atingido por um efeito negativo vindo de aliados ou do próprio cenário, a aura opressora do filho de Discórdia agrava imediatamente a condição em curso. Venenos comuns passam a agir mais rápido e provocam espasmos musculares súbitos, crises de medo paralisam os passos do alvo por um turno adicional, estados de confusão mental estendem-se por mais um turno e maldições debilitantes aceleram a exaustão física, sem exigir nenhum esforço ativo do semideus para alimentar o sofrimento.\n\n________________",
+        "grau": "",
+        "id": "mae-dos-maus-p",
+        "servico": 4,
+        "icone": "discordia-mae-dos-maus-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Aqui, Seu Fraco!",
+        "texto": "Canalizando o temperamento provocador e incendiário de Discórdia, o semideus desafia abertamente um adversário a até cinco quadrados de distância, lançando uma provocação que torna sua presença irresistivelmente irritante durante dois turnos. Tomado por uma fúria cega contra o provocador, o alvo abandona seu foco atual para investir imediatamente contra o filho de Discórdia, ignorando ordens de aliados e regras de engajamento enquanto durar o efeito. A provocação não controla os movimentos nem os golpes, apenas garante que o descendente de Discórdia se torne sua prioridade exclusiva de ataque até o término dos dois turnos        .",
+        "reposicao": "4 turnos",
+        "grau": "",
+        "id": "aqui-seu-fraco-a",
+        "servico": 1,
+        "icone": "discordia-aqui-seu-fraco-a.webp"
+      },
+      {
+        "nome": "Presente da Mamãe",
+        "texto": "O semideus materializa uma maçã dourada em suas mãos, fruto da discórdia primordial. Ela pulsa com atração hostil por um turno antes de explodir em uma onda de ciúme e ódio, afetando todos em dois quadrados de distância. Aqueles atingidos são forçados a atacar quem quer que esteja mais próximo, seja aliado ou inimigo, permanecendo sob o efeito por dois turnos. O conjurador não é poupado se estiver no alcance da explosão, pois Discórdia não distingue amigo de adversário quando semeia o caos.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "presente-da-mamae-a",
+        "servico": 1,
+        "icone": "discordia-presente-da-mamae-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Dois Rostos",
+        "texto": "O semideus fixa os olhos em um adversário e, por um instante, vira-lhe a essência do avesso. Por três turnos, a natureza divina do alvo é invertida: o que era força torna-se fraqueza, o que era precisão torna-se torpeza, o que era domínio torna-se incapacidade. Filhos de Marte hesitam diante do combate, filhos de Apolo erram flechas que antes acertavam, filhos de Mercúrio tropeçam em próprias pegadas. O efeito é imprevisível e ocasionalmente colateral: herdeiros de Fortuna passam a perder a sorte e os filhos de Somnus ficam hiperativos. O semideus deve manter contato visual no momento da ativação; piscar, desviar o olhar ou ser cegado interrompe o poder antes que ele tome efeito.",
+        "reposicao": "13 turnos",
+        "grau": "",
+        "id": "dois-rostos-a",
+        "servico": 2,
+        "icone": "discordia-dois-rostos-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Palavra de Caos",
+        "texto": "Todo acordo firmado carrega o peso da discórdia primordial: as regras vinculam todos os envolvidos, e quem quebrar o juramento é imediatamente açoitado por uma praga definida por aqueles que permaneceram fiéis. O pacto não pode ser forçado, apenas proposto. A maldição do quebrante não mata, mas persegue conforme a gravidade da traição.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "palavra-de-caos-a",
+        "servico": 3,
+        "icone": "discordia-palavra-de-caos-a.webp"
+      },
+      {
+        "nome": "Cá e Acolá",
+        "texto": "O filho de Discórdia materializa uma sósia a partir da própria sombra que é palpável. A sombra imita seus movimentos e confundem os sentidos dos adversários, que não conseguem distinguir qual é o semideus real. A qualquer momento, dentro de dois turnos, o conjurador pode fazer a sombra explodir em magia caótica, causando dano aos adversários em um quadrado. Se atingirem a sombra antes da explosão, ela se dissipa.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "ca-e-acola-a",
+        "servico": 3,
+        "icone": "discordia-ca-e-acola-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Inquilino",
+        "texto": "O semideus cospe pela boca um eidolon, fragmento dos primogênitos de Discórdia. A entidade não assume forma própria, mas invade o corpo de um adversário em contato visual, tomando-o por dois turnos. Durante a possessão, o hospedeiro perde o controle de suas ações e passa a atacar aliados e inimigos indiscriminadamente, enquanto o eidolon se diverte com o caos. O semideus não controla o eidolon, apenas o direciona para um corpo e assiste. Por conta da natureza dos filhos de Vênus, eles são imunes à possessão. Se utilizarem controle mental no eidolon, ele também se desfaz.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "inquilino-a",
+        "servico": 4,
+        "icone": "discordia-inquilino-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Maçã da Discórdia",
+        "texto": "O semideus lança uma maça no ar e o caos primordial responde. Um efeito aleatório se manifesta no local, escolhido pela figura de comando: pode ser uma briga generalizada entre todos presentes, a aparição repentina de criaturas e uma inversão das cores e formas visíveis, como também algo ainda mais absurdo. O filho de Discórdia lança a maçã, mas não controla o resultado, portanto, deve lançar o dado e, respectivamente, de acordo com os efeitos enumerados, teremos o que realmente acontecerá.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "maca-da-discordia-a",
+        "servico": 5,
+        "icone": "discordia-maca-da-discordia-a.webp"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "venus",
+  "nome": "Vênus",
+  "estandarte": "/assets/img/A3sBpYI.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Vênus é uma das divindades mais importantes do panteão romano, associada ao amor, à beleza, à fertilidade e à prosperidade. Contudo, sua influência não se limita aos assuntos do coração: no campo militar, é venerada desde os tempos antigos como Venus Victrix, a portadora da vitória. Sob este epíteto, ela recebeu a devoção de importantes generais romanos, como Sula, Pompeu e Júlio César. O último, que por sinal era seu descendente através da linhagem de Enéas, dedicou à deusa o templo de Venus Genetrix, no Fórum de César, reforçando sua posição como protetora do povo romano.",
+    "Os descendentes de Vênus costumam se destacar na sociedade romana, e não apenas por sua beleza. Dotados de grande talento, malícia política e um perfeccionismo quase obsessivo, frequentemente conquistam a atenção de seus superiores, recebem excelentes cartas de recomendação e sobem com relativa facilidade na hierarquia do Acampamento Júpiter. O prestígio de sua linhagem, porém, também alimenta traços menos admiráveis: muitos são vaidosos, orgulhosos e extremamente competitivos. Alguns chegam a recorrer a sortilégios proibidos para constranger ou humilhar rivais, convencidos de que qualquer meio é justificável para preservar sua posição."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Corpo de Mármore",
+        "texto": "A beleza divina da deusa do amor se manifesta em seus filhos nos mínimos detalhes: estão sempre impecáveis, livres de sujeira ou qualquer sinal de desleixo. Seus corpos possuem proporções harmoniosas e porte atlético, como se tivessem sido esculpidos por um artista. A voz é naturalmente agradável, assim como seu perfume, e sua presença desperta atração e simpatia, facilitando pedidos de favores, tentativas de persuasão e até mesmo suas pequenas tramoias. Em combate, sua aura cativante faz com que adversários não os escolham como alvos prioritários durante as duas primeiras rodadas do confronto.",
+        "grau": "",
+        "id": "corpo-de-marmore-p",
+        "servico": 0,
+        "icone": "venus-corpo-de-marmore-p.webp"
+      },
+      {
+        "nome": "Língua do Amor",
+        "texto": "Herdeiros de Vênus possuem uma sensibilidade excepcional às emoções e intenções alheias, sejam humanas, animais ou bestiais. Mesmo sem compreender determinado idioma, conseguem interpretar sentimentos, gestos e entonações, deduzindo o sentido geral de uma conversa. Além disso, todos são naturalmente fluentes em francês, a língua do amor.",
+        "grau": "",
+        "id": "lingua-do-amor-p",
+        "servico": 0,
+        "icone": "venus-lingua-do-amor-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Venus Victrix",
+        "texto": "Ao contrário do que sugere sua natureza sedutora, os filhos de Vênus estão longe de ser indefesos. Sua mãe também é cultuada como provedora da vitória e da glória militar, sendo venerada pela mais alta casta guerreira romana. Por isso, possuem domínio excepcional de adagas e espadas curtas, como o púgio e o gládio, além de corpos flexíveis e coordenação extraordinária, capazes de executar acrobacias com a precisão de um ginasta olímpico. Uma vez por combate, podem realizar duas esquivas consecutivas.",
+        "grau": "",
+        "id": "venus-victrix-p",
+        "servico": 2,
+        "icone": "venus-venus-victrix-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Venus Cloacina",
+        "texto": "Os filhos de Vênus também herdam o aspecto purificador da mãe, outrora cultuada em Roma como protetora da pureza e da higiene. São imunes a doenças, pragas e maldições que comprometam diretamente sua aparência ou vaidade. Venenos têm seus efeitos reduzidos pela metade, tanto em duração quanto em intensidade. Além disso, podem transferir uma pequena parcela de seu poder purificador a terceiros através do toque, removendo da superfície da pele resíduos de venenos, agentes contaminantes e outras substâncias potencialmente nocivas. O efeito, porém, não alcança toxinas já absorvidas pelo organismo nem doenças ou condições internas.\n\n________________",
+        "grau": "",
+        "id": "venus-cloacina-p",
+        "servico": 4,
+        "icone": "venus-venus-cloacina-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Olhos Só Pra Mim!",
+        "texto": "Com um simples aceno, o semideus emprega todo o seu charme performático para capturar a atenção de alguém a até 4 quadrados de distância. A vítima permanece hipnotizada por sua presença durante duas rodadas, completamente absorta em seja lá o que a beldade queira lhe dizer. O encanto se desfaz imediatamente caso ela seja atacada ou escute algum som estridente. Entretanto, se alguém hostilizar o filho de Vênus antes da habilidade acabar, a vítima ficará enfurecida e lutará em defesa de sua paixonite por dois turnos. A partir do Terceiro Serviço, é possível encantar três indivíduos simultaneamente.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "olhos-so-pra-mim-a",
+        "servico": 1,
+        "icone": "venus-olhos-so-pra-mim-a.webp"
+      },
+      {
+        "nome": "Arautos Venusianos",
+        "texto": "Chama uma pomba branca e estabelece comunicação com ela, podendo transmitir ordens simples, como entregar mensagens ou espionar alguém. Na presença de gansos, também pode recorrer a eles para que cumpram tarefas semelhantes ou até ataquem alguém. Já os ambientes marítimos oferecem uma possibilidade ainda mais inusitada: convocar um golfinho para ser usado livremente como montaria aquática.",
+        "reposicao": "15 turnos",
+        "grau": "",
+        "id": "arautos-venusianos-a",
+        "servico": 1,
+        "icone": "venus-arautos-venusianos-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Amor À Primeira Vista",
+        "texto": "Essa é a pegadinha favorita dos filhos de Vênus. Com algumas pétalas de rosa, mel silvestre, água do Pequeno Tibre e uma pitada de canela, o semideus é capaz de produzir uma poderosa poção do amor. Basta derramar algumas gotas da mistura sobre uma bebida ou alimento para transformá-lo em uma armadilha romântica. Quem o consumir desenvolverá uma paixão arrebatadora pela primeira pessoa que avistar, ficando obcecado em conquistar sua atenção durante uma hora. O efeito pode provocar declarações exageradas, gestos românticos constrangedores e até crises dramáticas de ciúme. Afinal, para os filhos de Vênus, o amor também é um excelente entretenimento.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "amor-a-primeira-vista-a",
+        "servico": 2,
+        "icone": "venus-amor-a-primeira-vista-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Beleza do Avesso",
+        "texto": "Mantendo contato visual por dois turnos inteiros enquanto recita uma praga em latim, o filho de Vênus amaldiçoa alguém a até sete quadrados, distorcendo sua aparência e transformando-a em uma criatura horrenda. As deformações variam de acordo com o alvo, mas sempre provocam repulsa e terror. Quanto mais bela for a vítima originalmente, mais monstruosa e assustadora será sua nova aparência. Por três rodadas, o amaldiçoado torna-se tão repulsivo que até seus próprios aliados relutarão em ajudá-lo. Indivíduos sem resistência mental ou sem vínculos próximos com a vítima se sentirão inclinados a atacá-la, temendo por suas próprias vidas.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "beleza-do-avesso-a",
+        "servico": 3,
+        "icone": "venus-beleza-do-avesso-a.webp"
+      },
+      {
+        "nome": "Beijo de Pigmaleão",
+        "texto": "Como no mito de Pigmaleão e Galateia, o semideus é capaz de conceder vida temporária a esculturas e estátuas inanimadas. Querubins de chafarizes, bustos greco-romanos, monumentos em homenagem a políticos esquecidos ou até pequenos bonecos colecionáveis podem ganhar movimento e personalidade por quatro rodadas, auxiliando seu criador em combate ou outras tarefas. O encantamento não cria esculturas do nada: elas precisam estar presentes no ambiente ou terem sido confeccionadas previamente por terceiros. Caso existam vários elementos pequenos, é possível animá-los simultaneamente.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "beijo-de-pigmaleao-a",
+        "servico": 3,
+        "icone": "venus-beijo-de-pigmaleao-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Bff!",
+        "texto": "Extraindo todo o potencial dos seus dons de empatia e linguística, o filho de Vênus é capaz de conquistar temporariamente a confiança de uma criatura hostil, estabelecendo com ela um vínculo de amizade por quatro turnos. Durante esse período, o monstro interrompe seus ataques, mostra-se disposto a colaborar com pequenos favores e pode, por um preço justo, até se voltar contra seus aliados, caso seja um monstro comum. Semideuses que possuam o raro dom do Charmspeak podem levar esse encanto ainda mais longe, virando a lealdade de criaturas mais poderosas ou que sequer possuem consciência real, como os autômatos.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "bff-a",
+        "servico": 4,
+        "icone": "venus-bff-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Eloquência Heroica",
+        "texto": "A exemplo do próprio Júlio César, aqueles que carregam o sangue de Vênus possuem um talento inato para a oratória em momentos de crise. O semideus profere um discurso fervoroso, inflamando todos os companheiros num raio de 7 quadrados e reavivando seu espírito de luta. Por dois turnos, os aliados tornam-se imunes a habilidades indutoras de medo, ficam menos suscetíveis à dor, ignoram os efeitos do cansaço e recebem apenas metade dos danos provenientes de qualquer fonte. Quanto mais justa for a causa, maior será sua determinação para resistir até às últimas consequências.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "eloquencia-heroica-a",
+        "servico": 5,
+        "icone": "venus-eloquencia-heroica-a.webp"
+      },
+      {
+        "nome": "Mil Faces",
+        "texto": "Manifestando o aspecto multiforme de sua mãe, o semideus é capaz de alterar completamente sua aparência, voz, vestimentas e até mesmo seu cheiro, roubando qualquer identidade conforme os próprios caprichos. Também pode reproduzir características monstruosas, permitindo infiltrar-se entre criaturas hostis, desde que possuam formas razoavelmente humanoides. Por se tratar de uma ilusão, não adquire habilidades ou capacidades físicas da identidade imitada. Ainda assim, o disfarce é tão convincente que dificilmente pode ser desmascarado, exceto quando o semideus se contradiz, demonstra desconhecer informações que deveria saber ou é visto trocando de aparência. A transformação pode ser mantida indefinidamente, inclusive durante combates, fazendo dele um verdadeiro mestre da infiltração. Entretanto, caso sofra ferimentos graves ou seja nocauteado, retornará à forma original.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "mil-faces-a",
+        "servico": 5,
+        "icone": "venus-mil-faces-a.webp"
+      }
+    ]
+  ]
+}

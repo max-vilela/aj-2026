@@ -1,0 +1,148 @@
+{
+  "id": "marte",
+  "nome": "Marte",
+  "estandarte": "/assets/img/xDhsLhP.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Na tradição romana, Marte é venerado como o pai fundador de Roma, o guardião do Estado e o arquiteto divino da disciplina militar que ergueu o Império. Longe de ser apenas o deus do derramamento de sangue, ele personifica a força estratégica, o poderio organizado e a virtude cívica do soldado que luta para garantir a paz e a estabilidade de suas fronteiras. Durante a expansão de Roma, seu culto tornou-se o pilar moral e estrutural das legiões, pois a supremacia do Império dependia diretamente da ordem tática, da coragem inabalável e da obediência cega aos comandos no campo de batalha. Seus mitos destacam sua liderança severa sobre as tropas celestes e seu papel como o protetor supremo que pune com fúria implacável qualquer ameaça à soberania de seu povo.",
+    "Os filhos de Marte trazem no corpo a imponência física e a prontidão exigidas para o combate na vanguarda e na liderança da infantaria pesada. Eles exibem portes atléticos e intimidadores, com ombros maciços, cicatrizes de treinamento orgulhosamente expostas e um olhar focado e calculista que nunca perde de vista o perímetro de combate. No cotidiano militar, eles seguem com rigidez absoluta o código de vestimenta e manutenção do acampamento, ostentando armaduras polidas até o reflexo, elmos perfeitamente alinhados e capas vermelhas imaculadas, simbolizando o sangue dos inimigos e a glória do pretório. Eles assumem a liderança natural nos exercícios táticos, nos jogos de guerra e na guarda das muralhas de Nova Roma, comandando com punho de ferro e lealdade inabalável a linha de frente que protege todos os legionários."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Arsenal Prático",
+        "texto": "Submetido desde cedo à rigorosa doutrina marcial das legiões romanas, o semideus desenvolve intimidade absoluta com o manuseio de armamentos bélicos. Ao ingressar na Legião, o jogador escolhe uma categoria específica de arma branca e de disparo — como gládios, lanças, arcos e escudos — para deter perícia avançada permanente em seu manejo. Sob essa especialização contínua, o legionário realiza trocas de guarda instantâneas, mantém o equilíbrio perfeito mesmo em terrenos irregulares e aproveita brechas mínimas na defesa adversária com precisão cirúrgica.",
+        "grau": "",
+        "id": "arsenal-pratico-p",
+        "servico": 0,
+        "icone": "marte-arsenal-pratico-p.webp"
+      },
+      {
+        "nome": "Sentido de Trincheira",
+        "texto": "Forjado pelo instinto bélico que corre nas veias dos descendentes de Marte, o corpo do legionário reage ao perigo iminente antes mesmo que sua mente consciente processe a ameaça. Essa percepção funciona como um sexto sentido militar aguçado que lê o deslocamento brusco do ar e o som metálico de armas hostis fora do seu campo de visão, falhando apenas contra adversários que empreguem habilidades furtivas específicas para ocultar a própria presença e seus movimentos. Quando detecta emboscadas comuns vindas de seus pontos cegos, o recruta vira-se por reflexo puro para erguer o escudo e desviar de projéteis e lâminas direcionados contra suas costas.",
+        "grau": "",
+        "id": "sentido-de-trincheira-p",
+        "servico": 0,
+        "icone": "marte-sentido-de-trincheira-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Constituição de Ferro",
+        "texto": "O sangue do deus da guerra altera o sistema nervoso e a musculatura do legionário, removendo os freios naturais de autopreservação do corpo humano para transformar o semideus em uma máquina imparável de combate. Essa adaptação biológica suprime o processamento comum da dor e impede que espasmos musculares, fraturas leves e choques mecânicos interrompam a fluidez de seus movimentos, anulando penalidades físicas por atordoamento. Sem os limites da fadiga e da dor para conter sua explosão muscular, seus ataques corpo a corpo contra oponentes de porte humanoide carregam uma potência bruta esmagadora que rompe a estabilidade do defensor. Mesmo quando o adversário bloqueia o golpe com um escudo rígido, a força desmedida empurra o alvo obrigatoriamente um quadrado para trás, impedindo que ele sustente sua posição original.",
+        "grau": "",
+        "id": "constituicao-de-ferro-p",
+        "servico": 2,
+        "icone": "marte-constituicao-de-ferro-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Presença de Comando",
+        "texto": "O porte imponente do legionário e sua postura marcial exalam a autoridade esmagadora de Marte, estabelecendo uma zona de pressão física imediata que se estende por um perímetro de até quatro quadrados ao redor de seu corpo. Sempre que um adversário de patente igual e inferior adentra esse espaço, deixando de fora apenas monstros colossais que ignoram a intimidação comum, o peso opressor da presença do semideus sobrecarrega os reflexos e o ritmo respiratório do alvo de forma automática. Esse travamento tático impede que o oponente execute investidas correndo e manobras acrobáticas bruscas, limitando o deslocamento do inimigo a apenas dois quadrados por turno enquanto permanecer sob o domínio dessa área de influência.\n\n________________",
+        "grau": "",
+        "id": "presenca-de-comando-p",
+        "servico": 4,
+        "icone": "marte-presenca-de-comando-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Golpe de Aríete",
+        "texto": "O legionário concentra sua energia bélica nos músculos dos ombros e da empunhadura para desferir uma investida perfurante de altíssimo impacto contra um alvo adjacente. Ao atingir a guarda adversária, a força concentrada do golpe gera uma vibração brusca que atravessa o bloqueio físico e provoca dormência imediata no braço de apoio do oponente durante um turno.",
+        "reposicao": "5 turnos",
+        "grau": "",
+        "id": "golpe-de-ariete-a",
+        "servico": 1,
+        "icone": "marte-golpe-de-ariete-a.webp"
+      },
+      {
+        "nome": "Corte da Falange",
+        "texto": "O legionário rotaciona o próprio corpo com violência instantânea enquanto sua lâmina é envolta por uma energia enrubescida. Essa resposta motora desfere um golpe circular que atinge simultaneamente todos os inimigos localizados nos quadrados adjacentes ao seu redor, aplicando um corte superficial e empurrando cada um deles um quadrado para trás.",
+        "reposicao": "5 turnos",
+        "grau": "",
+        "id": "corte-da-falange-a",
+        "servico": 1,
+        "icone": "marte-corte-da-falange-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Crava-metal",
+        "texto": "O legionário tensiona instantaneamente a musculatura de uma região específica do seu corpo para receber e repelir o próximo ataque físico direcionado àquela área. No milissegundo do impacto, a carne do local escolhido trava com uma rigidez tão absurda que a pele reage como se fosse uma carcaça poderosa de metal, colidindo de frente contra o golpe hostil e anulando o dano pesado.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "crava-metal-a",
+        "servico": 2,
+        "icone": "marte-crava-metal-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Duelo de Linha",
+        "texto": "O legionário evoca o antigo pacto dos lares militares e desafia um adversário localizado dentro de sua área de influência de até três quadrados. Essa ação manifesta uma corrente invisível que prende o corpo do oponente ao do semideus, impedindo completamente que o adversário consiga fugir da luta. O laço restringe as ações do alvo, fazendo com que ele só consiga desferir ataques contra o filho de Marte e outros que estejam localizados dentro deste mesmo perímetro de até três quadrados, permanecendo retido obrigatoriamente sob essa condição durante quatro turnos seguidos.",
+        "reposicao": "2 vezes por batalha",
+        "grau": "",
+        "id": "duelo-de-linha-a",
+        "servico": 3,
+        "icone": "marte-duelo-de-linha-a.webp"
+      },
+      {
+        "nome": "Telumcinese",
+        "texto": "Manifestando a autoridade primordial de Marte sobre toda a matéria forjada para a guerra, o legionário estabelece um elo telecinético direto com os armamentos ao seu redor durante quatro turnos. Esse domínio mental abrange a vasta diversidade do arsenal bélico — alcançando espadas, lanças, adagas, machados, flechas e escudos metálicos — e envolve cada peça escolhida com um brilho dourado olímpico que as ergue no ar sob o comando exclusivo da vontade do semideus. Para manter o controle preciso e seguro em combate, a mente do legionário sustenta até duas armas livres simultaneamente em um perímetro de seis quadrados, permanecendo incapaz de arrancar equipamentos firmemente empunhados por outros combatentes e sem afetar relíquias divinas vinculadas aos seus portadores. Ao fim dos quatro turnos, a aura dourada dissipa-se e as armas retornam ao solo intactas.",
+        "reposicao": "2 vez por batalha",
+        "grau": "",
+        "id": "telumcinese-a",
+        "servico": 3,
+        "icone": "marte-telumcinese-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Frenesi Assassino",
+        "texto": "O legionário entra em um estado de transe bélico extremo, tomado por uma sede de batalha avassaladora que anula instantaneamente quaisquer efeitos negativos ativos em seu corpo. Esse frenesi bloqueia mecanicamente os sinais de dor de ferimentos profundos, os travamentos de paralisias por veneno e as névoas de hipnotização mental, mantendo o semideus totalmente imune a essas penalidades durante dois turnos inteiros. Dominado por essa fúria cega, a potência de seus braços atinge o ápice destrutivo. Qualquer tentativa do oponente de erguer um escudo para conter o golpe falha de forma trágica, fazendo com que a proteção material seja completamente destruída e partida ao meio pelo impacto. A única forma de mitigar o dano desse ataque é através de manobras de deflexão e aparo usando espadas, sendo qualquer barreira estática pulverizada pela força do filho de Marte.",
+        "reposicao": "2 vezes ao dia",
+        "grau": "",
+        "id": "frenesi-assassino-a",
+        "servico": 4,
+        "icone": "marte-frenesi-assassino-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Legião Ferrata",
+        "texto": "O semideus choca o cabo de sua arma contra o solo e convoca as almas dos guerreiros romanos da famosa Legião de Marte. Três espíritos de legionários palpáveis, equipados com escudos de torre e gládios de ferro, emergem instantaneamente em seis quadrados adjacentes escolhidos pelo semideus. Essas entidades possuem a mesma integridade física do conjurador e se movem de forma coordenada durante quatro turnos.",
+        "reposicao": "4 vezes ao dia",
+        "grau": "",
+        "id": "legiao-ferrata-a",
+        "servico": 5,
+        "icone": "marte-legiao-ferrata-a.webp"
+      },
+      {
+        "nome": "Marte Ultor",
+        "texto": "O semideus é temporariamente eleito por Marte como seu campeão, recebendo uma parcela extraordinária de sua autoridade divina sobre a guerra. Durante três rodadas, seus reflexos, instintos e perícias marciais atingem o pináculo, tornando-o praticamente invencível em combate. O legionário consegue defender ou esquivar de até três ataques de uma vez, bem como revidar cada um deles. Quando algo o atinge, sempre é convenientemente num escudo ou parte proeminente da armadura.",
+        "reposicao": "1 vez ao dia",
+        "grau": "",
+        "id": "marte-ultor-a",
+        "servico": 5,
+        "icone": "marte-marte-ultor-a.webp"
+      }
+    ]
+  ]
+}

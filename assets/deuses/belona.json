@@ -1,0 +1,143 @@
+{
+  "id": "belona",
+  "nome": "Belona",
+  "estandarte": "/assets/img/S21JwPA.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Belona é uma antiga divindade romana associada à guerra, à violência e à fúria dos combates. Em uma sociedade profundamente militarizada, na qual a expansão territorial e as conquistas bélicas eram basilares, a deusa ocupava um lugar de grande relevância religiosa e política. Seu templo, erguido no Campo de Marte no século III a.C., tornou-se um importante espaço para cerimônias relacionadas à guerra: diante dele, os romanos realizavam o ritual simbólico de declaração de hostilidades, enquanto o Senado recebia generais que retornavam de campanhas militares e solicitavam triunfos. Diferentemente de Minerva, que representa a estratégia e a disciplina militar, Belona personifica o aspecto mais caótico do conflito — o medo, a ferocidade e a insanidade que tomam conta dos combatentes em meio à batalha.",
+    "Mesmo sem uma cadeira no Olimpo, os descendentes de Belona raramente passam despercebidos no Acampamento Júpiter. Enormes, temperamentais e com um gosto perigoso pela violência, muitos encontram no ofício militar uma oportunidade de extravasar seus impulsos em serem julgados — afinal, é justamente nisso que costumam ser bons. Na maioria das vezes, o fazem contra monstros, o que certamente é melhor para todos. Em algumas ocasiões, porém, seus próprios colegas acabam servindo de alvo, especialmente durante as atividades de treinamento. As frequentes brigas causadas por esses legionários costumam render punições coletivas, balbúrdia e muita dor de cabeça para os oficiais."
+  ],
+  "destaque": null,
+  "possuidores": [
+    "Bianca di Castro",
+    "Nora Baker"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Tanque de Guerra",
+        "texto": "Personificando o aspecto mais brutal e bárbaro da guerra, os filhos de Belona possuem um porte físico avantajado e uma força extraordinária, rivalizando com a dos descendentes de Marte, Victoria e Vulcano. Além disso, apresentam uma resiliência excepcional, sendo capazes de suportar até o dobro do dano que incapacitaria um semideus comum antes de sucumbirem em combate.",
+        "grau": "",
+        "id": "tanque-de-guerra-p",
+        "servico": 0,
+        "icone": "belona-tanque-de-guerra-p.webp"
+      },
+      {
+        "nome": "Mestre das Armas",
+        "texto": "A conexão dos filhos de Belona com os armamentos é sobrenatural. Mesmo que jamais tenham empunhado um gládio, basta tocá-lo para compreender intuitivamente seu funcionamento e utilizá-lo com eficiência básica em combate. Além disso, cada semideus inicia sua jornada com domínio avançado sobre uma categoria específica de arma, como espadas, lanças ou machados, realizando manobras impressionantes para alguém ainda em estado probatório.",
+        "grau": "",
+        "id": "mestre-das-armas-p",
+        "servico": 0,
+        "icone": "belona-mestre-das-armas-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Cheiro de Sangue",
+        "texto": "Seu olfato é particularmente sensível ao odor ferroso do sangue. Com uma ou duas fungadas bem profundas, consegue rastrear indivíduos feridos num raio de doze quadrados, guiando-se por um mecanismo de quente-frio — quanto mais forte o cheiro, mais próxima a fonte.",
+        "grau": "",
+        "id": "cheiro-de-sangue-p",
+        "servico": 2,
+        "icone": "belona-cheiro-de-sangue-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Filho da Violência",
+        "texto": "Não há lugar mais confortável para um filho de Belona do que um campo de batalha bem caótico, sangrento e repleto de sofrimento. Seus corpos até reagem: ficam mais rápidos, acrescendo um quadrado ao limite de movimentação por turno. Além disso, caso estejam enfrentando até três oponentes de uma vez, conseguem reagir a cada um deles e contra-atacar numa mesma ação.\n\n________________",
+        "grau": "",
+        "id": "filho-da-violencia-p",
+        "servico": 4,
+        "icone": "belona-filho-da-violencia-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Avalanche",
+        "texto": "O semideus reveste sua arma com uma aura vermelho-sangue, fazendo-a vibrar de antecipação. Em seguida, desfere um poderoso golpe descendente, concentrando toda a sua força física e o peso da arma em um único movimento. O impacto é capaz de esmagar defesas, romper a guarda e desequilibrar adversários. Contra monstros atingidos em cheio, pode provocar danos ainda maiores, rompendo carapaças resistentes e arrancando pedaços de seu corpo.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "avalanche-a",
+        "servico": 1,
+        "icone": "belona-avalanche-a.webp"
+      },
+      {
+        "nome": "Eclipse",
+        "texto": "Com equilíbrio e precisão excepcionais, o filho de Belona executa um giro completo, levando a arma junto em um amplo movimento circular. A lâmina retalha na horizontal todos os inimigos posicionados a até um quadrado de distância, infligindo cortes profundos e sangrentos. O poder cinético da técnica é enorme — mesmo que um dos alvos consiga bloquear o ataque, a lâmina desliza e segue para o próximo, exigindo que cada um dos envolvidos arque com sua própria defesa.",
+        "reposicao": "7 turnos",
+        "grau": "",
+        "id": "eclipse-a",
+        "servico": 1,
+        "icone": "belona-eclipse-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Sexto Sentido",
+        "texto": "Em um surto de aceleração neural, o semideus prevê um ataque e realiza uma esquiva impecável, mesmo que não esteja no turno de desvio. Até golpes covardes pelas costas podem ser evitados, exceto se mascarados por alguma habilidade de teor mágico.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "sexto-sentido-a",
+        "servico": 2,
+        "icone": "belona-sexto-sentido-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Presságio da Calamidade",
+        "texto": "Inspirados pelas representações mais aterrorizantes de sua mãe, os filhos de Belona são capazes de envolver o próprio corpo em uma ilusão monstruosa. Sua aparência assume traços grotescos, como escamas escuras, chifres retorcidos, olhos incandescentes e uma expressão bestial, evocando a imagem de uma criatura saída dos pesadelos. A visão provoca terror nos adversários, que hesitam em atacá-lo. Monstros comuns e semideuses menos experientes podem até mesmo fugir em desespero. A ilusão permanece ativa por dois turnos.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "pressagio-da-calamidade-a",
+        "servico": 3,
+        "icone": "belona-pressagio-da-calamidade-a.webp"
+      },
+      {
+        "nome": "Despertar o Ódio",
+        "texto": "Ao estabelecer contato visual com alguém a até cinco quadrados de distância, o filho de Belona desperta nele uma onda sobrenatural de ódio, instigando-o a se aproximar e realizar um ataque direto. Também é possível, ao invés disso, incitá-lo a atacar um terceiro indivíduo, mas demora um turno a mais para concretizar a manipulação e exige que uma justificativa — mesmo que meia-boca — seja dada.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "despertar-o-odio-a",
+        "servico": 3,
+        "icone": "belona-despertar-o-odio-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Gore Addicted",
+        "texto": "Belona não é para amadores. Quando feridos, seus filhos são capazes de exercer um controle limitado sobre o próprio sangue. Podem forçar hemorragias a pararem instantaneamente, salvando-os de situações potencialmente anêmicas e fatais. Ou, caso não deem a mínima para os riscos, podem simplesmente transformar as próprias feridas em vantagem tática, moldando o sangue em armas escarlates para atacar inimigos numa distância de até cinco quadrados. São tão afiadas quanto lâminas de verdade, mas desmancham após três turnos.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "gore-addicted-a",
+        "servico": 4,
+        "icone": "belona-gore-addicted-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Quadriga do Desespero",
+        "texto": "Ao invocar sua mãe e prometer-lhe um sacrifício digno de sua natureza — geralmente, algo em torno de vinte inimigos trucidados —, o semideus é agraciado com uma aterrorizante carruagem de guerra. Atrelada a quatro éguas carnívoras, todas de pelagem negra e olhos vermelho-rubi, a quadriga é uma verdadeira máquina de combate. Seu interior comporta até três pessoas, incluindo obrigatoriamente o condutor, e está abarrotado de armamentos de Ouro Imperial: lanças, espadas, dardos e cestos de flechas encantados para a munição nunca se esgotar. Após cinco turnos, o veículo desaparece e leva junto com ele todos os equipamentos.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "quadriga-do-desespero-a",
+        "servico": 5,
+        "icone": "belona-quadriga-do-desespero-a.webp"
+      }
+    ]
+  ]
+}

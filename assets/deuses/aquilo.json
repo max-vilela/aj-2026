@@ -1,0 +1,144 @@
+{
+  "id": "aquilo",
+  "nome": "Áquilo",
+  "estandarte": "/assets/img/6kmV7lb.webp",
+  "titulo": "",
+  "acesso": "Formulário ou Mercado",
+  "introducao": [
+    "Das fronteiras congeladas do extremo norte sopra o hálito implacável de Áquilo, o senhor soberano do Vento Norte, das tempestades de neve e do inverno rigoroso. Reverenciado pelos gregos como Bóreas, é o mais severo e impetuoso entre os quatro deuses dos ventos, representado com barbas cobertas de geada, túnica agitada pela tormenta e um par imponente de asas roxas capazes de cruzar continentes em um único bater de penas. De seu palácio esculpido em gelo eterno nas terras dos hiperbóreos, comanda as nevascas que paralisam exércitos e os ventos cortantes que castigam os mares do Império, ostentando um temperamento orgulhoso e indomável que jamais recua diante de obstáculos.",
+    "Entre suas lendas mais célebres na Antiguidade destaca-se a paixão arrebatadora pela princesa mortal Orítia: após ter seus pedidos de casamento recusados pelo rei de Atenas, Áquilo abandonou a diplomacia, envolveu a jovem em um turbilhão escuro de nuvens e ventos glaciais e a levou pelos céus até seus domínios no norte, tornando-a sua rainha e mãe dos gêmeos alados Zetes e Calais. No Acampamento Júpiter, essa herança aristocrática e invernal molda o corpo e o espírito de sua prole. Os legionários de Áquilo distinguem-se pelas asas roxas que despontam em suas costas, pela imunidade absoluta ao frio extremo e por uma postura fria, analítica e altiva diante do perigo. Na linha de frente da Legião, seus descendentes controlam o campo de batalha com rajadas árticas, pistas de gelo traiçoeiras e armaduras cristalinas, congelando o avanço dos inimigos de Roma com a precisão cortante de uma nevasca."
+  ],
+  "destaque": null,
+  "possuidores": [
+    "Casper Falkenberg",
+    "Ella Tyche",
+    "Julieta Santi"
+  ],
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Herança Aquilônia",
+        "texto": "Carregando o sangue gélido do senhor do Vento Norte, o recruta torna-se imune ao frio extremo, à hipotermia e às nevascas naturais, movendo-se em temperaturas glaciais com total conforto. Essa afinidade com o inverno concede firmeza absoluta para escalar encostas congeladas, caminhar sobre superfícies escorregadias sem perder o equilíbrio e manusear armas cobertas de geada com precisão natural.",
+        "grau": "",
+        "id": "heranca-aquilonia-p",
+        "servico": 0,
+        "icone": "aquilo-heranca-aquilonia-p.webp"
+      },
+      {
+        "nome": "Boréada",
+        "texto": "Como descendente direto da linhagem alada de Áquilo, o semideus manifesta nas costas um par majestoso de asas de penas roxas, como retratado nas antigas lendas de Roma. Embora ainda jovens e incapazes de sustentar voos prolongados em grandes altitudes nos primeiros meses de serviço, essas asas permitem planar suavemente de lugares elevados, amortecer quedas graves e impulsionar saltos rápidos pelo campo de batalha.",
+        "grau": "",
+        "id": "boreada-p",
+        "servico": 0,
+        "icone": "aquilo-boreada-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Detecção de Calor",
+        "texto": "Acostumado aos domínios gelados de seu pai divino, o olhar do legionário distingue com nitidez qualquer fonte térmica que contraste com o frio ambiente em um raio de seis quadrados. Essa percepção revela a silhueta viva de humanos, semideuses e criaturas de sangue quente mesmo na escuridão total, atrás de cortinas de fumaça densa e ocultos no interior de tempestades de neve, falhando apenas contra seres de sangue frio e construtos inanimados.",
+        "grau": "",
+        "id": "deteccao-de-calor-p",
+        "servico": 2,
+        "icone": "aquilo-deteccao-de-calor-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Vigor Glacial",
+        "texto": "No auge de sua sintonia com o inverno eterno, o organismo do veterano absorve a energia revigorante do gelo puro e das baixas temperaturas. Sempre que ingere gelo sólido, água congelada e permanece em contato direto com neve espessa fora de embates intensos, seu metabolismo acelera a cicatrização natural, fechando cortes leves e médios ao longo de dois turnos enquanto dissipa a fadiga muscular acumulada na marcha.\n\n________________",
+        "grau": "",
+        "id": "vigor-glacial-p",
+        "servico": 4,
+        "icone": "aquilo-vigor-glacial-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Frostbite",
+        "texto": "Canalizando o frio cortante do Vento Norte sobre um objeto e arma adjacente, o recruta reduz a temperatura do alvo a níveis extremos durante dois turnos. Se aplicada em uma lâmina, o metal gelado queima a pele ao impacto e provoca espasmos musculares que entorpecem os dedos do adversário; se aplicada sobre um ferimento aberto de si mesmo e de um aliado, o gelo imediato contrai os vasos sanguíneos e estanca sangramentos ativos no mesmo instante, exigindo cuidados médicos completos após o combate.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "frostbite-a",
+        "servico": 1,
+        "icone": "aquilo-frostbite-a.webp"
+      },
+      {
+        "nome": "Spin Out",
+        "texto": "O recruta bate o pé no solo e espalha uma camada espessa de gelo liso e cristalino sobre uma área de 4x4 quadrados de distância durante dois turnos. Enquanto o filho de Áquilo desliza sobre a superfície com equilíbrio perfeito, qualquer adversário que tente correr e mudar de direção bruscamente dentro do perímetro escorrega e cai de costas no chão.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "spin-out-a",
+        "servico": 1,
+        "icone": "aquilo-spin-out-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Sopro do Inverno",
+        "texto": "Inspirando profundamente o ar gelado de seus pulmões divinos, o legionário sopra uma rajada violenta de vento ártico em um cone de até 4x4 quadrados à sua frente. O vendaval congelante empurra adversários médios dois quadrados para trás, apaga chamas comuns no trajeto e cobre as armaduras e articulações dos inimigos atingidos com uma crosta rígida de geada, tornando seus movimentos lentos e pesados durante o turno seguinte.",
+        "reposicao": "8 turnos",
+        "grau": "",
+        "id": "sopro-do-inverno-a",
+        "servico": 2,
+        "icone": "aquilo-sopro-do-inverno-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Rapto de Orítia",
+        "texto": "Honrando o mito antigo em que Áquilo envolveu a princesa Orítia em um turbilhão de nuvens escuras e ventos gelados, o veterano invoca uma nevasca localizada em um perímetro de 7x7 quadrados ao seu redor durante dois turnos. Os flocos densos e o vento uivante reduzem drasticamente a visão de todos os inimigos dentro da área, impedindo ataques precisos à distância, enquanto o filho de Áquilo enxerga perfeitamente através da tormenta e desloca-se o dobro de quadrados pelo interior da nevasca.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "rapto-de-oritia-a",
+        "servico": 3,
+        "icone": "aquilo-rapto-de-oritia-a.webp"
+      },
+      {
+        "nome": "Let It Go",
+        "texto": "Condensando a umidade do ar ao redor do próprio corpo, o veterano reveste sua pele e vestes com uma armadura esculpida em gelo maciço e translúcido durante dois turnos. Essa carapaça glacial absorve o impacto de cortes comuns e disparos leves sem ferir o semideus, além de liberar estilhaços gelados que machucam e afastam quem tentar agarrá-lo em combate próximo, derretendo apenas diante de ataques intensos de fogo.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "let-it-go-a",
+        "servico": 3,
+        "icone": "aquilo-let-it-go-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "O Abominável Homem das Neves",
+        "texto": "Invocando os gigantes hiperbóreos do extremo norte que servem à corte gelada de seu pai, o veterano ergue o braço e convoca um guerreiro gigante de 3 metros de altura com pele azulada e feições brutais em um espaço livre a até 4x4 quadrados de distância durante três turnos. Armado com uma clava maciça de gelo, o hiperbóreo obedece às ordens do filho de Áquilo para bloquear passagens, absorver investidas inimigas e desferir golpes contundentes pesados antes de dissipar-se em uma nuvem de neve ao término da invocação.",
+        "reposicao": "12 turnos",
+        "grau": "",
+        "id": "o-abominavel-homem-das-neves-a",
+        "servico": 4,
+        "icone": "aquilo-o-abominavel-homem-das-neves-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Toque de Áquilo",
+        "texto": "No ápice absoluto de seu domínio sobre o inverno, o veterano concentra o frio primordial do Vento Norte na palma da mão e toca um adversário adjacente. Uma camada espessa de gelo cristalino avança instantaneamente pelo corpo da vítima, imobilizando-a por completo dentro de uma escultura de gelo translúcido durante dois turnos. Enquanto permanece congelado, o oponente fica incapaz de se mover, falar e usar habilidades, despertando no terceiro turno com os músculos rígidos e lentos, enquanto criaturas menores podem ser estilhaçadas caso sejam golpeadas com força extrema.",
+        "reposicao": "2 vezes por dia",
+        "grau": "",
+        "id": "toque-de-aquilo-a",
+        "servico": 5,
+        "icone": "aquilo-toque-de-aquilo-a.webp"
+      }
+    ]
+  ]
+}

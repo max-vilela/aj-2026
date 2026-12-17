@@ -1,0 +1,148 @@
+{
+  "id": "ceres",
+  "nome": "Ceres",
+  "estandarte": "/assets/img/yjblcUW.webp",
+  "titulo": "",
+  "acesso": "Livre",
+  "introducao": [
+    "Na tradição romana, Ceres é cultuada como a guardiã das leis agrárias e a deusa que solidificou as bases da República através do cultivo da terra. Ela foi a responsável por estabelecer a transição da humanidade para a vida civilizada, organizando os primeiros códigos de propriedade e delimitando as fronteiras dos campos cultiváveis. Durante a expansão de Roma, seu culto tornou-se o pilar econômico e vital para a manutenção dos exércitos, pois a sobrevivência do Império dependia diretamente da fartura de suas colheitas. Seus mitos destacam sua profunda ligação com o ciclo de amadurecimento dos grãos e a dor pelo período em que sua filha, Proserpina, permanece no Mundo Inferior.",
+    "Os filhos de Ceres trazem no corpo o vigor físico exigido para o trabalho pesado na engenharia e nas fileiras da infantaria. Eles exibem portes robustos, com ombros largos, postura impecável e mãos firmes e calejadas pelo manejo constante de gládios e ferramentas de trincheira. No cotidiano militar, eles seguem com rigidez o código de vestimenta do acampamento, mantendo suas armaduras limpas e seus mantos roxos alinhados às regras do pretório, mesmo que suas botas carreguem constantemente a poeira das áreas de cultivo. Eles assumem a liderança na administração dos vales agrícolas e dos celeiros de Nova Roma, controlando a cadeia de mantimentos que sustenta todos os legionários."
+  ],
+  "destaque": null,
+  "servicos": [
+    "Probatio",
+    "Primeiro serviço",
+    "Segundo serviço",
+    "Terceiro serviço",
+    "Quarto serviço",
+    "Quinto serviço"
+  ],
+  "passivas": [
+    [
+      {
+        "nome": "Mãos Férteis",
+        "texto": "Como descendente da deusa que sustenta os celeiros e as tropas de Roma, o recruta reconhece de imediato a fertilidade do solo, a pureza das águas e a natureza de qualquer flora ao seu redor. Com um breve olhar, o filho de Ceres identifica espécies venenosas, ervas medicinais e raízes comestíveis, preparando antídotos naturais e suprimentos de campanha mesmo em territórios hostis. Além disso, sua presença vital acelera a germinação de sementes e faz brotos e flores desabrocharem até mesmo em solos áridos e pedregosos.",
+        "grau": "",
+        "id": "maos-ferteis-p",
+        "servico": 0,
+        "icone": "ceres-maos-ferteis-p.webp"
+      },
+      {
+        "nome": "Sussurro da Natureza",
+        "texto": "A sintonia profunda com a vegetação permite que o recruta compreenda os sinais silenciosos transmitidos pelas plantas ao seu redor. Ao tocar raízes, folhas e cascas de árvores, o filho de Ceres capta impressões sobre quem atravessou o terreno até um dia antes, identificando o peso da marcha, a direção seguida e a presença de criaturas ocultas na mata. Enquanto brotos jovens revelam apenas movimentos recentes, troncos antigos guardam memórias mais nítidas do ambiente, embora essa leitura falhe completamente em terrenos pavimentados e desprovidos de vegetação viva.",
+        "grau": "",
+        "id": "sussurro-da-natureza-p",
+        "servico": 0,
+        "icone": "ceres-sussurro-da-natureza-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Sismonastia",
+        "texto": "Herdando a sensibilidade mecânica da flora que reage ao menor toque e vibração, o legionário transforma o solo e as raízes ao seu redor em uma rede sensorial natural. Ao tocar a terra nua com as mãos e os pés descalços, o filho de Ceres capta as ondas de impacto transmitidas pelas raízes subterrâneas em uma área de até 5x5 quadrados. Na prática, o semideus identifica com precisão a direção, o número e o ritmo dos passos de qualquer criatura em movimento, além de detectar monstros escavadores ocultos sob a superfície antes que ataquem de surpresa.",
+        "grau": "",
+        "id": "sismonastia-p",
+        "servico": 2,
+        "icone": "ceres-sismonastia-p.webp"
+      }
+    ],
+    [],
+    [
+      {
+        "nome": "Ciclo das Estações",
+        "texto": "Carregando em seu próprio organismo o ritmo vital da natureza regido por Ceres, o legionário adapta sua fisiologia ao clima e à luz do ambiente como uma flora viva e resiliente. Sob a incidência direta dos raios solares, o corpo do semideus absorve energia natural para dissipar a fadiga acumulada e cicatrizar gradualmente cortes pequenos, arranhões e hematomas superficiais, embora esse processo diminua em dias nublados e cesse por completo à noite e em locais fechados. Em contrapartida, essa mesma adaptação biológica regula sua temperatura interna diante de qualquer transição climática: o filho de Ceres torna-se resistente a hipotermia por geadas, insolação pelo calor extremo e desidratação severa, mantendo o fôlego e o rendimento físico estáveis mesmo ao atravessar nevascas, desertos áridos e tempestades.",
+        "grau": "",
+        "id": "ciclo-das-estacoes-p",
+        "servico": 4,
+        "icone": "ceres-ciclo-das-estacoes-p.webp"
+      }
+    ],
+    []
+  ],
+  "ativas": [
+    [],
+    [
+      {
+        "nome": "Corte de Urtiga",
+        "texto": "Ao empunhar uma arma em combate, o legionário infunde a lâmina com os fluidos irritantes das plantas urticárias de Ceres. Ao golpear e cortar um adversário em um alcance de até dois quadrados, o ferimento físico é acompanhado por uma reação alérgica instantânea na pele do inimigo. O local atingido sofre uma queimação intensa e um ardor severo que distrai o oponente do combate, forçando-o a quebrar sua postura de guarda.",
+        "reposicao": "5 turnos",
+        "grau": "",
+        "id": "corte-de-urtiga-a",
+        "servico": 1,
+        "icone": "ceres-corte-de-urtiga-a.webp"
+      },
+      {
+        "nome": "Flora Tática",
+        "texto": "Manifestando a autoridade ampla de Ceres sobre todas as espécies vegetais, o legionário toca o solo exposto e faz germinar instantaneamente uma vegetação específica no campo de batalha, ampliando seu domínio conforme ascende de patente na Legião. No Primeiro Serviço, a manifestação cobre 3x3 quadrados por dois turnos e permite erguer caules altos de trigo para bloquear a visão de arqueiros, cobrir o chão com musgos úmidos que derrubam quem tenta correr pelo local e espalhar flores de pólen que provocam crises de espirros e fazem os inimigos perderem o foco na mira; no Segundo Serviço, expande para 4x4 quadrados por três turnos e desbloqueia trepadeiras rasteiras que se enroscam nos tornozelos dos adversários; no Terceiro Serviço, alcança 5x5 quadrados por três turnos e libera esporos narcóticos que causam sonolência pesada, tornando os reflexos defensivos dos inimigos lentos diante de golpes rápidos; e, no Quarto Serviço, domina uma área de 6x6 quadrados por quatro turnos ao fazer brotar plantas carnívoras gigantes que mordem e seguram os membros.",
+        "reposicao": "6 turnos",
+        "grau": "",
+        "id": "flora-tatica-a",
+        "servico": 1,
+        "icone": "ceres-flora-tatica-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Abraço da Terra",
+        "texto": "O filho de Ceres possui domínio sobre a vegetação, controlando plantas, árvores e raízes do solo. Ao direcionar sua energia contra a flora ao redor, faz com que raízes e galhos se enrosquem nos membros de um adversário para imobilizá-lo, podendo também utilizá-los como chicotes para golpear à distância. O vegetal obedece aos comandos do semideus e permanece sob sua influência por até três turnos.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "abraco-da-terra-a",
+        "servico": 2,
+        "icone": "ceres-abraco-da-terra-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Semente Voraz",
+        "texto": "O filho de Ceres arremessa contra o solo uma semente imbuída de magia. Ao entrar em contato com a superfície, ela brota causando uma implosão de raízes e espinhos que se espalha por uma área de três quadrados, arremessando alvos próximos até dois quadrados de distância e causando ferimentos por perfuração. A habilidade exige contato com solo exposto, sendo totalmente anulada por superfícies artificiais como o concreto.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "semente-voraz-a",
+        "servico": 3,
+        "icone": "ceres-semente-voraz-a.webp"
+      },
+      {
+        "nome": "Muralha de Espinhos",
+        "texto": "Cravando as mãos no solo exposto, o filho de Ceres desperta raízes profundas e cipós lenhosos que erguem uma muralha alta, espessa e coberta de espinhos afiados em até quatro quadrados ao redor de si e de aliados próximos. A estrutura vegetal funciona como uma fortificação viva durante três turnos: ela intercepta flechas, lanças arremessadas e golpes físicos pesados, bloqueia completamente a passagem de inimigos e libera espinhos perfurantes sempre que algum adversário tenta golpear e escalar a barreira corpo a corpo.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "muralha-de-espinhos-a",
+        "servico": 3,
+        "icone": "ceres-muralha-de-espinhos-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Ritmo das Estações",
+        "texto": "O semideus altera as condições atmosféricas locais ao sintonizar seu organismo com o ciclo climático de Ceres, modificando o ambiente em uma área de 8x8 quadrados. A estação escolhida manifesta seus efeitos de forma imediata e perdura por até seis turnos, gerando consequências físicas diretas no campo de batalha.\n\nPrimavera: Uma chuva torrencial encharca o solo e transforma o piso em lama profunda que prende as botas até o tornozelo. Na prática, qualquer combatente no perímetro afunda os pés no barro, perdendo o impulso de investidas frontais e precisando gastar uma ação para arrancar as pernas da lama antes de correr e saltar.\n\nVerão: Uma onda de calor solar abrasador incide sobre o perímetro, aquecendo instantaneamente peças de metal e duplicando a cura e a recuperação de energia da passiva Ciclo das Estações para o filho de Ceres. Na prática, o metal superaquecido queima a pele desprotegida dos adversários, forçando inimigos que empunham armas e escudos metálicos sem luvas grossas a largarem o equipamento no turno da ativação.\n\nOutono: Uma ventania seca e cortante varre o quadrante em espiral, erguendo uma cortina densa de poeira e folhas secas. Na prática, o redemoinho cega completamente a linha de visão através da área, provoca ardência nos olhos de quem tenta mirar e desvia automaticamente flechas, azagaias e projéteis disparados contra o interior da nuvem.\n\nInverno: Uma geada súbita congela a umidade do ar e recobre o chão e os equipamentos com uma crosta espessa de gelo. Na prática, o congelamento trava as articulações de armaduras pesadas, prende lâminas dentro das bainhas e transforma o solo em uma superfície lisa que derruba qualquer combatente que tente correr pelo local.",
+        "reposicao": "10 turnos",
+        "grau": "",
+        "id": "ritmo-das-estacoes-a",
+        "servico": 4,
+        "icone": "ceres-ritmo-das-estacoes-a.webp"
+      }
+    ],
+    [
+      {
+        "nome": "Mãe Natureza",
+        "texto": "Através de um grito de guerra, o filho de Ceres desperta a vegetação de um quarto inteiro contra seus inimigos. Plantas ganham movimentos, raízes serpenteiam acima do solo como tentáculos e fendas se abrem na terra. A habilidade assume funções ofensivas, defensivas ou utilitárias, servindo para erguer barreiras, enraizar objetos de grande porte ou construir pontes improvisadas. O efeito dura três turnos, perdendo a eficácia em locais sem presença de natureza.",
+        "reposicao": "1 vez por combate",
+        "grau": "",
+        "id": "mae-natureza-a",
+        "servico": 5,
+        "icone": "ceres-mae-natureza-a.webp"
+      },
+      {
+        "nome": "Ent",
+        "texto": "Dá vida a uma árvore, transformando-a em um avatar colossal dos poderes da natureza. A criatura absorve grande parte da vegetação local para construir um corpo pseudo-humanoide de dez metros de altura, com braços e pernas feitos de troncos e raízes fibrosas maciças, capaz de rivalizar até mesmo com um drakon ou ciclopes adultos em força bruta. A criatura obedece apenas ao criador, aniquilando estruturas e se movendo pelo campo de combate conforme sua vontade por quatro rodadas.",
+        "reposicao": "1 vez por dia",
+        "grau": "",
+        "id": "ent-a",
+        "servico": 5,
+        "icone": "ceres-ent-a.webp"
+      }
+    ]
+  ]
+}
